@@ -322,6 +322,7 @@ const USES={
   {id:'placeFrom',full:'an ablative of place from which',n:'Place from which',syn:['place from which','place from','from which','motion from','place from where','origin'],what:'motion away from a place: ā/ab or ē/ex, no preposition with towns',la:'ex silvā venit',en:'comes out of the forest'},
   {id:'sep',full:'an ablative of separation',n:'Separation',syn:['separation','separate','true ablative','true','removal'],what:'freeing or keeping someone away from something',la:'nautās culpā līberat',en:'frees the sailors from blame'},
   {id:'cause',full:'an ablative of cause',n:'Cause',syn:['cause','reason','because','causal'],what:'why something happens, with no preposition',la:'gaudiō currit',en:'runs from joy'},
+  {id:'resp',full:'an ablative of respect',n:'Respect (in what respect)',syn:['respect','specification','in respect to','in respect of','in what respect','with respect to','regard','in regard to'],what:'in what respect something is true, with no preposition (English “in …”)',la:'virtūte praecēdunt',en:'surpass in courage',gen:gResp},
   {id:'agent',full:'an ablative of personal agent',n:'Personal agent',syn:['personal agent','agent','agency','doer','personal'],what:'the person who does a passive action: ā/ab + ablative',la:'ā rēgīnā laudātur',en:'is praised by the queen'},
   {id:'means',full:'an ablative of means',n:'Means (instrument)',syn:['means','instrument','instrumental','tool','instrument of means'],what:'the thing used to do something, with no preposition',la:'gladiō pugnat',en:'fights with a sword'},
   {id:'accomp',full:'an ablative of accompaniment',n:'Accompaniment',syn:['accompaniment','accompany','associative','company','together with','contention'],what:'the person something is done with: cum + ablative',la:'cum amīcō ambulat',en:'walks with a friend'},
@@ -1144,6 +1145,102 @@ function makeBuilt0(frames,ings,per,focus){
   return q;
 }
 
+/* ---------- Lesson 10 extras: ablative of respect, nisi, the historical present, and the idioms iter facere and in animō habēre ----------
+   Their special words are kept here instead of in NOUNS and VERBS, so they only turn up in these topics. */
+const L10N=l=>{const[nom,gen,stem,d,g,e,ep,tag,fl='']=l.split(',');return{nom,gen,stem,d,g,e,ep,tag,sgOnly:fl.includes('S'),tricky:false,abus:false,pl:fl.includes('P')}};
+const L10V=l=>{const[inf,pf,sup,cj,e,past,pp,ing,obj='',fl='']=l.split('|');return{inf,ps:pf.slice(0,-1),ss:sup.slice(0,-2),cj,stem:inf.slice(0,-3),e,past,pp,ing,obj,fl}};
+const RESPN=['virtūs,virtūtis,virtūt,3,f,courage,courage,x,S','numerus,-ī,numer,2,m,number,numbers,x,S','audācia,-ae,audāci,1,f,boldness,boldness,x,S','sapientia,-ae,sapienti,1,f,wisdom,wisdom,x,S'].map(L10N);
+const HELV=L10N('Helvētiī,-ōrum,Helvēti,2,m,Helvetians,Helvetians,p,P'),GALLI=L10N('Gallī,-ōrum,Gall,2,m,Gauls,Gauls,p,P');
+const RELIQ={nom:'reliquus',stem:'reliqu',ty:'12',e:'other',tags:'p'};
+const PRAEC=L10V('praecēdere|praecessī|praecessum|3|surpass|surpassed|surpassed|surpassing|pg');
+const PERSEUS=L10N('Perseus,Persei,Perse,2,m,Perseus,Perseus,n,S'),ANDROM=L10N('Andromeda,-ae,Andromed,1,f,Andromeda,Andromeda,n,S'),PATRIA=L10N('patria,-ae,patri,1,f,homeland,homelands,l');
+const REDEO=mkIrr('redīre','redeō','redeō redīs redit redīmus redītis redeunt','redī','redībō redībis redībit redībimus redībitis redībunt','return','returned','returned','returning','','M');
+const FACERE=L10V('facere|fēcī|factum|3i|make|made|made|making|tw'),HABERE=L10V('habēre|habuī|habitum|2|have|had|had|having|tw');
+const PROV=L10N('prōvincia,-ae,prōvinci,1,f,province,provinces,l'),ANIMUS=L10N('animus,-ī,anim,2,m,mind,minds,x,S');
+const NISI=()=>Object.assign(W('nisi','nisi : unless, if … not; except'),{lemma:'nisi',cids:['nisi'],concept:'nisi: unless, if … not, except',forms:[]});
+const NON=()=>W('nōn','nōn : not');
+const NOTDLK=x=>!/[DLK]/.test(x.fl);
+/* the English of a verb in the tense asked, with every wording the student may use added to ALT (engV's own alternatives are kept apart) */
+const engList=(v,t,p)=>{const n=ALT.length,r=engV(v,t,'act',p);return ALT.length>n?ALT.pop():[r]};
+const engMulti=(vs,t,p)=>{const o=[...new Set(vs.flatMap(v=>engList(v,t,p)))];if(o.length>1)ALT.push(o);return o[0]};
+const synV=(e,past,ing,pp)=>({e,past,pp:pp||past,ing});
+/* ablative of respect: Helvētiī reliquōs Gallōs virtūte praecēdunt */
+function gResp(){
+  const pool=RESPN.filter(n=>!LIMIT||'12'.includes(n.d[0])),hel=chance(.5),s=hel?HELV:R(PEOPLE),o=hel?GALLI:pick(PEOPLE,[s]),sk=kOf(s),ok=kOf(o),p=sk?5:2,
+    t=R(['pres','pres','pres','impf','fut']),n=R(pool),adj=ok&&chance(.4),tk=[N(s,0,sk,'nom')];
+  if(adj)tk.push(A(RELIQ,3,ok,o.g,['adj12']));
+  const nt=N(n,4,0,'resp');nt.concept+=' (ablative of respect: in what respect?)';
+  tk.push(N(o,3,ok,'acc'),nt,V(PRAEC,t,'act',p));
+  const vE=engMulti([PRAEC,synV('excel','excelled','excelling'),synV('outdo','outdid','outdoing','outdone')],t,p);
+  ALT.push([`in ${n.e}`,`in respect to ${n.e}`,`in respect of ${n.e}`,`with respect to ${n.e}`,`in regard to ${n.e}`,`in terms of ${n.e}`]);
+  let oE=np(o,ok);
+  if(adj){oE=np(o,ok,{adj:'other'});ALT.push([oE,`the rest of the ${o.ep}`,`the remaining ${o.ep}`])}
+  return S(tk,`${np(s,sk)} ${vE} ${oE} in ${n.e}`);
+}
+/* nisi: "except" (Nāvēs nisi in portū dēfendī nōn possunt) and "unless" with an indicative clause (Nisi venīs, nōn labōrāmus) */
+const nisiSubj=ex=>{if(chance(.5)){const p=R([0,1,3,4].filter(x=>x!==ex));return{toks:[],p,e:PRON[p]}}const n=R(PEOPLE),k=num(n);return{toks:[N(n,0,k,'nom')],p:k?5:2,e:np(n,k)}};
+function gNisi(){return R([nisiExcept,nisiExcept,nisiUnless,nisiUnless,nisiUnless])(R([0,1]))}
+function nisiExcept(){
+  const t=R(['pres','pres','impf','fut']),v=R(TV.filter(x=>NOTDLK(x)&&x.inf!=='narrāre')),n=R(objFor(v)),k=num(n),p=k?5:2,
+    pl=R(NOUNS.filter(x=>'lc'.includes(x.tag)&&x!==n)),pk=num(pl),pt=N(pl,4,pk,'placeWhere'),e=np(pl,pk);
+  const modal={pres:['cannot','can not',"can't",`${beP(p)} not able to`],impf:['could not',"couldn't",`${beQ(p)} not able to`],fut:['will not be able to',"won't be able to",'will be unable to']}[t];
+  ALT.push(modal,[`except in ${e}`,`except at ${e}`,`except on ${e}`,`unless in ${e}`,`unless on ${e}`,`if not in ${e}`,`save in ${e}`]);
+  return S([N(n,0,k,'nom'),NISI(),prepW(PREPS[10],pt.la),pt,INF(v,'pp','m',0,'pinf'),NON(),SUMT(t,p,true)],`${np(n,k)} ${modal[0]} be ${v.pp} except in ${e}`);
+}
+function nisiUnless(fut){
+  const t=fut?'fut':'pres',mv=R(IV.filter(x=>x.fl==='M'&&x.inf!=='nāvigāre')),sv=R(IV.filter(x=>x.fl==='S')),a=nisiSubj(),b=nisiSubj(a.p),v1=V(mv,t,'act',a.p);
+  v1.post=',';
+  const first=`Unless ${a.e} ${a.p===2?s3(mv.e):mv.e}`,dn=p=>p===2?'does':'do';
+  ALT.push([first,`Unless ${a.e} ${fut?'will '+mv.e:beP(a.p)+' '+mv.ing}`,`If ${a.e} ${dn(a.p)} not ${mv.e}`]);
+  const neg=fut?`will not ${sv.e}`:`${dn(b.p)} not ${sv.e}`;
+  ALT.push(fut?[neg,`won't ${sv.e}`,`${beP(b.p)} not going to ${sv.e}`]:[neg,`${beP(b.p)} not ${sv.ing}`]);
+  return S([NISI(),...a.toks,v1,...b.toks,NON(),V(sv,t,'act',b.p)],`${first}, ${b.e} ${neg}`);
+}
+/* historical present: a story told in the present tense; English may be present or past */
+function gHistPres(){
+  const names=[PERSEUS,ANDROM,...NOUNS.filter(x=>x.tag==='n')],s=R(names),m=R(['go','go','obj','stay']),st=N(s,0,0,'nom'),hp=['histpres'];let tk,en,v;
+  const tail=(vs)=>{ALT.push([s3(vs.e),`is ${vs.ing}`,vs.past,`was ${vs.ing}`]);return s3(vs.e)};
+  if(m==='go'){
+    const c=R(names.filter(x=>x!==s)),redeo=chance(.4);v=redeo?REDEO:R(IV.filter(x=>x.fl==='M'&&x.inf!=='discēdere'));
+    const pl=R([PATRIA,...NOUNS.filter(x=>'lc'.includes(x.tag))]),pr=R(PREPS.slice(0,2).filter(x=>x.tags.includes(pl.tag))),pk=pl===PATRIA?0:num(pl),nt=N(pl,3,pk,'placeTo'),e=np(pl,pk),pe=(pr.la==='in'?'into ':'to ')+e;
+    ALT.push([pe,`to ${e}`,`into ${e}`,`toward ${e}`,`towards ${e}`]);
+    tk=[st,W('cum','cum (+abl) : with'),N(c,4,0,'accomp'),prepW(pr,nt.la),nt,V(v,'pres','act',2,'m',hp)];
+    en=`${s.e} ${tail(v)} ${pe} with ${c.e}`;
+  }else if(m==='obj'){
+    v=R(TV.filter(NOTDLK));const o=R(objFor(v)),ok=num(o);
+    tk=[st,N(o,3,ok,'acc'),V(v,'pres','act',2,'m',hp)];en=`${s.e} ${tail(v)} ${np(o,ok)}`;
+  }else{
+    v=R(IV.filter(x=>x.fl==='S'));const pl=R(NOUNS.filter(x=>'lc'.includes(x.tag))),pk=num(pl),pt=N(pl,4,pk,'placeWhere'),e=np(pl,pk);
+    ALT.push([`in ${e}`,`on ${e}`,`at ${e}`]);
+    tk=[st,prepW(PREPS[10],pt.la),pt,V(v,'pres','act',2,'m',hp)];en=`${s.e} ${tail(v)} in ${e}`;
+  }
+  const q=S(tk,en);q.extraVocab=['Historical present: Latin can tell a past story in the present tense. English may be present or past.'];return q;
+}
+/* iter facere = to travel, march; in animō habēre + infinitive = to intend: Helvētiī per prōvinciam nostram iter facere in animō habent */
+const TRV=[synV('travel','traveled','traveling'),synV('march','marched','marching'),synV('make a journey','made a journey','making a journey'),synV('travel','travelled','travelling')];
+function idiomPlace(){
+  if(chance(.75)){const n=R([PROV,...have(['silva','terra','ager','īnsula'])]),k=num(n),nt=N(n,3,k,'accprep'),own=chance(.5),toks=[prepW(PREPS[2],nt.la),nt],e=`${own?'our':'the'} ${k?n.ep:n.e}`;
+    if(own)toks.push(possTok(POSS.nostr,3,k,n.g));
+    ALT.push([`through ${e}`,`across ${e}`,`along ${e}`]);return{toks,en:`through ${e}`}}
+  const n=R(have(['oppidum','urbs','forum','templum','vīlla'])),k=num(n),nt=N(n,3,k,'accprep'),e=np(n,k);
+  ALT.push([`to ${e}`,`toward ${e}`,`towards ${e}`]);return{toks:[prepW(PREPS[0],nt.la),nt],en:`to ${e}`};
+}
+function gIdiom(){
+  const m=R(['fin','inf','inf','gen']),s=R([...PEOPLE,HELV]),sk=kOf(s),p=sk?5:2,sE=np(s,sk),t=m==='fin'?R(['pres','pres','impf','fut']):R(['pres','pres','pres','impf','fut']);
+  const idiom=['idiom'],sub=N(s,0,sk,'nom');
+  const iterT=N(nn('iter'),3,0,'idiom');
+  const facT=(tok)=>Object.assign(tok,{vocab:'facere, -iō : to make; iter facere = to travel, march, make a journey'});
+  const habT=Object.assign(V(HABERE,t,'act',p,'m',idiom),{vocab:'habēre, -eō : to have; in animō habēre (+infinitive) = to intend, plan, have in mind to'});
+  const inAn=[prepW(PREPS[10],'animō'),N(ANIMUS,4,0,'idiom')];
+  const intend=()=>{const f={pres:[p===2?'intends to':'intend to',p===2?'plans to':'plan to',(p===2?'has':'have')+' in mind to',beP(p)+' planning to',beP(p)+' intending to'],impf:['intended to','planned to','had in mind to',beQ(p)+' planning to',beQ(p)+' intending to'],fut:['will intend to','will plan to','will have in mind to']}[t];ALT.push(f);return f[0]};
+  if(m==='fin'){const pl=idiomPlace(),f=V(FACERE,t,'act',p,'m',idiom),vE=engMulti(TRV,t,p);
+    return S([sub,...pl.toks,iterT,facT(f)],`${sE} ${vE} ${pl.en}`)}
+  if(m==='inf'){const pl=idiomPlace(),f=INF(FACERE,'pa','m',0,'idiom'),i=intend();ALT.push(['travel','march','make a journey']);
+    return S([sub,...pl.toks,iterT,facT(f),...inAn,habT],`${sE} ${i} travel ${pl.en}`)}
+  const v=R(TV.filter(x=>NOTDLK(x)&&x.inf!=='narrāre')),o=pick(objFor(v),[s]),ok=num(o),i=intend();
+  return S([sub,N(o,3,ok,'acc'),INF(v,'pa','m',0,'inf'),...inAn,habT],`${sE} ${i} ${v.e} ${np(o,ok)}`);
+}
+
 /* id, level, group, name, generator */
 const TOPICS=[
 ['nom','I','Cases','Nominative: subject',()=>gTrans()],
@@ -1158,6 +1255,7 @@ const TOPICS=[
 ['manner','I','Cases','Ablative of manner (cum)',()=>B('stmt',['manner'])],
 ['placeWhere','I','Cases','Ablative of place where',()=>B('stmt',['placeWhere'])],
 ['cause','I','Cases','Ablative of cause',()=>B('stmt',['cause'])],
+['resp','I','Cases','Ablative of respect (in what respect?)',gResp],
 ['agent','I','Cases','Ablative of personal agent',()=>B('stmt',['agent'])],
 ['town','I','Cases','Towns and small islands (no preposition)',()=>B('stmt',['town'])],
 ['voc','I','Cases','Vocative',()=>B(R(['stmt','ne']),['voc'])],
@@ -1199,9 +1297,12 @@ const TOPICS=[
 ['indst2','I','Sentence types','Indirect statement II: with past tenses',()=>B('is',chance(.35)?['impf','pass']:['impf'],'impf')],
 ['pcond','I','Sentence types','Open conditions: present',()=>B('condP',[])],
 ['fcond','I','Sentence types','Open conditions: future',()=>B('condF',[])],
+['nisi','I','Sentence types','nisi (unless, except)',gNisi],
 ['perf','I','Verbs','Perfect active',()=>gAct('perf')],
 ['imp','I','Verbs','Commands: the imperative (active and passive)',()=>B('imp',chance(.3)?['pass']:[])],
 ['neg','I','Verbs','Negative commands: nōlī and nōlīte + infinitive',()=>B('imp',chance(.4)?['neg','pass']:['neg'])],
+['histpres','I','Verbs','Historical present (a past story told in the present)',gHistPres],
+['idiom','I','Verbs','Idioms: iter facere and in animō habēre',gIdiom],
 ['plup','II','Verbs','Pluperfect and future perfect active',()=>gAct(R(['plup','plup','futp']))],
 ['perfpas','II','Verbs','Perfect, pluperfect, future perfect passive',()=>gPass({t:R(['perf','perf','plup','futp'])})],
 ['dep','II','Verbs','Deponent verbs',()=>gTrans({v:R(DEPS),t:R(['pres','impf','fut','perf']),pron:1})],

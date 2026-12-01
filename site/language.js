@@ -38,7 +38,7 @@ function buildCharts(){
 }
 function renderCharts(){} // the charts never change
 /* ---------- identify the use (js/identify.js) ---------- */
-const ID_TOPIC={gen:'genposs',gendat:'genposs',genpart:'genpart',genso:'genso',genmat:'genmat',cause:'cause',placeFrom:'placeFrom',sep:'sep',agent:'agent',means:'means',accomp:'accomp',manner:'manner',placeWhere:'placeWhere',acc:'acc',placeTo:'placeTo',dat:'dat',datref:'datref'};
+const ID_TOPIC={gen:'genposs',gendat:'genposs',genpart:'genpart',genso:'genso',genmat:'genmat',cause:'cause',resp:'resp',placeFrom:'placeFrom',sep:'sep',agent:'agent',means:'means',accomp:'accomp',manner:'manner',placeWhere:'placeWhere',acc:'acc',placeTo:'placeTo',dat:'dat',datref:'datref'};
 const normU=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z ]/g,' ').replace(/\b(genitive|ablative|accusative|dative|gen|abl|acc|dat|case|use|usage|of|the|a|an|it|is|its|this|type)\b/g,' ').replace(/\s+/g,' ').trim();
 const isPrepTok=t=>t&&t.vocab&&(/\(\+(acc|abl)\)/.test(t.vocab)||t.la==='cum');
 function phraseOf(qq,tok){const i=qq.tokens.indexOf(tok),p=qq.tokens[i-1];return(isPrepTok(p)?p.la+' ':'')+qq.tokens.slice(i,i+1+(tok.span||0)).map(t=>t.la).join(' ')}
