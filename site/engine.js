@@ -1399,13 +1399,22 @@ function gradeLatin(q,input){
   return clash.length?{ok:false,essential:clash}:{ok:true,macron:true};
 }
 const normE=s=>s.toLowerCase().replace(/\([^)]*\)/g,' ').replace(/[’‘]/g,"'").replace(/\bdon't\b/g,'do not').replace(/[^a-z' ]/g,' ').replace(/\b(the|a|an)\b/g,' ').replace(/\b(am|are|is) able to\b/g,'can').replace(/\b(was|were) able to\b/g,'could').replace(/\bought to\b/g,'should').replace(/\baway from\b/g,'from').replace(/\byou all\b|\by'all\b|\byou guys\b/g,'you').replace(/\b(his|her|their|its|my|our|your|o)\b/g,' ').replace(/\s+/g,' ').trim();
+/* Possessives (your, his, her ...) the student supplied that the sentence doesn't contain. Latin often leaves a possessive unsaid when
+   the owner is clear from context, and standard grammars accept supplying it in English, so these never cost a point (normE ignores
+   them); they only earn an "It's implied" note. Sentences that teach possessives (q.posNeed) expect the word, so they get no note. */
+const POSS_RE=/\b(your|yours|his|her|hers|their|theirs|its|my|mine|our|ours)\b/g;
+function addedPoss(q,input){
+  if(q.posNeed)return[];
+  const raw=String(input).toLowerCase().replace(/\([^)]*\)/g,' '),have=[q.en,...(q.enAlt||[]),...(q.alts||[]).flat()].join(' ').toLowerCase();
+  return[...new Set(raw.match(POSS_RE)||[])].filter(w=>!new RegExp('\\b'+w+'\\b').test(have));
+}
 function gradeEnglish(q,input){
   const u=normE(input);if(!u)return{ok:false,empty:true};
   if(q.posNeed){const raw=String(input).toLowerCase().replace(/\([^)]*\)/g,' ');if(!q.posNeed.some(w=>new RegExp('\\b'+w+'\\b').test(raw)))return{ok:false}}
   for(const base of [q.en,...(q.enAlt||[])]){
     let vs=[base];
     for(const g of q.alts||[]){const re=new RegExp('\\b'+g[0].replace(/[()]/g,'\\$&')+'(?![a-z])');vs=vs.flatMap(v=>re.test(v)?g.map(a=>v.replace(re,a)):[v]);if(vs.length>4000)vs=vs.slice(0,4000);}
-    if(vs.some(v=>normE(v)===u))return{ok:true};
+    if(vs.some(v=>normE(v)===u)){const w=addedPoss(q,input);return w.length?{ok:true,implied:{words:w,note:''}}:{ok:true};}
   }
   return{ok:false};
 }
@@ -1413,4 +1422,4 @@ function makeQuestion(selected,mixed){return withEr(selected.has('d2er'),()=>mak
 function makeFocused(selected,focus){return withEr(selected.has('d2er'),()=>makeFocused0(selected,focus))}
 function makeBuilt(frames,ings,per,focus){return withEr(ings.has('er'),()=>makeBuilt0(frames,ings,per,focus))}
 setEr(false);
-if(typeof module!=='undefined')module.exports={setEr,setLimit,makeBuilt,makeFocused,TOPIC_PLAN,FRAME_ONLY,FRAME_NOT,B,FRAMES,ING_ALL,latinOf,TOPICS,makeQuestion,grade,gradeLatin,gradeEnglish,NOUNS,VERBS,ADJ,nf,vf,af,cf};
+if(typeof module!=='undefined')module.exports={addedPoss,setEr,setLimit,makeBuilt,makeFocused,TOPIC_PLAN,FRAME_ONLY,FRAME_NOT,B,FRAMES,ING_ALL,latinOf,TOPICS,makeQuestion,grade,gradeLatin,gradeEnglish,NOUNS,VERBS,ADJ,nf,vf,af,cf};
