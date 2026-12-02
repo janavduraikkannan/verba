@@ -1415,30 +1415,36 @@ function addedPoss(q,input){
   const raw=String(input).toLowerCase().replace(/\([^)]*\)/g,' '),have=[q.en,...(q.enAlt||[]),...(q.alts||[]).flat()].join(' ').toLowerCase();
   return[...new Set(raw.match(POSS_RE)||[])].filter(w=>!new RegExp('\\b'+w+'\\b').test(have));
 }
-/* The two "accept it when it isn't literal" settings (Verba's options bar; js/boot.js sets them). On: such an answer is correct and the
-   feedback says it isn't literal. Off: the same answer is incorrect, and the feedback still says why it was close. */
-const ACCEPT={implied:true,typo:true};
-function setAccept(o){Object.assign(ACCEPT,o)}
 function gradeEnglish(q,input){
   const u=normE(input);if(!u)return{ok:false,empty:true};
   if(q.posNeed){const raw=String(input).toLowerCase().replace(/\([^)]*\)/g,' ');if(!q.posNeed.some(w=>new RegExp('\\b'+w+'\\b').test(raw)))return{ok:false}}
-  const hit=list=>{for(const base of list){
+  const forms=list=>{const out=[];for(const base of list){
     let vs=[base];
     for(const g of q.alts||[]){const re=new RegExp('\\b'+g[0].replace(/[()]/g,'\\$&')+'(?![a-z])');vs=vs.flatMap(v=>re.test(v)?g.map(a=>v.replace(re,a)):[v]);if(vs.length>4000)vs=vs.slice(0,4000);}
-    if(vs.some(v=>normE(v)===u))return true}return false};
+    out.push(...vs)}return out};
+  const hit=list=>forms(list).some(v=>normE(v)===u);
   if(hit([q.en,...(q.enAlt||[])])){
     const w=addedPoss(q,input);
     if(!w.length)return{ok:true};
-    return ACCEPT.implied?{ok:true,implied:{words:w,note:''}}:{ok:false,impliedOff:{words:w,note:''}};
+    return{ok:true,implied:{words:w,note:''}};
   }
   if(q.enImpl&&hit(q.enImpl)){
     const imp={words:[],kind:'tense',note:'Hope looks forward, so English adds “will” (or “would” after a past verb) even though the Latin infinitive is in the present.'};
-    return ACCEPT.implied?{ok:true,implied:imp}:{ok:false,impliedOff:imp};
+    return{ok:true,implied:imp};
   }
+  /* A stray -s on a verb right after an explicit plural or first/second person subject (They sees, We loves): the number is already
+     shown by the pronoun and the Latin was understood, so it is a slip, not a different sentence. Counted, with a note and the literal answer. */
+  const ut=u.split(' ');
+  for(const v of forms([q.en,...(q.enAlt||[]),...(q.enImpl||[])])){const vt=normE(v).split(' ');
+    if(vt.length!==ut.length)continue;
+    const d=ut.map((w,i)=>w===vt[i]?-1:i).filter(i=>i>=0);
+    if(d.length===1){const i=d[0];
+      if(i>0&&/^(they|we|you|i)$/.test(vt[i-1])&&ut[i-1]===vt[i-1]&&(ut[i]===vt[i]+'s'||ut[i]===vt[i]+'es'))
+        return{ok:true,implied:{words:[],kind:'typo',note:'You wrote “'+ut[i]+'”; with “'+vt[i-1]+'” the verb is “'+vt[i]+'”. Counted as a slip, since your Latin was understood.'}};}}
   return{ok:false};
 }
 function makeQuestion(selected,mixed){return withEr(selected.has('d2er'),()=>makeQuestion0(selected,mixed))}
 function makeFocused(selected,focus){return withEr(selected.has('d2er'),()=>makeFocused0(selected,focus))}
 function makeBuilt(frames,ings,per,focus){return withEr(ings.has('er'),()=>makeBuilt0(frames,ings,per,focus))}
 setEr(false);
-if(typeof module!=='undefined')module.exports={addedPoss,setAccept,ACCEPT,setEr,setLimit,makeBuilt,makeFocused,TOPIC_PLAN,FRAME_ONLY,FRAME_NOT,B,FRAMES,ING_ALL,latinOf,TOPICS,makeQuestion,grade,gradeLatin,gradeEnglish,NOUNS,VERBS,ADJ,nf,vf,af,cf};
+if(typeof module!=='undefined')module.exports={addedPoss,setEr,setLimit,makeBuilt,makeFocused,TOPIC_PLAN,FRAME_ONLY,FRAME_NOT,B,FRAMES,ING_ALL,latinOf,TOPICS,makeQuestion,grade,gradeLatin,gradeEnglish,NOUNS,VERBS,ADJ,nf,vf,af,cf};

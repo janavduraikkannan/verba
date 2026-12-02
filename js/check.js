@@ -32,9 +32,7 @@ async function checkT(){
     busy=false;$('check').disabled=false;if(cur!==q)return;
     if(aiR&&aiR.ok){
       const imp=impliedOf(q,e2l,inp.value,aiR.implied),typ=aiR.typo?{words:[],kind:'typo',note:aiR.typo}:null;
-      if(imp&&!ACCEPT.implied)r={ok:false,ai:true,impliedOff:imp};
-      else if(typ&&!ACCEPT.typo)r={ok:false,ai:true,typoOff:typ};
-      else r={ok:true,ai:true,implied:imp||typ};
+      r={ok:true,ai:true,implied:imp||typ};
     }
   }
   const counts=r.ok&&!q.leaked;
@@ -43,8 +41,7 @@ async function checkT(){
   const model=`<span class="la">${esc(e2l?q.latin:cap(q.en)+q.end)}</span>`,order=e2l?TXT.anyOrder:'';
   const why=aiR&&aiR.reason?`<br>${latH(aiR.reason)}`:aiErr?`<br>The AI check failed (${esc(aiErr)}), so only the built-in checker ran.`:'';
   let li;
-  if(r.impliedOff||r.typoOff)li=resultLine(r,model,why,order,e2l,inp);
-  else if(r.ai&&r.implied)li=impliedLine(r,model,'');
+  if(r.ai&&r.implied)li=impliedLine(r,model,'');
   else if(r.ai)li=`<li class="ok"><b class="ok">Correct.</b>${why} The site's version: ${model}</li>`;
   else li=resultLine(r,model,why,order,e2l,inp);
   if(q.leaked&&r.ok)li=`<li class="mac"><b class="mac">Correct, but not counted.</b> Your answer was right, but a question you asked before answering was too leading, so this one doesn't count toward your score.${why} ${model}</li>`;

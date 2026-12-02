@@ -72,7 +72,7 @@ function refreshFromStore(){
   tFocus.clear();store.get('tFocus',[]).forEach(id=>selected.has(id)&&tFocus.add(id));tFocusUI();
   bFrames.clear();store.get('bFrames',[]).forEach(x=>bFrames.add(x));bIngs.clear();store.get('bIngs',[]).forEach(x=>bIngs.add(x));bFocus.clear();store.get('bFocus',[]).forEach(x=>(bFrames.has(x)||bIngs.has(x))&&bFocus.add(x));focusUI();
   document.querySelectorAll('#frames input').forEach(b=>b.checked=bFrames.has(b.value));document.querySelectorAll('#ings input').forEach(b=>b.checked=bIngs.has(b.value));
-  $('per').value=store.get('per','2');$('limit').checked=store.get('limit',SITE.limitDefault);acceptUI();$('prov').value=store.get('prov','auto');
+  $('per').value=store.get('per','2');$('limit').checked=store.get('limit',SITE.limitDefault);$('prov').value=store.get('prov','auto');
   advanced=store.get('keyadv',false);keysUI(true);
   try{if($('acct').open&&!$('profBody').contains(document.activeElement))profUI()}catch(e){}
   const m0=document.querySelector(`input[name=mode][value=${store.get('mode','e2l')}]`);if(m0)m0.checked=true;
