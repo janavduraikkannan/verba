@@ -79,7 +79,8 @@ function makeIdentify0(){
 /* js/check.js checkT(): the feedback line for a checked translation (r: the grader's result) */
 function resultLine(r,model,why,order,e2l,inp){
   let li;
-  if(r.ok&&r.implied)li=impliedLine(r,model,order);
+  if(r.impliedOff||r.typoOff)li=notLiteralOffLine(r,model,order,why);
+  else if(r.ok&&r.implied)li=impliedLine(r,model,order);
   else if(r.ok&&!r.macron)li=`<li class="ok"><b class="ok">Correct.</b> ${model}</li>`;
   else if(r.ok)li=`<li class="mac"><b class="ok">Correct</b>, <b class="mac">but check the macrons.</b> With every macron: ${model}</li>`;
   else if(r.essential)li=`<li class="bad"><b class="bad">Incorrect: a macron matters here.</b> <span class="la">${esc(r.essential.join(', '))}</span> is a different form. The answer is ${model}</li>`;
@@ -88,10 +89,23 @@ function resultLine(r,model,why,order,e2l,inp){
 }
 /* js/check.js checkT(): what an answer that is right only because the Latin implies a word counts as (e.g. your in "Show your money") */
 function impliedOf(q,e2l,input,aiNote){const words=e2l?[]:addedPoss(q,input);return words.length||aiNote?{words,note:aiNote||''}:null}
-/* Full credit, with the note that it's implied and the literal translation (the site's own version of the sentence) */
+/* What a not-literal answer is, in words: r.implied / r.impliedOff / r.typoOff all hold {words, note, kind} */
+function notLiteralSaid(i){
+  const w=i.words||[];
+  if(i.note)return latH(i.note);
+  if(w.length)return`Latin often leaves a possessive unsaid when the owner is clear from context, and standard Latin grammars accept supplying it in English. You added ${w.map(x=>'<b>'+esc(x)+'</b>').join(', ')}, which isn’t a separate word in the Latin.`;
+  return'';
+}
+/* Full credit, with the note that it isn't literal and the literal translation (the site's own version of the sentence).
+   kind 'typo': the Latin was understood and only the English spelling slipped (e.g. lead for led). Anything else is an implied word or tense. */
 function impliedLine(r,model,order){
-  const w=r.implied.words||[],said=r.implied.note?latH(r.implied.note):w.length?`Latin often leaves a possessive unsaid when the owner is clear from context, and standard Latin grammars accept supplying it in English. You added ${w.map(x=>'<b>'+esc(x)+'</b>').join(', ')}, which isn’t a separate word in the Latin.`:'';
-  return`<li class="ok"><b class="ok">Correct.</b> <b>It’s implied.</b> ${said}<br>Literal translation: ${model}${order||''}</li>`;
+  const i=r.implied,typo=i.kind==='typo';
+  return`<li class="ok"><b class="ok">Correct.</b> <b>${typo?'Counted despite a spelling slip.':'It’s implied.'}</b> ${notLiteralSaid(i)}<br>Literal translation: ${model}${order||''}</li>`;
+}
+/* The same answers when their setting is off in the options bar: not counted, but the feedback says why it was close and how to change that. */
+function notLiteralOffLine(r,model,order,why){
+  const typo=!!r.typoOff,i=r.typoOff||r.impliedOff,name=typo?'Accept spelling slips':'Accept implied translations';
+  return`<li class="bad"><b class="bad">Incorrect.</b> <b>${typo?'That looks like a spelling slip':'It’s implied'}</b>, but <b>${name}</b> is turned off in the options. ${notLiteralSaid(i)}<br>Literal translation: ${model}${order||''}<br><button class="btn quiet" id="override">Count my answer as correct</button></li>`;
 }
 /* js/check.js: typing helpers in the answer box and the question box, and the letter buttons */
 function setupTyping(){

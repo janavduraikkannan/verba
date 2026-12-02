@@ -1048,8 +1048,15 @@ const FRAMEGEN={
     ALT.push([' that ',' ']);
     const head=V(hv,ht,'act',hp),inner=withAdv(c,c.S0.en,engV(c.v,ht==='impf'?'impf':'pres',c.vc,c.S0.k?5:2));
     const ens=inner.map(e=>`${vo?vo.en+' ':''}${hE} ${engV(hv,ht,'act',hp)} that ${e}`);
+    /* Hope looks forward, so English says "will" (or "would" after a past verb) where the Latin has a bare present infinitive.
+       This is implied, not literal: it is accepted as an implied answer and the literal version stays the model. */
+    let impl;
+    if(hv.inf==='spērāre'&&c.vc!=='pass'){
+      const fi=ht==='impf'?'would '+c.v.e:engV(c.v,'fut',c.vc,c.S0.k?5:2);
+      impl=withAdv(c,c.S0.en,fi).map(e=>`${vo?vo.en+' ':''}${hE} ${engV(hv,ht,'act',hp)} that ${e}`);
+    }
     c.S0.toks[0].concept+=' (subject of the infinitive)';
-    return{tokens:[...(vo?[vo.tok]:[]),...(hS?[hS]:[]),head,...lat(c),c.verbT],ens,end:'.'};},
+    return{tokens:[...(vo?[vo.tok]:[]),...(hS?[hS]:[]),head,...lat(c),c.verbT],ens,impl,end:'.'};},
   imp(set){
     const used=[],vo=set.has('voc')||chance(.6)?mkVoc(used):null,pl=vo?vo.p===4:chance(.5),p=pl?4:1;
     const c=bClause(set,{used,noSubj:true,p,t:'pres'});if(!c||c.missing.length)return null;
@@ -1110,7 +1117,7 @@ function B(frame,ings,must){
     if(set.has('medsum')&&!['placeTo','placeFrom','placeWhere'].some(x=>set.has(x))&&chance(.6))set.add(R(['placeWhere','placeTo']));
     const r=FRAMEGEN[frame](set);
     if(r){
-      const q=S(r.tokens,r.ens[0],r.end);q.enAlt=r.ens.slice(1);q.altTokens=r.altTokens;q.ne=r.ne;q.extraVocab=r.extraVocab;
+      const q=S(r.tokens,r.ens[0],r.end);q.enAlt=r.ens.slice(1);q.enImpl=r.impl;q.altTokens=r.altTokens;q.ne=r.ne;q.extraVocab=r.extraVocab;
       q.and=r.tokens.some(t=>t.et);q.display=latinOf(r.tokens,{ne:r.ne,que:q.and&&chance(.5)});q.built=[frame,...list].filter(x=>x!=='gdat');
       if(POSNEED){q.posNeed=[...POSNEED];if(POSNEED.note){q.en+=POSNEED.note;q.enAlt=(q.enAlt||[]).map(e=>e+POSNEED.note)}}
       if(GDAT&&!set.has('dat')&&!set.has('datref')){const g=GDAT;q.enAlt.push(...r.ens.filter(e=>e.includes(g.full)).map(e=>tidy(e.replace(g.full,g.plain)+' '+g.forE)));q.gdat=1}
@@ -1408,13 +1415,25 @@ function addedPoss(q,input){
   const raw=String(input).toLowerCase().replace(/\([^)]*\)/g,' '),have=[q.en,...(q.enAlt||[]),...(q.alts||[]).flat()].join(' ').toLowerCase();
   return[...new Set(raw.match(POSS_RE)||[])].filter(w=>!new RegExp('\\b'+w+'\\b').test(have));
 }
+/* The two "accept it when it isn't literal" settings (Verba's options bar; js/boot.js sets them). On: such an answer is correct and the
+   feedback says it isn't literal. Off: the same answer is incorrect, and the feedback still says why it was close. */
+const ACCEPT={implied:true,typo:true};
+function setAccept(o){Object.assign(ACCEPT,o)}
 function gradeEnglish(q,input){
   const u=normE(input);if(!u)return{ok:false,empty:true};
   if(q.posNeed){const raw=String(input).toLowerCase().replace(/\([^)]*\)/g,' ');if(!q.posNeed.some(w=>new RegExp('\\b'+w+'\\b').test(raw)))return{ok:false}}
-  for(const base of [q.en,...(q.enAlt||[])]){
+  const hit=list=>{for(const base of list){
     let vs=[base];
     for(const g of q.alts||[]){const re=new RegExp('\\b'+g[0].replace(/[()]/g,'\\$&')+'(?![a-z])');vs=vs.flatMap(v=>re.test(v)?g.map(a=>v.replace(re,a)):[v]);if(vs.length>4000)vs=vs.slice(0,4000);}
-    if(vs.some(v=>normE(v)===u)){const w=addedPoss(q,input);return w.length?{ok:true,implied:{words:w,note:''}}:{ok:true};}
+    if(vs.some(v=>normE(v)===u))return true}return false};
+  if(hit([q.en,...(q.enAlt||[])])){
+    const w=addedPoss(q,input);
+    if(!w.length)return{ok:true};
+    return ACCEPT.implied?{ok:true,implied:{words:w,note:''}}:{ok:false,impliedOff:{words:w,note:''}};
+  }
+  if(q.enImpl&&hit(q.enImpl)){
+    const imp={words:[],kind:'tense',note:'Hope looks forward, so English adds “will” (or “would” after a past verb) even though the Latin infinitive is in the present.'};
+    return ACCEPT.implied?{ok:true,implied:imp}:{ok:false,impliedOff:imp};
   }
   return{ok:false};
 }
@@ -1422,4 +1441,4 @@ function makeQuestion(selected,mixed){return withEr(selected.has('d2er'),()=>mak
 function makeFocused(selected,focus){return withEr(selected.has('d2er'),()=>makeFocused0(selected,focus))}
 function makeBuilt(frames,ings,per,focus){return withEr(ings.has('er'),()=>makeBuilt0(frames,ings,per,focus))}
 setEr(false);
-if(typeof module!=='undefined')module.exports={addedPoss,setEr,setLimit,makeBuilt,makeFocused,TOPIC_PLAN,FRAME_ONLY,FRAME_NOT,B,FRAMES,ING_ALL,latinOf,TOPICS,makeQuestion,grade,gradeLatin,gradeEnglish,NOUNS,VERBS,ADJ,nf,vf,af,cf};
+if(typeof module!=='undefined')module.exports={addedPoss,setAccept,ACCEPT,setEr,setLimit,makeBuilt,makeFocused,TOPIC_PLAN,FRAME_ONLY,FRAME_NOT,B,FRAMES,ING_ALL,latinOf,TOPICS,makeQuestion,grade,gradeLatin,gradeEnglish,NOUNS,VERBS,ADJ,nf,vf,af,cf};

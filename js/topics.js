@@ -1,5 +1,7 @@
 /* SPDX-License-Identifier: AGPL-3.0-or-later
  * Copyright (C) 2026 janavduraikkannan and Linguae contributors */
+/* The two "accept it when it isn't literal" toggles (default on, saved to the account): show their saved state and tell the checker (site/engine.js). */
+function acceptUI(){const a=store.get('acceptImplied',true)!==false,t=store.get('acceptTypo',true)!==false;$('acceptImplied').checked=a;$('acceptTypo').checked=t;setAccept({implied:a,typo:t})}
 /* ---------- Start screen: topic levels, build-your-own lists, focus buttons and the start bar ---------- */
 function buildStart(){
   store.get('topics',[]).forEach(id=>TOPICS.some(t=>t.id===id)&&selected.add(id));
@@ -19,6 +21,7 @@ function buildStart(){
   const m0=document.querySelector(`input[name=mode][value=${store.get('mode','e2l')}]`);if(m0)m0.checked=true;
   $('legend').hidden=!TAUGHT.size;$('pickTaught').addEventListener('click',()=>{document.querySelectorAll('#levels input').forEach(b=>{if(TAUGHT.has(b.value)){b.checked=true;selected.add(b.value)}});sync()});
   $('limit').checked=store.get('limit',SITE.limitDefault);
+  acceptUI();['acceptImplied','acceptTypo'].forEach(id=>$(id).addEventListener('change',()=>{store.set(id,$(id).checked);acceptUI()}));
   $('prov').value=store.get('prov','auto');
   store.get('bFrames',[]).forEach(x=>FRAMES.some(f=>f[0]===x)&&bFrames.add(x));store.get('bIngs',[]).forEach(x=>ING_ALL.some(f=>f[0]===x)&&bIngs.add(x));
   store.get('bFocus',[]).forEach(x=>(bFrames.has(x)||bIngs.has(x))&&bFocus.add(x));
