@@ -32,4 +32,19 @@ console.log('checked',seen,'sentences with "your" added;',flagged,'flagged impli
  if(G.gradeEnglish({en:'They see the farmers',alts:[]},'They saw the farmers').ok)F3('tense change accepted');
  if(!G.gradeEnglish(qs,'They see that the farmers are beautiful.').ok||G.gradeEnglish(qs,'They see that the farmers are beautiful.').implied)F3('literal answer changed');
  console.log('agreement slips:',f3?f3+' failure(s)':'ok');if(f3)process.exitCode=1}
+/* ---- -ae genitive read as a dative after a verb of giving, and a one-letter slip inside a word ---- */
+{let f4=0;const F4=m=>{f4++;console.log('FAIL',m)};
+ const qd={en:'They were thinking that the boys of the daughter were giving back the wagons',enAlt:['They were thinking that the boys were giving back the wagons to the daughter'],alts:[]};
+ let r=G.gradeEnglish(qd,'They were thinking that the boys were giving back the wagons to the daughter');if(!r.ok||r.implied)F4('dative reading not a plain correct');
+ r=G.gradeEnglish(qd,'They were thinking that the bots were giving back the wagons to the daughter');if(!r.ok||!r.implied||r.implied.kind!=='typo')F4('bots + dative not accepted as a slip');
+ r=G.gradeEnglish(qd,'They were thinking that the boys of the daughetr were giving back the wagons');if(!r.ok||!r.implied||r.implied.kind!=='typo')F4('transposed letters not a slip');
+ if(G.gradeEnglish(qd,'They were thinking that the bosy of the daughter were giving back the wagons').ok)F4('swapped ending letters accepted');
+ if(G.gradeEnglish(qd,'They were thinking that the toys were giving back the wagons to the daughter').ok)F4('first-letter change accepted');
+ if(G.gradeEnglish(qd,'They were thinking that the boy were giving back the wagons to the daughter').ok)F4('number change accepted');
+ if(G.gradeEnglish(qd,'They were thinking that the boys were giving back the wagons to the mother').ok)F4('wrong noun accepted');
+ if(G.gradeEnglish({en:'He loved the farmer',alts:[]},'He loved the farmed').ok)F4('ending change accepted as a slip');
+ let n=0;for(let i=0;i<6000&&n<25;i++){let q5;try{q5=G.makeBuilt(new Set(['is']),new Set(['genposs']),2,null)}catch(e){continue}
+  const d=(q5.enAlt||[]).find(e=>/ to (the|a) \w+$/.test(e));if(!d)continue;n++;const g=G.gradeEnglish(q5,d);if(!g.ok||g.implied)F4('generated dative reading refused: '+d)}
+ if(!n)F4('no generated dative readings found');
+ console.log('dative/slip:',f4?f4+' failure(s)':'ok ('+n+' generated)');if(f4)process.exitCode=1}
 console.log(fails?fails+' failure(s)':'all passed');process.exit(fails||process.exitCode?1:0);

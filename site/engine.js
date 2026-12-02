@@ -310,7 +310,7 @@ function V(v,t,vc,p,g,xc=[]){
 function s3(b){const[w,...r]=b.split(' ');const x=/(s|sh|ch|x|o)$/.test(w)?w+'es':/[^aeiou]y$/.test(w)?w.slice(0,-1)+'ies':w+'s';return[x,...r].join(' ')}
 const beP=p=>['am','are','is','are','are','are'][p], beQ=p=>['was','were','was','were','were','were'][p];
 const be=(t,p)=>t==='pres'?beP(p):t==='impf'?beQ(p):'will be';
-let ALT=[],GDAT=null,POSNEED=null;
+let ALT=[],GDAT=null,GDATV=null,POSNEED=null;
 /* Uses of the cases (types), from the class notes */
 const USES={
  gen:{name:'Genitive',word:'genitive',list:[
@@ -916,6 +916,7 @@ function bClause0(set,o={}){
         const gk=set.has('gdat')?0:kOf(g),plain=en,full=`${en} of ${npE(g,gk)}`;toks.push(N(g,1,gk,'genposs'));
         ALT.push([full,`${possE(g,gk)} ${aE?aE+' ':''}${k?n.ep:n.e}`]);en=full;
         if(g.d==='1'&&gk===0&&s==='o')GDAT={full,plain,forE:'for '+npE(g,0)};
+        else if(g.d==='1'&&gk===0)GDATV={full,plain,to:npE(g,0)}; // -ae is also dative: after a verb of giving, "the daughter's boys" can be "... to the daughter"
       }
     }
     if(where.que===s){
@@ -1111,7 +1112,7 @@ function B(frame,ings,must){
   if(only)list=list.filter(x=>only.includes(x));list=list.filter(x=>!not.includes(x));
   if(list.includes('fut')&&list.includes('impf')){const drop=must==='fut'?'impf':must==='impf'?'fut':R(['fut','impf']);list=list.filter(x=>x!==drop)}
   for(let tries=0;tries<60;tries++){
-    const set=new Set(list);GDAT=null;POSNEED=null;
+    const set=new Set(list);GDAT=null;GDATV=null;POSNEED=null;
     if(set.has('agent'))set.add('pass');
     if(set.has('town')&&!['placeTo','placeFrom','placeWhere','sep'].some(x=>set.has(x)))set.add(R(['placeTo','placeFrom']));
     if(set.has('medsum')&&!['placeTo','placeFrom','placeWhere'].some(x=>set.has(x))&&chance(.6))set.add(R(['placeWhere','placeTo']));
@@ -1121,6 +1122,8 @@ function B(frame,ings,must){
       q.and=r.tokens.some(t=>t.et);q.display=latinOf(r.tokens,{ne:r.ne,que:q.and&&chance(.5)});q.built=[frame,...list].filter(x=>x!=='gdat');
       if(POSNEED){q.posNeed=[...POSNEED];if(POSNEED.note){q.en+=POSNEED.note;q.enAlt=(q.enAlt||[]).map(e=>e+POSNEED.note)}}
       if(GDAT&&!set.has('dat')&&!set.has('datref')){const g=GDAT;q.enAlt.push(...r.ens.filter(e=>e.includes(g.full)).map(e=>tidy(e.replace(g.full,g.plain)+' '+g.forE)));q.gdat=1}
+      if(GDAT&&!set.has('dat')&&!set.has('datref')&&r.tokens.some(t=>GIVE.includes(String(t.lemma).split(/[ ,]/)[0]))){const g=GDAT;q.enAlt.push(...r.ens.filter(e=>e.includes(g.full)).map(e=>tidy(e.replace(g.full,g.plain)+' to '+g.forE.slice(4))))}
+      if(GDATV&&!set.has('dat')&&!set.has('datref')&&r.tokens.some(t=>GIVE.includes(String(t.lemma).split(/[ ,]/)[0]))){const g=GDATV;q.enAlt.push(...r.ens.filter(e=>e.includes(g.full)).map(e=>tidy(e.replace(g.full,g.plain)+' to '+g.to)));q.gdat=1}
       return q;
     }
     if(tries>8&&tries%4===0&&list.length>1){const drop=list.map((x,i)=>i).filter(i=>list[i]!==must);if(drop.length)list.splice(R(drop),1);}
@@ -1441,6 +1444,16 @@ function gradeEnglish(q,input){
     if(d.length===1){const i=d[0];
       if(i>0&&/^(they|we|you|i)$/.test(vt[i-1])&&ut[i-1]===vt[i-1]&&(ut[i]===vt[i]+'s'||ut[i]===vt[i]+'es'))
         return{ok:true,implied:{words:[],kind:'typo',note:'You wrote “'+ut[i]+'”; with “'+vt[i-1]+'” the verb is “'+vt[i]+'”. Counted as a slip, since your Latin was understood.'}};}}
+  /* One letter wrong in the middle of a word (bots for boys): a typing slip, not a different word, when the rest of the sentence matches.
+     Word endings are never slipped (sees/seen, farmer/farmed carry grammar), and neither are first letters (boys/toys). */
+  for(const v of forms([q.en,...(q.enAlt||[]),...(q.enImpl||[])])){const vt=normE(v).split(' ');
+    if(vt.length!==ut.length)continue;
+    const d=ut.map((w,i)=>w===vt[i]?-1:i).filter(i=>i>=0);
+    if(d.length===1){const a=ut[d[0]],b=vt[d[0]];
+      if(a.length===b.length&&a.length>=4&&/^[a-z]+$/.test(a+b)){
+        const ix=[...a].map((c,i)=>c===b[i]?-1:i).filter(i=>i>=0);
+        const sub1=ix.length===1&&ix[0]>=1&&ix[0]<=a.length-2,swap=ix.length===2&&ix[1]===ix[0]+1&&a[ix[0]]===b[ix[1]]&&a[ix[1]]===b[ix[0]]&&ix[0]>=1&&ix[1]<=a.length-2;
+        if(sub1||swap)return{ok:true,implied:{words:[],kind:'typo',note:'You wrote “'+a+'”; the word is “'+b+'”. Counted as a spelling slip, since your Latin was understood.'}};}}}
   return{ok:false};
 }
 function makeQuestion(selected,mixed){return withEr(selected.has('d2er'),()=>makeQuestion0(selected,mixed))}
