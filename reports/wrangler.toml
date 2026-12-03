@@ -1,0 +1,21 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 janavduraikkannan and Linguae contributors
+name = "verba-reports"
+main = "worker.js"
+compatibility_date = "2026-10-01"
+
+[triggers]
+crons = ["20 3 * * *"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "verba-reports"
+database_id = "REPLACE-WITH-THE-ID-FROM-`wrangler d1 create verba-reports`"
+
+[[ratelimits]]
+name = "LIMITER"
+namespace_id = "7302"
+simple = { limit = 20, period = 60 }
+
+# The dashboard password is NOT stored here. Set it once with:
+#   npx wrangler secret put DASH_TOKEN
