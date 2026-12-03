@@ -112,10 +112,16 @@ function bindPwSet(px,done){
     $(px+'Go').disabled=true;msg('Saving… (this takes a second)');
     try{await setPasswordLogin(u,pw);msg(`Saved! You can now log in on any device with @${board.handle} and your password.`,'ok');done&&done()}catch(e){msg(e.message,'bad')}finally{if($(px+'Go'))$(px+'Go').disabled=false}};
 }
+/* The Account square in the top row: "Register" when signed out; otherwise the username and a dot (green synced, red sync problem, spinner while syncing). */
+function acctBtnUI(){
+  const b=$('acctbtn'),on=!!acct.key,name=(window.board&&board.handle)||'',st=!on?'off':acct.busy>0?'sync':acct.err?'bad':'ok';
+  b.dataset.state=st;$('acctlbl').textContent=on?(name||'Account'):'Register';
+  b.setAttribute('aria-label',on?`Account${name?' '+name:''}: ${{sync:'syncing',bad:'problem syncing',ok:'synced'}[st]}`:'Register or log in');
+  b.title=on?({sync:'Syncing…',bad:acct.err||'There is a problem syncing',ok:'Synced'+(acct.last?' at '+acct.last.toLocaleTimeString():'')}[st]):'Make a free account, or log in';
+}
 function acctUI(force){
   try{keysUI()}catch(e){}
-  $('acctbtn').classList.toggle('on',!!acct.key);$('acctlbl').textContent=acct.key?'Synced':'Account';
-  $('acctbtn').setAttribute('aria-label',acct.key?'Account: synced':'Account: not signed in');
+  acctBtnUI();
   if(!$('acct').open)return;
   const B=$('acctBody');
   if(!force&&((B.contains(document.activeElement)&&document.activeElement.tagName==='INPUT')||($('lgForm')&&$('lgForm').innerHTML)))return; // don't wipe a form someone is using

@@ -47,7 +47,7 @@ const TXT={
 };
 /* pieces of index.html (filled in by js/site-fill.js) */
 const HTML={
-  nav:"<a class=\"brand\" href=\"./\" aria-label=\"Verba home\"><svg class=\"gi\" aria-hidden=\"true\"><use href=\"#gi-greek-temple\"/></svg><b class=\"lw\" data-en=\"words\">Verba</b><span>Latin</span></a><a class=\"langsw alllang\" href=\"../linguae/\" title=\"Linguae: every language site, with one account\">All languages</a><a class=\"langsw\" href=\"../palabras/\" title=\"Same account, separate XP: practice Spanish on Palabras\">Español ↗</a>",
+  nav:"<a class=\"brand\" href=\"./\" aria-label=\"Verba home\"><svg class=\"gi\" aria-hidden=\"true\"><use href=\"#gi-greek-temple\"/></svg><b class=\"lw\" data-en=\"words\">Verba</b><span>Latin</span></a>",
   boardTitle:"Leaderboard",
   heroP:"Sentences built fresh from Latin I Honors through AP Latin. Earn XP, keep your streak alive, and ask Fēlix when you're stuck.",
   heroBubble:"<span class=\"lw\" tabindex=\"0\" data-en=\"hello!\">Salvē</span>! I'm <span class=\"lw\" tabindex=\"0\" data-en=\"lucky (my name; fēlēs means cat)\">Fēlix</span>. Pick some topics and let's go.",
