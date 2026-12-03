@@ -55,14 +55,13 @@ document.documentElement.setAttribute("data-theme",t);})();
           </g>
         </svg>
       </button>
-  <button class="tbtn" id="setbtn" type="button" aria-haspopup="dialog" aria-label="Settings" title="Settings"><svg class="gi" aria-hidden="true"><use href="#gi-cog"/></svg></button>
   <button class="tbtn acctbtn" id="acctbtn" type="button" aria-haspopup="dialog" data-state="off"><svg class="gi" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="4.5" fill="currentColor"/><path d="M3 21.5c0-5 4-8 9-8s9 3 9 8z" fill="currentColor"/></svg><i class="dot" aria-hidden="true"></i></button>
+  <button class="tbtn" id="setbtn" type="button" aria-haspopup="dialog" aria-label="Settings" title="Settings"><svg class="gi" aria-hidden="true"><use href="#gi-cog"/></svg></button>
   </div>
 </header>
 <dialog class="acct keysdlg" id="keysdlg" aria-labelledby="keysTitle">
   <button class="x" type="button" id="keysClose" aria-label="Close">×</button>
   <h2 id="keysTitle">AI keys</h2>
-  <label class="advsw"><input type="checkbox" id="advOn"> Advanced mode: use several keys, in ranked order</label>
   <p class="hint" style="margin:0">Every time the site asks the AI something, it tries key 1 first. If a key fails, the site moves down the list until one works and tells you. Keys you turn off are skipped until you turn them back on here.</p>
   <ol id="klist"></ol>
   <button class="kbtn" type="button" id="kadd">+ Add another key</button>
@@ -164,32 +163,29 @@ document.documentElement.setAttribute("data-theme",t);})();
 
 <div class="wrap" id="pageview" hidden></div>
 
-<div class="bar" id="bar">
-  <div class="wrap">
-    <fieldset>
-      <legend>Exercise</legend>
-      <label><input type="radio" name="mode" value="e2l" checked> English to <template data-s="lang"></template></label>
-      <label><input type="radio" name="mode" value="l2e"> <template data-s="lang"></template> to English</label>
-    </fieldset>
-    <div class="aikeys">
-      <div class="kline" id="simplekey">
-        <label>AI provider <select id="prov" style="font:inherit;background:var(--wash);color:var(--ink);border:1px solid var(--line);border-radius:4px;padding:5px 8px"><option value="auto">Detect from key</option><optgroup label="Free keys"><option value="groq">Groq</option><option value="gemini">Google Gemini</option><option value="openrouter">OpenRouter</option><option value="cerebras">Cerebras</option><option value="mistral">Mistral</option><option value="huggingface">Hugging Face</option><option value="cohere">Cohere</option></optgroup><optgroup label="Paid keys"><option value="openai">OpenAI (ChatGPT)</option><option value="anthropic">Anthropic (Claude)</option><option value="xai">xAI (Grok)</option><option value="gonka">Gonka Broker</option></optgroup></select></label>
-        <span class="keyfield"><label>AI API key <input type="password" id="key" autocomplete="off" placeholder="Paste an API key" style="background:var(--wash);border:1px solid var(--line);border-radius:4px;padding:6px 10px;width:15em;max-width:52vw"></label><a class="info" href="keys.html" target="_blank" rel="noopener" title="Which AI keys work?" aria-label="Which AI keys work? Opens in a new tab">i</a></span>
-      </div>
-      <div class="kline" id="advkey" hidden><span><b>AI keys:</b> <span id="advsum"></span></span><button type="button" class="kbtn" id="kedit">Edit keys</button><a class="info" href="keys.html" target="_blank" rel="noopener" title="Which AI keys work?" aria-label="Which AI keys work? Opens in a new tab">i</a></div>
-      <div class="kline kopts">
-        <label id="kRemBl"><input type="checkbox" id="kRemB"> Remember key(s) on this browser</label>
-        <label id="kRemAl"><input type="checkbox" id="kRemA"> <span id="kRemAt">Save key(s) to my account</span></label>
-        <button type="button" class="kbtn" id="kguide">Start onboarding</button>
-        <button type="button" class="kbtn" id="kadv">Advanced: several keys</button>
-      </div>
-    </div>
-    <div class="go">
+<div class="bottomrow" id="bar">
+  <div class="sq modesq" role="radiogroup" aria-label="Exercise">
+    <label><input type="radio" name="mode" value="e2l" checked><span class="mseg" data-sqclip="13">English to <template data-s="lang"></template></span></label>
+    <label><input type="radio" name="mode" value="l2e"><span class="mseg" data-sqclip="13"><template data-s="lang"></template> to English</span></label>
+  </div>
+  <div class="go">
+    <button class="sq kguide" id="kguide" type="button">Start onboarding</button>
+    <div class="goline">
       <span class="hint" id="keymsg" style="color:var(--bad)"></span><span class="hint" id="count">Choose at least one topic</span>
       <button class="btn" id="startbtn" disabled>Start practice</button>
     </div>
   </div>
 </div>
+<details class="aidet" id="aiDet" hidden>
+  <summary>AI</summary>
+  <div class="aikeys">
+    <div class="kline" id="advkey"><span><b>AI keys:</b> <span id="advsum"></span></span><button type="button" class="kbtn" id="kedit">Edit keys</button><a class="info" href="keys.html" target="_blank" rel="noopener" title="Which AI keys work?" aria-label="Which AI keys work? Opens in a new tab">i</a></div>
+    <div class="kline kopts">
+      <label id="kRemBl"><input type="checkbox" id="kRemB"> Remember key(s) on this browser</label>
+      <label id="kRemAl"><input type="checkbox" id="kRemA"> <span id="kRemAt">Save key(s) to my account</span></label>
+    </div>
+  </div>
+</details>
 <script src="js/site-fill.js"></script>
 <script src="site/engine.js"></script>
 <script src="js/usemode.js"></script>

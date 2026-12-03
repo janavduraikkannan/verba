@@ -36,6 +36,7 @@
     const s=el.previousElementSibling;s.setAttribute('width',w+4);s.setAttribute('height',h+4);
     s.querySelector('.sh').setAttribute('d',path(w+4,h+4,r+2,2,2));
     s.querySelector('.ol').setAttribute('d',path(w+4,h+4,r+2,0,0))};
+  const clipOnly=el=>{const w=el.offsetWidth,h=el.offsetHeight;if(w)el.style.clipPath=`path('${path(w,h,parseFloat(el.dataset.sqclip)||12)}')`};
   const ro=window.ResizeObserver?new ResizeObserver(es=>es.forEach(e=>draw(e.target))):null;
   document.querySelectorAll('.sq').forEach(el=>{
     el.classList.add('sqjs');
@@ -44,4 +45,5 @@
     s.setAttribute('class','sqbg');s.setAttribute('aria-hidden','true');s.innerHTML='<path class="sh"/><path class="ol"/>';
     el.replaceWith(w);w.append(s,el);
     ro?ro.observe(el):draw(el)});
+  document.querySelectorAll('[data-sqclip]').forEach(el=>{ro?new ResizeObserver(()=>clipOnly(el)).observe(el):clipOnly(el)});
 })();
