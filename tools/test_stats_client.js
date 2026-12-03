@@ -5,7 +5,11 @@
    Serve the folder that holds the four sites first (default http://127.0.0.1:8100):
      (cd .. && python3 -m http.server 8100)
    Requests to the real counter are intercepted and answered locally, so this never writes to the live database. */
-const puppeteer = require('puppeteer-core');
+let puppeteer;
+try { puppeteer = require('puppeteer-core'); } catch (e) {
+  console.log('Skipped: this browser test needs puppeteer-core (npm i puppeteer-core, then set NODE_PATH to its node_modules) and system Chrome. See the top of this file.');
+  process.exit(0);
+}
 const BASE = process.env.BASE || 'http://127.0.0.1:8100';
 const HIT = 'https://verba-stats.janav-durai.workers.dev/hit';
 const sleep = ms => new Promise(r => setTimeout(r, ms));
