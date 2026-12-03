@@ -13,7 +13,6 @@ const SITE={
   proudFace:"fish", // the face shown when setup is done
   board:"board", otherBoard:"boardes", // this site's Firestore leaderboard, and the one checked before freeing a username
   acctIcon:"centurion-helmet", // game-icons symbol on the Account button (the sprite in index.html has them all)
-  limitDefault:true, // whether the bar's checkbox (#limit) starts ticked
   confetti:['#A9442A','#2E5E66','#946A10','#5A7A2C','#E9DEC7'],
   laurea:["Laurea", "laurel crown: completed AP Latin"], honors:["Honōrēs", "honors"], // [word, meaning] for the AP tag and the honors heading
   pageAccent:"#2E5E66", pageButton:"#A9442A" // link and button colours on keys.html and getkey.html
@@ -58,7 +57,7 @@ const HTML={
   macLabel:"Insert a long vowel",
   macHint:"or type - after a vowel: a- becomes ā",
   credits:"Icons by Lorc and Delapouite from <a href=\"https://game-icons.net\" target=\"_blank\" rel=\"noopener\">game-icons.net</a> (CC BY 3.0). Theme switch after Adam Argyle (web.dev, Apache 2.0) with Feather Icons. Confetti by <a href=\"https://github.com/catdad/canvas-confetti\" target=\"_blank\" rel=\"noopener\">canvas-confetti</a>.",
-  limit:"<label><input type=\"checkbox\" id=\"limit\" checked> Only 1st and 2nd declension nouns and adjectives</label> <label title=\"puer, ager, vir, magister, liber; pulcher, miser. Also turned on by the 2nd declension -er topic or builder item.\"><input type=\"checkbox\" id=\"ermode\"> Include -er/-ir nouns and adjectives</label>"
+  limit:"<label title=\"puer, ager, vir, magister, liber; pulcher, miser. Also turned on by the 2nd declension -er topic or builder item.\"><input type=\"checkbox\" id=\"ermode\"> Include -er/-ir nouns and adjectives</label>"
 };
 /* ---------- courses and topics ---------- */
 const LEVELS=[['I','Latin I Honors'],['II','Latin II Honors'],['III','Latin III Honors'],['AP','AP Latin']];

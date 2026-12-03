@@ -16,7 +16,7 @@ async function tryStart(){
   start();
 }
 function start(){
-  store.set('mode',modeSel());store.set('limit',$('limit').checked);setLimit($('limit').checked);
+  store.set('mode',modeSel());setLimit(!(selected.has('d3')||selected.has('d45'))); // 1st/2nd declension unless a 3rd, 4th or 5th declension topic is picked
   stats.right=stats.total=stats.streak=0;
   $('start').hidden=true;$('bar').hidden=true;$('drill').hidden=false;window.scrollTo(0,0);next();
 }

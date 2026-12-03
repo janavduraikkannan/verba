@@ -18,7 +18,6 @@ function buildStart(){
     boxes.forEach(b=>{b.checked=on;on?selected.add(b.value):(selected.delete(b.value),tFocus.delete(b.value))});tFocusUI();sync();});
   const m0=document.querySelector(`input[name=mode][value=${store.get('mode','e2l')}]`);if(m0)m0.checked=true;
   $('legend').hidden=!TAUGHT.size;$('pickTaught').addEventListener('click',()=>{document.querySelectorAll('#levels input').forEach(b=>{if(TAUGHT.has(b.value)){b.checked=true;selected.add(b.value)}});sync()});
-  $('limit').checked=store.get('limit',SITE.limitDefault);
   $('prov').value=store.get('prov','auto');
   store.get('bFrames',[]).forEach(x=>FRAMES.some(f=>f[0]===x)&&bFrames.add(x));store.get('bIngs',[]).forEach(x=>ING_ALL.some(f=>f[0]===x)&&bIngs.add(x));
   store.get('bFocus',[]).forEach(x=>(bFrames.has(x)||bIngs.has(x))&&bFocus.add(x));
