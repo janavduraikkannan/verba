@@ -10,7 +10,7 @@ crons = ["20 3 * * *"]
 [[d1_databases]]
 binding = "DB"
 database_name = "verba-reports"
-database_id = "REPLACE-WITH-THE-ID-FROM-`wrangler d1 create verba-reports`"
+database_id = "74e67f5f-8489-4f37-96b0-10f552a7da2b"
 
 [[ratelimits]]
 name = "LIMITER"

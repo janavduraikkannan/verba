@@ -27,7 +27,7 @@ One row per report in the D1 table `reports`: the time received, the site (`verb
 
 ## Redeploying
 
-`npx wrangler deploy` from this folder (put the real D1 id in `wrangler.toml` first), or upload the three `.js` files as modules in the Cloudflare dashboard. The only secret is `DASH_TOKEN`, the dashboard password, which lives only in Cloudflare (Workers & Pages, `verba-reports`, Settings, Variables and Secrets). To rotate it, set a new value and sign in again. The database is `verba-reports` (D1); to start it from scratch, run `schema.sql` against it.
+`npx wrangler deploy` from this folder or upload the three `.js` files as modules in the Cloudflare dashboard. The only secret is `DASH_TOKEN`, the dashboard password, which lives only in Cloudflare (Workers & Pages, `verba-reports`, Settings, Variables and Secrets). To rotate it, set a new value and sign in again. The database is `verba-reports` (D1); to start it from scratch, run `schema.sql` against it.
 
 ## Reading and fixing reports
 
