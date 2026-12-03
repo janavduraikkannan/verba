@@ -961,7 +961,7 @@ A **preposition** is a small word placed before a noun. In Latin, each prepositi
      {"k":"la","p":"Translate into Latin: The girl sits near the house.","a":["Puella prope casam sedet."],"w":"The preposition decides the case of the noun after it.","g":[["puella, -ae, f.","girl"],["prope (+acc)","near"],["casa, -ae, f.","house"],["sedēre, -eō","to sit"]]},
     ]},
    ]},
-  {id:"decl12",title:"The 1st and 2nd declensions in full",blurb:"Every ending together, including -er nouns and the genitive forms.",t:["d1","d2","tricky"],
+  {id:"decl12",title:"The 1st and 2nd declensions in full",blurb:"Every ending together, including -er nouns and the genitive forms.",t:["d12","d1","d2","tricky"],
    body:`Here are all the endings together. The genitive forms are included so the chart is complete. Their uses come in a later lesson.
 
 |~ 1st and 2nd declension endings
@@ -1022,6 +1022,84 @@ One more spelling note: *dea* and *fīlia* use *-ābus* in the dative and ablati
      {"k":"mc","p":"*virōrum* is...","o":["genitive plural","accusative plural","dative plural","nominative plural"],"a":0,"w":"-ōrum is 2nd declension genitive plural.","g":[["vir, -ī, m.","man"]]},
      {"k":"mc","p":"*nautam* is...","o":["accusative singular","nominative singular","genitive plural","accusative plural"],"a":0,"w":"-am is accusative singular, even for a masculine noun.","g":[["nauta, -ae, m.","sailor"]]},
      {"k":"mc","p":"*agrōs* is...","o":["accusative plural","dative plural","nominative plural","genitive plural"],"a":0,"w":"-ōs is accusative plural.","g":[["ager, agrī, m.","field"]]},
+    ]},
+   ]},
+  {id:"ernouns",title:"Nouns and adjectives in -er and -ir",blurb:"2nd declension words with no -us: puer, ager, vir, pulcher, miser.",t:["d2er"],
+   body:`Most masculine 2nd declension nouns end in *-us*. A few end in **-er** or **-ir** instead, and so do some adjectives. Only the nominative singular looks different. Every other form uses the ordinary 2nd declension endings.
+
+# Nouns in -er and -ir
+
+: puer, puerī, m. = boy
+: vir, virī, m. = man
+: ager, agrī, m. = field
+: magister, magistrī, m. = teacher
+: liber, librī, m. = book
+
+The genitive tells you the stem. Some words keep the *e* all the way through, and some drop it. You can't guess which, so learn the genitive with the word.
+
+|~ Keeping the e and dropping the e
+|Case|puer (keeps the e)|ager (drops the e)|
+|Nom. sg.|puer|ager|
+|Acc. sg.|puer[[um]]|agr[[um]]|
+|Dat. sg.|puer[[ō]]|agr[[ō]]|
+|Nom. pl.|puer[[ī]]|agr[[ī]]|
+
+The vocative of these nouns is the same as the nominative, so you call a boy *Puer!* and a man *Vir!*. Only nouns in *-us* change to *-e*.
+
+?1
+
+# Adjectives in -er
+
+Some adjectives follow the same pattern. Their masculine nominative singular has no *-us*, and the feminine and neuter are the same as for *bonus, bona, bonum*.
+
+: pulcher, pulchra, pulchrum = beautiful (drops the e)
+: miser, misera, miserum = wretched (keeps the e)
+
+A dictionary lists all three nominative forms, so the second one shows you whether the *e* stays.
+
+?2
+
+# Putting it together
+
+When an -er adjective describes an -er noun, they agree in gender, number and case, but they don't have to look alike. In *puer pulcher*, both are masculine nominative singular, and in *agrum pulchrum*, both are accusative singular.
+
+?3`,
+   q:[
+    {s:"Write a case and number of a noun in -er or -ir",b:[
+     {"k":"la","p":"Write the accusative plural of *ager*.","a":["agrōs"],"w":"The accusative plural of *ager* is *agrōs*.","g":[["ager, agrī, m.","field"]]},
+     {"k":"la","p":"Write the dative plural of *puer*.","a":["puerīs"],"w":"The dative plural of *puer* is *puerīs*.","g":[["puer, -ī, m.","boy"]]},
+     {"k":"la","p":"Write the genitive plural of *magister*.","a":["magistrōrum"],"w":"The genitive plural of *magister* is *magistrōrum*.","g":[["magister, -trī, m.","teacher"]]},
+     {"k":"la","p":"Write the accusative plural of *vir*.","a":["virōs"],"w":"The accusative plural of *vir* is *virōs*.","g":[["vir, -ī, m.","man"]]},
+     {"k":"la","p":"Write the ablative singular of *liber*.","a":["librō"],"w":"The ablative singular of *liber* is *librō*.","g":[["liber, librī, m.","book"]]},
+     {"k":"la","p":"Write the ablative plural of *ager*.","a":["agrīs"],"w":"The ablative plural of *ager* is *agrīs*.","g":[["ager, agrī, m.","field"]]},
+     {"k":"la","p":"Write the accusative singular of *magister*.","a":["magistrum"],"w":"The accusative singular of *magister* is *magistrum*.","g":[["magister, -trī, m.","teacher"]]},
+     {"k":"la","p":"Write the ablative plural of *puer*.","a":["puerīs"],"w":"The ablative plural of *puer* is *puerīs*.","g":[["puer, -ī, m.","boy"]]},
+     {"k":"la","p":"Write the dative singular of *vir*.","a":["virō"],"w":"The dative singular of *vir* is *virō*.","g":[["vir, -ī, m.","man"]]},
+     {"k":"la","p":"Write the accusative plural of *liber*.","a":["librōs"],"w":"The accusative plural of *liber* is *librōs*.","g":[["liber, librī, m.","book"]]},
+    ]},
+    {s:"Choose the adjective form that agrees with an -er noun",b:[
+     {"k":"mc","p":"Choose: *puerī ___* (wretched)","o":["*miserī*","*miser*","*miserae*","*miserōs*"],"a":0,"w":"Masculine nominative plural.","g":[["puer, -ī, m.","boy"],["miser misera miserum","wretched"]]},
+     {"k":"mc","p":"Choose: *puellam ___* (beautiful)","o":["*pulchram*","*pulchrum*","*pulchra*","*pulchrās*"],"a":0,"w":"Feminine accusative singular.","g":[["puella, -ae, f.","girl"],["pulcher pulchra pulchrum","beautiful"]]},
+     {"k":"mc","p":"Choose: *librō ___* (beautiful)","o":["*pulchrō*","*pulchrā*","*pulchrum*","*pulchrī*"],"a":0,"w":"Masculine ablative singular.","g":[["liber, librī, m.","book"],["pulcher pulchra pulchrum","beautiful"]]},
+     {"k":"mc","p":"Choose: *virī ___* (beautiful)","o":["*pulchrī*","*pulcher*","*pulchrae*","*pulchrōs*"],"a":0,"w":"Masculine nominative plural.","g":[["vir, -ī, m.","man"],["pulcher pulchra pulchrum","beautiful"]]},
+     {"k":"mc","p":"Choose: *agrōs ___* (beautiful)","o":["*pulchrōs*","*pulchrī*","*pulchrās*","*pulcher*"],"a":0,"w":"Masculine accusative plural.","g":[["ager, agrī, m.","field"],["pulcher pulchra pulchrum","beautiful"]]},
+     {"k":"mc","p":"Choose: *magistrō ___* (wretched)","o":["*miserō*","*miserum*","*miserā*","*miserī*"],"a":0,"w":"Masculine dative singular.","g":[["magister, -trī, m.","teacher"],["miser misera miserum","wretched"]]},
+     {"k":"mc","p":"Choose: *puellīs ___* (beautiful)","o":["*pulchrīs*","*pulchrās*","*pulchrae*","*pulchrōs*"],"a":0,"w":"Dative or ablative plural.","g":[["puella, -ae, f.","girl"],["pulcher pulchra pulchrum","beautiful"]]},
+     {"k":"mc","p":"Choose: *puellae ___* (wretched)","o":["*miserae*","*miserī*","*miserās*","*miserum*"],"a":0,"w":"Feminine nominative plural.","g":[["puella, -ae, f.","girl"],["miser misera miserum","wretched"]]},
+     {"k":"mc","p":"Choose: *virōrum ___* (wretched)","o":["*miserōrum*","*miserārum*","*miserōs*","*miserī*"],"a":0,"w":"Masculine genitive plural.","g":[["vir, -ī, m.","man"],["miser misera miserum","wretched"]]},
+     {"k":"mc","p":"Choose: *puerōs ___* (wretched)","o":["*miserōs*","*miserī*","*miserās*","*miser*"],"a":0,"w":"Masculine accusative plural.","g":[["puer, -ī, m.","boy"],["miser misera miserum","wretched"]]},
+    ]},
+    {s:"Translate a sentence with a noun or adjective in -er or -ir",b:[
+     {"k":"en","p":"Translate into English: *Puer librum legit.*","a":["The boy reads the book.","The boy is reading the book.","The boy does read the book."],"w":"Adjectives and nouns agree in gender, number and case, even when their endings differ.","g":[["puer, -ī, m.","boy"],["liber, librī, m.","book"],["legere, -ō","to read"]]},
+     {"k":"la","p":"Translate into Latin: The teacher praises the boys.","a":["Magister puerōs laudat."],"w":"Adjectives and nouns agree in gender, number and case, even when their endings differ.","g":[["magister, -trī, m.","teacher"],["puer, -ī, m.","boy"],["laudāre, -ō","to praise"]]},
+     {"k":"en","p":"Translate into English: *Vir miser in agrō labōrat.*","a":["The wretched man works in the field.","The wretched man is working in the field.","The wretched man does work in the field."],"w":"Adjectives and nouns agree in gender, number and case, even when their endings differ.","g":[["vir, -ī, m.","man"],["miser misera miserum","wretched"],["in","in, on (+abl); into (+acc)"],["ager, agrī, m.","field"],["labōrāre, -ō","to work"]]},
+     {"k":"la","p":"Translate into Latin: The boys hear the teacher.","a":["Puerī magistrum audiunt."],"w":"Adjectives and nouns agree in gender, number and case, even when their endings differ.","g":[["puer, -ī, m.","boy"],["magister, -trī, m.","teacher"],["audīre, -iō","to hear"]]},
+     {"k":"en","p":"Translate into English: *Virī pulchrum agrum spectant.*","a":["The men watch the beautiful field.","The men are watching the beautiful field.","The men do watch the beautiful field."],"w":"Adjectives and nouns agree in gender, number and case, even when their endings differ.","g":[["vir, -ī, m.","man"],["pulcher pulchra pulchrum","beautiful"],["ager, agrī, m.","field"],["spectāre, -ō","to watch"]]},
+     {"k":"la","p":"Translate into Latin: The teachers carry the books.","a":["Magistrī librōs portant."],"w":"Adjectives and nouns agree in gender, number and case, even when their endings differ.","g":[["magister, -trī, m.","teacher"],["liber, librī, m.","book"],["portāre, -ō","to carry"]]},
+     {"k":"en","p":"Translate into English: *Puella pulchra virum spectat.*","a":["The beautiful girl watches the man.","The beautiful girl is watching the man.","The beautiful girl does watch the man."],"w":"Adjectives and nouns agree in gender, number and case, even when their endings differ.","g":[["puella, -ae, f.","girl"],["pulcher pulchra pulchrum","beautiful"],["vir, -ī, m.","man"],["spectāre, -ō","to watch"]]},
+     {"k":"la","p":"Translate into Latin: The farmer works in the fields.","a":["Agricola in agrīs labōrat."],"w":"Adjectives and nouns agree in gender, number and case, even when their endings differ.","g":[["agricola, -ae, m.","farmer"],["in","in, on (+abl); into (+acc)"],["ager, agrī, m.","field"],["labōrāre, -ō","to work"]]},
+     {"k":"en","p":"Translate into English: *Puer miser cum magistrō ambulat.*","a":["The wretched boy walks with the teacher.","The wretched boy is walking with the teacher.","The wretched boy does walk with the teacher."],"w":"Adjectives and nouns agree in gender, number and case, even when their endings differ.","g":[["puer, -ī, m.","boy"],["miser misera miserum","wretched"],["cum (+abl)","with"],["magister, -trī, m.","teacher"],["ambulāre, -ō","to walk"]]},
+     {"k":"la","p":"Translate into Latin: The girls write a beautiful book.","a":["Puellae librum pulchrum scrībunt."],"w":"Adjectives and nouns agree in gender, number and case, even when their endings differ.","g":[["puella, -ae, f.","girl"],["liber, librī, m.","book"],["pulcher pulchra pulchrum","beautiful"],["scrībere, -ō","to write"]]},
     ]},
    ]},
   {id:"agreement",title:"Noun-adjective agreement",blurb:"How adjectives match the nouns they describe.",t:["adj12"],

@@ -117,7 +117,3 @@ function vocabWords(v){
   const enW=en.split(/[;,]/)[0].replace(/\([^)]*\)/g,'').replace(/\s+/g,' ').trim()||en;
   return{la:laW,en:enW};
 }
-
-/* the -er/-ir option in the bottom bar is remembered on this browser */
-(function(){const c=document.getElementById('ermode');if(!c)return;try{c.checked=localStorage.getItem('verba-er')==='1'}catch(e){}
-  c.addEventListener('change',()=>{try{localStorage.setItem('verba-er',c.checked?'1':'')}catch(e){}})})();

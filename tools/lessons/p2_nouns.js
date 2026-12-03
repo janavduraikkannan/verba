@@ -269,6 +269,52 @@ One more spelling note: *dea* and *fīlia* use *-ābus* in the dative and ablati
 mc('Identify the possible cases of an ambiguous noun form',[
 ['*puellae* could be...','genitive singular, dative singular or nominative plural',['only nominative plural','accusative plural or dative plural','ablative singular or accusative singular'],'1st declension -ae has three uses.'],['*amīcī* could be...','genitive singular or nominative plural',['dative singular or accusative plural','only nominative plural','ablative plural or dative plural'],'2nd declension -ī has two uses.'],['*dōna* could be...','nominative plural or accusative plural',['nominative singular','ablative singular','genitive plural'],'Neuter plural nominative and accusative end in -a.'],['*amīcō* could be...','dative singular or ablative singular',['accusative plural','nominative singular','genitive plural'],'2nd declension -ō has two uses.'],['*puellīs* could be...','dative plural or ablative plural',['accusative plural','genitive singular','nominative plural'],'-īs has two uses.'],['*templum* could be...','nominative singular or accusative singular',['only accusative singular','genitive plural','dative singular'],'Neuter nominative and accusative match.'],['*puellārum* is...','genitive plural',['dative plural','accusative plural','ablative plural'],'-ārum is 1st declension genitive plural.'],['*virōrum* is...','genitive plural',['accusative plural','dative plural','nominative plural'],'-ōrum is 2nd declension genitive plural.'],['*nautam* is...','accusative singular',['nominative singular','genitive plural','accusative plural'],'-am is accusative singular, even for a masculine noun.'],['*agrōs* is...','accusative plural',['dative plural','nominative plural','genitive plural'],'-ōs is accusative plural.']])]},
 
+{id:'ernouns',title:'Nouns and adjectives in -er and -ir',blurb:'2nd declension words with no -us: puer, ager, vir, pulcher, miser.',body:`
+Most masculine 2nd declension nouns end in *-us*. A few end in **-er** or **-ir** instead, and so do some adjectives. Only the nominative singular looks different. Every other form uses the ordinary 2nd declension endings.
+
+# Nouns in -er and -ir
+
+: puer, puerī, m. = boy
+: vir, virī, m. = man
+: ager, agrī, m. = field
+: magister, magistrī, m. = teacher
+: liber, librī, m. = book
+
+The genitive tells you the stem. Some words keep the *e* all the way through, and some drop it. You can't guess which, so learn the genitive with the word.
+
+|~ Keeping the e and dropping the e
+|Case|puer (keeps the e)|ager (drops the e)|
+|Nom. sg.|puer|ager|
+|Acc. sg.|puer[[um]]|agr[[um]]|
+|Dat. sg.|puer[[ō]]|agr[[ō]]|
+|Nom. pl.|puer[[ī]]|agr[[ī]]|
+
+The vocative of these nouns is the same as the nominative, so you call a boy *Puer!* and a man *Vir!*. Only nouns in *-us* change to *-e*.
+
+?1
+
+# Adjectives in -er
+
+Some adjectives follow the same pattern. Their masculine nominative singular has no *-us*, and the feminine and neuter are the same as for *bonus, bona, bonum*.
+
+: pulcher, pulchra, pulchrum = beautiful (drops the e)
+: miser, misera, miserum = wretched (keeps the e)
+
+A dictionary lists all three nominative forms, so the second one shows you whether the *e* stays.
+
+?2
+
+# Putting it together
+
+When an -er adjective describes an -er noun, they agree in gender, number and case, but they don't have to look alike. In *puer pulcher*, both are masculine nominative singular, and in *agrum pulchrum*, both are accusative singular.
+
+?3
+`,q:[nq('Write a case and number of a noun in -er or -ir',[['ager',3,1],['puer',2,1],['magister',1,1],['vir',3,1],['liber',4,0],['ager',4,1],['magister',3,0],['puer',4,1],['vir',2,0],['liber',3,1]]),
+mc('Choose the adjective form that agrees with an -er noun',[
+['Choose: *puerī ___* (wretched)','*miserī*',['*miser*','*miserae*','*miserōs*'],'Masculine nominative plural.'],['Choose: *puellam ___* (beautiful)','*pulchram*',['*pulchrum*','*pulchra*','*pulchrās*'],'Feminine accusative singular.'],['Choose: *librō ___* (beautiful)','*pulchrō*',['*pulchrā*','*pulchrum*','*pulchrī*'],'Masculine ablative singular.'],['Choose: *virī ___* (beautiful)','*pulchrī*',['*pulcher*','*pulchrae*','*pulchrōs*'],'Masculine nominative plural.'],['Choose: *agrōs ___* (beautiful)','*pulchrōs*',['*pulchrī*','*pulchrās*','*pulcher*'],'Masculine accusative plural.'],['Choose: *magistrō ___* (wretched)','*miserō*',['*miserum*','*miserā*','*miserī*'],'Masculine dative singular.'],['Choose: *puellīs ___* (beautiful)','*pulchrīs*',['*pulchrās*','*pulchrae*','*pulchrōs*'],'Dative or ablative plural.'],['Choose: *puellae ___* (wretched)','*miserae*',['*miserī*','*miserās*','*miserum*'],'Feminine nominative plural.'],['Choose: *virōrum ___* (wretched)','*miserōrum*',['*miserārum*','*miserōs*','*miserī*'],'Masculine genitive plural.'],['Choose: *puerōs ___* (wretched)','*miserōs*',['*miserī*','*miserās*','*miser*'],'Masculine accusative plural.']]),
+tr('Translate a sentence with a noun or adjective in -er or -ir',[
+['Puer librum legit.','The boy <read> the book.'],['Magister puerōs laudat.','The teacher <praise> the boys.'],['Vir miser in agrō labōrat.','The wretched man <work> in the field.'],['Puerī magistrum audiunt.','The boys <hear:p> the teacher.'],['Virī pulchrum agrum spectant.','The men <watch:p> the beautiful field.'],['Magistrī librōs portant.','The teachers <carry:p> the books.'],['Puella pulchra virum spectat.','The beautiful girl <watch> the man.'],['Agricola in agrīs labōrat.','The farmer <work> in the fields.'],['Puer miser cum magistrō ambulat.','The wretched boy <walk> with the teacher.'],['Puellae librum pulchrum scrībunt.','The girls <write:p> a beautiful book.']],'Adjectives and nouns agree in gender, number and case, even when their endings differ.')]},
+
 {id:'agreement',title:'Noun-adjective agreement',blurb:'How adjectives match the nouns they describe.',body:`
 An **adjective** describes a noun. In Latin it must **agree** with its noun in three ways: **gender**, **number** and **case**.
 

@@ -158,9 +158,8 @@ function applyNounFilter(){NOUNS.length=0;NOUNS.push(...ALLN.filter(n=>NDEC.incl
 /* on: 1st/2nd declension adjectives only. digits: which noun declensions may appear (default 1st/2nd when on, all when off) */
 function setLimit(on,digits){LIMIT=on;NDEC=digits||(on?'12':'12345');applyNounFilter();}
 function setEr(on){ER=!!on;applyNounFilter();}
-const erGlobal=()=>typeof document!=='undefined'&&!!(document.getElementById('ermode')||{}).checked;
 /* entry points choose whether -er words are allowed; calls made inside them keep that choice */
-function withEr(on,fn){if(ER_LOCK)return fn();setEr(on||erGlobal());ER_LOCK=true;try{return fn()}finally{ER_LOCK=false}}
+function withEr(on,fn){if(ER_LOCK)return fn();setEr(on);ER_LOCK=true;try{return fn()}finally{ER_LOCK=false}}
 const have=names=>names.map(nn).filter(n=>NOUNS.includes(n));
 function nf(n,c,k){
   if(c===5){ if(k===0&&n.d==='2') return n.stem.endsWith('i')?n.stem.slice(0,-1)+'ī':n.stem+'e'; c=0; }

@@ -56,8 +56,7 @@ const HTML={
   usesHead:"Uses of the cases <span class=\"hint\">Closed on every new problem. Opening one voids extra credit for that case.</span>",
   macLabel:"Insert a long vowel",
   macHint:"or type - after a vowel: a- becomes ā",
-  credits:"Icons by Lorc and Delapouite from <a href=\"https://game-icons.net\" target=\"_blank\" rel=\"noopener\">game-icons.net</a> (CC BY 3.0). Theme switch after Adam Argyle (web.dev, Apache 2.0) with Feather Icons. Confetti by <a href=\"https://github.com/catdad/canvas-confetti\" target=\"_blank\" rel=\"noopener\">canvas-confetti</a>.",
-  limit:"<label title=\"puer, ager, vir, magister, liber; pulcher, miser. Also turned on by the 2nd declension -er topic or builder item.\"><input type=\"checkbox\" id=\"ermode\"> Include -er/-ir nouns and adjectives</label>"
+  credits:"Icons by Lorc and Delapouite from <a href=\"https://game-icons.net\" target=\"_blank\" rel=\"noopener\">game-icons.net</a> (CC BY 3.0). Theme switch after Adam Argyle (web.dev, Apache 2.0) with Feather Icons. Confetti by <a href=\"https://github.com/catdad/canvas-confetti\" target=\"_blank\" rel=\"noopener\">canvas-confetti</a>."
 };
 /* ---------- courses and topics ---------- */
 const LEVELS=[['I','Latin I Honors'],['II','Latin II Honors'],['III','Latin III Honors'],['AP','AP Latin']];
