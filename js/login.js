@@ -115,7 +115,7 @@ function bindPwSet(px,done){
 /* The Account square in the top row: "Register" when signed out; otherwise the username and a dot (green synced, red sync problem, spinner while syncing). */
 function acctBtnUI(){
   const b=$('acctbtn'),on=!!acct.key,name=(window.board&&board.handle)||'',st=!on?'off':acct.busy>0?'sync':acct.err?'bad':'ok';
-  b.dataset.state=st;$('acctlbl').textContent=on?(name||'Account'):'Register';
+  b.dataset.state=st;
   b.setAttribute('aria-label',on?`Account${name?' '+name:''}: ${{sync:'syncing',bad:'problem syncing',ok:'synced'}[st]}`:'Register or log in');
   b.title=on?({sync:'Syncing…',bad:acct.err||'There is a problem syncing',ok:'Synced'+(acct.last?' at '+acct.last.toLocaleTimeString():'')}[st]):'Make a free account, or log in';
 }

@@ -488,8 +488,10 @@ dialog.acct .warnbox ul{margin:4px 0 0;padding-left:18px}dialog.acct .warnbox li
 
 /* ---------- top row: floating squircles, no bar ---------- */
 body{padding-top:calc(76px + env(safe-area-inset-top,0px))}
-.toprow{position:fixed;top:calc(10px + env(safe-area-inset-top,0px));left:0;right:0;z-index:25;display:flex;align-items:center;flex-wrap:wrap;gap:10px 12px;padding:0 max(16px,calc((100vw - 1180px)/2 + 20px));pointer-events:none}
+.toprow{position:fixed;top:calc(10px + env(safe-area-inset-top,0px));left:0;right:0;z-index:25;display:flex;align-items:center;flex-wrap:wrap;gap:10px 12px;padding:0 14px;pointer-events:none}
 .toprow>*{pointer-events:auto}
+.trmid{flex:1;display:flex;align-items:center;justify-content:space-evenly;gap:8px;min-width:0}
+.trright{display:flex;align-items:center;gap:6px}
 .sq{--sqr:14px;position:relative;isolation:isolate;border:2px solid var(--line);border-radius:var(--sqr);box-shadow:2px 2px 0 var(--line2);background-color:var(--surface);background-image:var(--paper);color:var(--ink)}
 @supports (corner-shape:squircle){.sq:not(.sqjs){corner-shape:squircle;border-radius:calc(var(--sqr)*2)}}
 .sq.sqjs{border-color:transparent;box-shadow:none;border-radius:0}
@@ -522,12 +524,12 @@ button.chip{cursor:pointer}
 .sitemenu a:hover,.sitemenu a:focus-visible{background:var(--surface2)}
 .sitemenu a[aria-current=page]{background:var(--wash);box-shadow:inset 3px 0 var(--accent2)}
 .sitemenu hr{border:0;border-top:2px dotted var(--line);margin:4px 6px}
-.acctsq .lbl{max-width:11em;overflow:hidden;text-overflow:ellipsis}
-.acctsq .gi{color:var(--accent2)}
 .dot{flex:none;width:10px;height:10px;border-radius:50%;background:var(--muted)}
-.acctsq[data-state=ok] .dot{background:var(--ok)}
-.acctsq[data-state=bad] .dot{background:var(--bad)}
-.acctsq[data-state=sync] .dot{background:none;border:2px solid var(--line2);border-top-color:var(--muted);animation:spin .8s linear infinite;width:12px;height:12px;box-sizing:border-box}
+.acctbtn{position:relative}
+.acctbtn .dot{position:absolute;right:6px;bottom:6px;box-sizing:border-box;border:2px solid var(--bg);width:13px;height:13px}
+.acctbtn[data-state=ok] .dot{background:var(--ok)}
+.acctbtn[data-state=bad] .dot{background:var(--bad)}
+.acctbtn[data-state=sync] .dot{background:none;border:2px solid var(--line2);border-top-color:var(--muted);animation:spin .8s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 .tbtn{width:44px;height:44px;border:0;background:none;color:var(--accent2);display:grid;place-items:center;cursor:pointer;padding:0;border-radius:50%;filter:drop-shadow(0 0 3px var(--bg)) drop-shadow(0 0 6px var(--bg));transition:transform .15s}
 .tbtn:hover{transform:scale(1.1)}
@@ -537,11 +539,14 @@ button.chip{cursor:pointer}
 @media (hover:none){.tbtn.theme-toggle{--size:44px}}
 @media (max-width:700px){
   body{padding-top:calc(118px + env(safe-area-inset-top,0px))}
-  .toprow{gap:8px;padding:0 12px}
+  .toprow{gap:8px;padding:0 10px}
+  .trmid{order:3;flex:1 0 100%}
+  .brandwrap{margin-right:auto}
   .chip,.brandsq{height:40px;padding:0 11px 0 8px;gap:6px;font-size:.95rem}
   .chip .gi{width:22px;height:22px}
   .brand b{font-size:1.3rem}
   .tbtn{width:40px;height:40px}.tbtn.theme-toggle{--size:40px}
   .chip .xpw{display:none}
 }
-@media (max-width:520px){.chip .rank{display:none}.acctsq .lbl{max-width:6.5em}.sitemenu{min-width:min(250px,calc(100vw - 24px))}}
+@media (max-width:520px){.chip .rank{display:none}.sitemenu{min-width:min(250px,calc(100vw - 24px))}}
+@media (max-width:480px){.brand span:not(.lw){display:none}.tbtn{width:36px;height:36px}.tbtn.theme-toggle{--size:36px}}

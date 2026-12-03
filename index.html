@@ -29,10 +29,12 @@ document.documentElement.setAttribute("data-theme",t);})();
     <div class="sq brandsq"><template data-s="nav"></template><button class="sitebtn" id="sitebtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="sitemenu" aria-label="Switch to another language site"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
     <nav class="sitemenu" id="sitemenu" aria-label="Language sites" hidden></nav>
   </div>
+  <div class="trmid">
   <div class="sq chip golink" id="hudStreak" role="link" tabindex="0" title="Days in a row with at least one correct answer"><svg class="gi ic-flame" aria-hidden="true"><use href="#gi-fluffy-flame"/></svg><span id="hudDays">0</span></div>
   <div class="sq chip golink" id="hudLevel" role="link" tabindex="0" title="See all ranks and how XP works"><svg class="gi ic-crown" aria-hidden="true"><use href="#gi-laurel-crown"/></svg><span id="hudLv">1</span><span class="rank" id="hudRank"></span></div>
   <div class="sq chip golink" id="hudXPchip" role="link" tabindex="0" title="Earn XP for every correct answer; streaks give bonus XP"><svg class="gi ic-star" aria-hidden="true"><use href="#gi-round-star"/></svg><span id="hudXP">0</span><span class="xpw">XP</span></div>
-  <button class="sq chip acctsq" id="acctbtn" type="button" aria-haspopup="dialog" data-state="off"><svg class="gi" aria-hidden="true"><use data-s-attr="href=acctIcon"/></svg><span class="lbl" id="acctlbl">Register</span><i class="dot" aria-hidden="true"></i></button>
+  </div>
+  <div class="trright">
   <button class="tbtn" id="boardbtn" type="button" aria-haspopup="dialog" aria-label="Leaderboard" title="Leaderboard"><svg class="gi" aria-hidden="true"><use href="#gi-trophy"/></svg></button>
   <button class="theme-toggle tbtn" id="theme-toggle" type="button" aria-label="light" aria-live="polite">
         <svg class="sun-and-moon" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24">
@@ -54,6 +56,8 @@ document.documentElement.setAttribute("data-theme",t);})();
         </svg>
       </button>
   <button class="tbtn" id="setbtn" type="button" aria-haspopup="dialog" aria-label="Settings" title="Settings"><svg class="gi" aria-hidden="true"><use href="#gi-cog"/></svg></button>
+  <button class="tbtn acctbtn" id="acctbtn" type="button" aria-haspopup="dialog" data-state="off"><svg class="gi" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="4.5" fill="currentColor"/><path d="M3 21.5c0-5 4-8 9-8s9 3 9 8z" fill="currentColor"/></svg><i class="dot" aria-hidden="true"></i></button>
+  </div>
 </header>
 <dialog class="acct keysdlg" id="keysdlg" aria-labelledby="keysTitle">
   <button class="x" type="button" id="keysClose" aria-label="Close">×</button>
