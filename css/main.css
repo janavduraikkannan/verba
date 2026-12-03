@@ -488,9 +488,9 @@ dialog.acct .warnbox ul{margin:4px 0 0;padding-left:18px}dialog.acct .warnbox li
 
 /* ---------- top row: floating squircles, no bar ---------- */
 body{padding-top:calc(76px + env(safe-area-inset-top,0px))}
-.toprow{position:fixed;top:calc(10px + env(safe-area-inset-top,0px));left:0;right:0;z-index:25;display:flex;align-items:center;flex-wrap:wrap;gap:10px 12px;padding:0 14px;pointer-events:none}
+.toprow{position:fixed;top:calc(10px + env(safe-area-inset-top,0px));left:0;right:0;z-index:25;display:flex;align-items:center;flex-wrap:wrap;gap:10px 12px;padding:0 14px;justify-content:space-between;pointer-events:none}
 .toprow>*{pointer-events:auto}
-.trmid{flex:1;display:flex;align-items:center;justify-content:space-evenly;gap:8px;min-width:0}
+.trmid{display:flex;align-items:center;gap:12px}
 .trright{display:flex;align-items:center;gap:6px}
 .sq{--sqr:14px;position:relative;isolation:isolate;border:2px solid var(--line);border-radius:var(--sqr);box-shadow:2px 2px 0 var(--line2);background-color:var(--surface);background-image:var(--paper);color:var(--ink)}
 @supports (corner-shape:squircle){.sq:not(.sqjs){corner-shape:squircle;border-radius:calc(var(--sqr)*2)}}
@@ -540,8 +540,7 @@ button.chip{cursor:pointer}
 @media (max-width:700px){
   body{padding-top:calc(118px + env(safe-area-inset-top,0px))}
   .toprow{gap:8px;padding:0 10px}
-  .trmid{order:3;flex:1 0 100%}
-  .brandwrap{margin-right:auto}
+  .trmid{order:3;flex:1 0 100%;justify-content:center;gap:10px}
   .chip,.brandsq{height:40px;padding:0 11px 0 8px;gap:6px;font-size:.95rem}
   .chip .gi{width:22px;height:22px}
   .brand b{font-size:1.3rem}
