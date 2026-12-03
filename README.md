@@ -10,7 +10,7 @@ Learning Spanish too? [Palabras](https://janavduraikkannan.github.io/palabras/) 
 
 Verba builds fresh Latin sentences from the topics you pick, then has you translate the whole sentence, English to Latin or Latin to English. It checks your answer, tells you exactly what went wrong, and lets you ask Fēlix, an AI tutor, questions about the grammar along the way. It was made for a high school Latin class, and its topics follow the Tennessee course sequence (Latin I Honors, Latin II Honors, Latin III Honors, AP Latin).
 
-> **Privacy, in short:** Verba does not keep your practice on a server: it runs in your browser, and your AI requests and AI key go to the AI company you chose, through the Verba relay (a small Cloudflare Worker that saves nothing; you can switch it off), and nothing else about you is saved anywhere unless you make an account (apart from an anonymous visitor count: a scrambled random ID, never tied to your account or anything you do). If you do, your account and anything you put on the leaderboard are stored with Google Firebase, are **not encrypted**, and **are not private**. Read the full [Privacy Statement](PRIVACY.md) before making an account.
+> **Privacy, in short:** Verba does not keep your practice on a server: it runs in your browser, and your AI requests and AI key go to the AI company you chose, through the Verba relay (a small Cloudflare Worker that saves nothing; you can switch it off), and nothing else about you is saved anywhere unless you make an account (apart from an anonymous visitor count: a scrambled random ID, never tied to your account or anything you do, and a single question only if you press Send report on it, which is optional). If you do, your account and anything you put on the leaderboard are stored with Google Firebase, are **not encrypted**, and **are not private**. Read the full [Privacy Statement](PRIVACY.md) before making an account.
 
 > **Passwords, in short:** optional, and Verba never asks for an email. You log in with your username and password. **A forgotten password can't be recovered**, so keep your account key saved too.
 
@@ -28,6 +28,7 @@ Verba builds fresh Latin sentences from the topics you pick, then has you transl
 - **XP, levels and streaks.** Roman ranks from Discipulus to Imperātor, a daily streak, and a Laurea for finishing AP Latin.
 - **Optional accounts and a live leaderboard.** A personal account key keeps your progress on every device. You can also set a password and log in with your username instead; the account key always works too.
 - **Practice Test mode.** A tab that lists pages in groups. The first group, Present, future & imperfect verbs, has a Study Guide and a 20-question Practice Test. Code grades every answer; the AI (your key or the local AI) then explains each miss. Choose to check as you go or all at the end.
+- **Report a problem.** When an answer is marked wrong, a button lets you send that one question, with details the owner needs to fix it, to the person who runs the site. Nothing is sent unless you press Send report. The button is on by default only so you have the choice, and the gear (Settings) turns it off.
 - **Light and dark mode.**
 
 ## Getting started
@@ -60,6 +61,7 @@ Verba is a static website hosted on GitHub Pages. There is no Verba server and n
 
 - **The app** is split into small files. Everything outside `site/` is shared with the other Linguae practice sites and identical on each; `site/` holds what is only Verba (see the table below).
 - **AI requests** go directly from your browser to the provider whose key you entered (Groq, Google Gemini, OpenRouter, Cerebras, Mistral, Hugging Face, Cohere, OpenAI, Anthropic or xAI).
+- **Reports** (optional, only when a student presses Send report) go to a small Cloudflare Worker and D1 database in [`reports/`](reports/README.md), which the owner reads on a private page and which deletes reports after 90 days.
 - **Accounts, password logins and the leaderboard** use Google Firebase (Cloud Firestore). The access rules are [`firestore.rules` in the linguae repository](https://github.com/janavduraikkannan/linguae/blob/main/firestore.rules). Nothing about accounts is stored in this GitHub repository.
 
 ### Repository layout
