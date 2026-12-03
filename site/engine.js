@@ -149,13 +149,14 @@ cornū,-ūs,corn,4n,n,horn,horns,t
 diēs,-ēī,di,5,m,day,days,x,T
 rēs,reī,r,5,f,thing,things,o
 spēs,speī,sp,5,f,hope,hopes,x,S`.split('\n').map(l=>{const[nom,gen,stem,d,g,e,ep,tag,fl='']=l.split(',');return{nom,gen,stem,d,g,e,ep,tag,sgOnly:fl.includes('S'),tricky:fl.includes('T'),abus:fl.includes('B'),pl:fl.includes('P')}});
-const ALLN=[...NOUNS];let LIMIT=false;
+const ALLN=[...NOUNS];let LIMIT=false,NDEC='12345';
 const nn=x=>ALLN.find(n=>n.nom===x);
 const PEOPLE=NOUNS.filter(n=>n.tag==='p');
 /* -er/-ir second declension (puer, ager, vir) and -er adjectives only appear when chosen */
 let ER=false,ER_LOCK=false;
-function applyNounFilter(){NOUNS.length=0;NOUNS.push(...ALLN.filter(n=>(!LIMIT||'12'.includes(n.d[0]))&&(ER||n.d!=='2r')));PEOPLE.length=0;PEOPLE.push(...NOUNS.filter(n=>n.tag==='p'));if(typeof ALLADJ!=='undefined'){ADJ.length=0;ADJ.push(...ALLADJ.filter(a=>ER||!isErAdj(a)))}}
-function setLimit(on){LIMIT=on;applyNounFilter();}
+function applyNounFilter(){NOUNS.length=0;NOUNS.push(...ALLN.filter(n=>NDEC.includes(n.d[0])&&(ER||n.d!=='2r')));/* a noun tag no allowed declension has (e.g. people in the 4th/5th) falls back to 1st/2nd so no sentence frame runs dry */for(const t of new Set(ALLN.map(n=>n.tag)))if(!NOUNS.some(n=>n.tag===t))NOUNS.push(...ALLN.filter(n=>n.tag===t&&'12'.includes(n.d[0])&&(ER||n.d!=='2r')));PEOPLE.length=0;PEOPLE.push(...NOUNS.filter(n=>n.tag==='p'));if(typeof ALLADJ!=='undefined'){ADJ.length=0;ADJ.push(...ALLADJ.filter(a=>ER||!isErAdj(a)))}}
+/* on: 1st/2nd declension adjectives only. digits: which noun declensions may appear (default 1st/2nd when on, all when off) */
+function setLimit(on,digits){LIMIT=on;NDEC=digits||(on?'12':'12345');applyNounFilter();}
 function setEr(on){ER=!!on;applyNounFilter();}
 const erGlobal=()=>typeof document!=='undefined'&&!!(document.getElementById('ermode')||{}).checked;
 /* entry points choose whether -er words are allowed; calls made inside them keep that choice */
@@ -497,7 +498,7 @@ function gPred(){
   return S([N(s,0,k,'nom'),SUMT(t,p),N(pr,0,k,'pred')],`${np(s,k)} ${be(t,p)} ${k?pr.ep:artE(pr.e)}`);
 }
 function gDecl(d){
-  const n=R(ALLN.filter(x=>(x.d[0]>'3'?'45':x.d[0])===d&&!'nzxm'.includes(x.tag)&&(ER||x.d!=='2r')));return gNoun(n)}
+  const n=R(ALLN.filter(x=>(d==='12'?'12'.includes(x.d[0]):(x.d[0]>'3'?'45':x.d[0])===d)&&!'nzxm'.includes(x.tag)&&(ER||x.d!=='2r')));return gNoun(n)}
 function gNoun(n){let s;
   if(n.tag==='p'){const m=R(['s','o','io','gen','cum']);
     s=m==='s'?gTrans({subj:n}):m==='o'?gTrans({obj:n}):m==='io'?gTrans({dat:1,io:n}):m==='gen'?gTrans({gen:1,genN:n}):gPrep({noun:n});}
@@ -1176,7 +1177,7 @@ const engMulti=(vs,t,p)=>{const o=[...new Set(vs.flatMap(v=>engList(v,t,p)))];if
 const synV=(e,past,ing,pp)=>({e,past,pp:pp||past,ing});
 /* ablative of respect: Helvētiī reliquōs Gallōs virtūte praecēdunt */
 function gResp(){
-  const pool=RESPN.filter(n=>!LIMIT||'12'.includes(n.d[0])),hel=chance(.5),s=hel?HELV:R(PEOPLE),o=hel?GALLI:pick(PEOPLE,[s]),sk=kOf(s),ok=kOf(o),p=sk?5:2,
+  const pool0=RESPN.filter(n=>NDEC.includes(n.d[0])),pool=pool0.length?pool0:RESPN.filter(n=>'12'.includes(n.d[0])),hel=chance(.5),s=hel?HELV:R(PEOPLE),o=hel?GALLI:pick(PEOPLE,[s]),sk=kOf(s),ok=kOf(o),p=sk?5:2,
     t=R(['pres','pres','pres','impf','fut']),n=R(pool),adj=ok&&chance(.4),tk=[N(s,0,sk,'nom')];
   if(adj)tk.push(A(RELIQ,3,ok,o.g,['adj12']));
   const nt=N(n,4,0,'resp');nt.concept+=' (ablative of respect: in what respect?)';
@@ -1275,6 +1276,7 @@ const TOPICS=[
 ['genpart','I','Genitive','Partitive genitive (part and whole)',()=>B('stmt',['genpart'])],
 ['genso','I','Genitive','Subjective and objective genitive',()=>B('stmt',['genso'])],
 ['genmat','I','Genitive','Genitive of material',()=>B('stmt',['genmat'])],
+['d12','I','Nouns and adjectives','1st and 2nd declension (always on unless a 3rd, 4th or 5th declension topic is picked)',()=>gDecl('12')],
 ['d1','I','Nouns and adjectives','1st declension',()=>gDecl('1')],
 ['d2','I','Nouns and adjectives','2nd declension',()=>gDecl('2')],
 ['d2er','I','Nouns and adjectives','2nd declension -er and -ir (puer, ager, vir)',gEr],

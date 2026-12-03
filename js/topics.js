@@ -38,7 +38,10 @@ function buildStart(){
 }
 function tFocusUI(){document.querySelectorAll('#levels .fbtn').forEach(b=>{const on=tFocus.has(b.dataset.t);b.setAttribute('aria-pressed',on);b.parentNode.classList.toggle('focused',on)})}
 function focusUI(){document.querySelectorAll('#paneBuild .fbtn').forEach(b=>{const on=bFocus.has(b.dataset.f);b.setAttribute('aria-pressed',on);b.parentNode.classList.toggle('focused',on)})}
+/* 1st and 2nd declension can only be deselected while a 3rd, 4th or 5th declension topic is selected */
+function declLock(){const b=document.querySelector('#levels input[value=d12]');if(!b)return;const need=!(selected.has('d3')||selected.has('d45'));if(need){selected.add('d12');b.checked=true}b.disabled=need;b.closest('label').title=need?'Needed until you pick another declension':''}
 function sync(){
+  declLock();
   if(tab==='lessons'||tab==='tests')return;
   if(tab==='uses'){usesSync();return}
   if(tab==='build'){

@@ -16,7 +16,8 @@ async function tryStart(){
   start();
 }
 function start(){
-  store.set('mode',modeSel());setLimit(!(selected.has('d3')||selected.has('d45'))); // 1st/2nd declension unless a 3rd, 4th or 5th declension topic is picked
+  store.set('mode',modeSel());{const o3=selected.has('d3'),o45=selected.has('d45'),f12=selected.has('d12')||selected.has('d1')||selected.has('d2')||!(o3||o45);
+  setLimit(!(o3||o45),(f12?'12':'')+(o3?'3':'')+(o45?'45':''))} // noun declensions follow the declension topics; 1st/2nd when none is picked
   stats.right=stats.total=stats.streak=0;
   $('start').hidden=true;$('bar').hidden=true;$('drill').hidden=false;window.scrollTo(0,0);next();
 }
