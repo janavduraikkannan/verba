@@ -44,7 +44,7 @@ const PTESTS=(function(){
   }
 
   /* ================= Making a test ================= */
-  const PERSON=['I','you (sing.)','he/she','we','you guys','they'];
+  const PERSON=['I','you (singular)','he/she','we','you (plural)','they'];
   const TENSE_NAME={pres:'present',fut:'future',imp:'imperfect'},VOICE_NAME={A:'active',P:'passive'};
   const AM=['am','are','is','are','are','are'],WAS=['was','were','was','were','were','were'];
   const pick=a=>a[Math.floor(Math.random()*a.length)];
@@ -121,7 +121,7 @@ const PTESTS=(function(){
 
   /* ================= The study guide ================= */
   /* A form is written "stem/vowel/tense/ending"; roles says what each part is: s stem, v vowel, t tense sign, e ending */
-  const persons=['I','you','he / she / it','we','you all','they'];
+  const persons=['I','you (singular)','he / she / it','we','you (plural)','they'];
   const cols5=[['1st','portāre'],['2nd','vidēre'],['3rd','legere'],['3rd -iō','iacere'],['4th','audīre']],cols2=cols5.slice(0,2),cols3=cols5.slice(2);
   const impForms=(stem,v,passive)=>(passive?['ba/r','bā/ris|bā/re','bā/tur','bā/mur','bā/minī','ba/ntur']:['ba/m','bā/s','ba/t','bā/mus','bā/tis','ba/nt'])
     .map(x=>x.split('|').map(y=>stem+'/'+v+'/'+y).join('|'));
@@ -197,10 +197,10 @@ const PTESTS=(function(){
   <p class="sub">These will be on the board, but you need to know which one goes where.</p>
   <div class="ptscroll"><table class="plain narrow3"><thead><tr><th>Person</th><th>Active</th><th>Passive</th></tr></thead><tbody>
     <tr><th scope="row">I</th><td class="f pt-e">-ō / -m</td><td class="f pt-e">-r <span class="or">(-or after o)</span></td></tr>
-    <tr><th scope="row">you</th><td class="f pt-e">-s</td><td class="f pt-e">-ris <span class="or">or</span> -re</td></tr>
+    <tr><th scope="row">you (singular)</th><td class="f pt-e">-s</td><td class="f pt-e">-ris <span class="or">or</span> -re</td></tr>
     <tr><th scope="row">he / she / it</th><td class="f pt-e">-t</td><td class="f pt-e">-tur</td></tr>
     <tr><th scope="row">we</th><td class="f pt-e">-mus</td><td class="f pt-e">-mur</td></tr>
-    <tr><th scope="row">you all</th><td class="f pt-e">-tis</td><td class="f pt-e">-minī</td></tr>
+    <tr><th scope="row">you (plural)</th><td class="f pt-e">-tis</td><td class="f pt-e">-minī</td></tr>
     <tr><th scope="row">they</th><td class="f pt-e">-nt</td><td class="f pt-e">-ntur</td></tr>
   </tbody></table></div>
   ${note('“I” form: -ō or -m?',`<p>${L('-ō')} in the present (${L('portō')}) and the 1st/2nd future (${L('portābō')}). ${L('-m')} in the imperfect (${L('portābam')}) and the 3rd/4th future (${L('legam')}). Passive follows the same split: ${L('portor, portābor, portābar, legar')}.</p>`)}
@@ -247,7 +247,7 @@ const PTESTS=(function(){
     <p class="ptrecipe"><span class="pt-s">stem</span><span class="plus">+</span><span class="pt-v">vowel</span><span class="plus">+</span><span class="pt-t">bā</span><span class="plus">+</span><span class="pt-e">ending</span></p>
     <div class="ptscroll"><table class="plain narrow5"><thead><tr><th>1st</th><th>2nd</th><th>3rd</th><th>3rd -iō</th><th>4th</th></tr></thead>
       <tbody><tr><td class="f pt-v">ā</td><td class="f pt-v">ē</td><td class="f pt-v">ē</td><td class="f pt-v">iē</td><td class="f pt-v">iē</td></tr></tbody></table></div>
-    <p>Examples with ${L('capere')}: <span class="la"><span class="pt-s">cap</span><span class="pt-v">iē</span><span class="pt-t">bā</span><span class="pt-e">tis</span></span> “you all were capturing,” <span class="la"><span class="pt-s">cap</span><span class="pt-v">iē</span><span class="pt-t">bā</span><span class="pt-e">minī</span></span> “you all were being captured,” <span class="la"><span class="pt-s">cap</span><span class="pt-v">iē</span><span class="pt-t">bā</span><span class="pt-e">tur</span></span> “he / she / it was being captured.”</p>
+    <p>Examples with ${L('capere')}: <span class="la"><span class="pt-s">cap</span><span class="pt-v">iē</span><span class="pt-t">bā</span><span class="pt-e">tis</span></span> “you (plural) were capturing,” <span class="la"><span class="pt-s">cap</span><span class="pt-v">iē</span><span class="pt-t">bā</span><span class="pt-e">minī</span></span> “you (plural) were being captured,” <span class="la"><span class="pt-s">cap</span><span class="pt-v">iē</span><span class="pt-t">bā</span><span class="pt-e">tur</span></span> “he / she / it was being captured.”</p>
   </div>
   ${voiceTables('impA','impP')}
   ${note('The ā in bā goes short',`<p>before ${L('-m, -t, -nt, -r, -ntur')}: ${L('portābam, portābat, portābant, portābar, portābantur')}.</p>`)}
@@ -265,7 +265,7 @@ const PTESTS=(function(){
     <tr><td>to ___</td><td>present active infinitive</td><td class="f">audīre</td></tr>
     <tr><td>to be ___ed</td><td>present passive infinitive</td><td class="f">audīrī</td></tr>
   </tbody></table></div>
-  <p>Then match the subject to the ending: <b>you</b> (singular) is ${L('-s / -ris')}; <b>you guys</b> is ${L('-tis / -minī')}.</p>
+  <p>Then match the subject to the ending: <b>you (singular)</b> is ${L('-s / -ris')}; <b>you (plural)</b> is ${L('-tis / -minī')}.</p>
 </section>
 
 <section id="pt-traps"><h2>Easy points to lose</h2>
