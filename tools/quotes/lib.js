@@ -1,0 +1,71 @@
+/* SPDX-License-Identifier: AGPL-3.0-or-later
+ * Copyright (C) 2026 janavduraikkannan and Linguae contributors */
+/* Shared helpers for the quote tools: reading Perseus TEI texts and checking quote files. */
+const fs=require('fs');
+const ENT={amp:'&',lt:'<',gt:'>',quot:'"',apos:"'"};
+const decode=s=>s.replace(/&(#x?[0-9a-f]+|[a-z]+);/gi,(m,e)=>{
+  if(e[0]==='#')return String.fromCodePoint(e[1].toLowerCase()==='x'?parseInt(e.slice(2),16):parseInt(e.slice(1),10));
+  return ENT[e]!==undefined?ENT[e]:m});
+const clean=s=>decode(s).replace(/\[[^\]]*\]/g,' ').replace(/\s+/g,' ').replace(/\s+([,.;:?!])/g,'$1').trim();
+/* One entry per citable passage of a Perseus Latin edition: a prose paragraph (ref like 1.1.1), or a verse sentence
+   (ref like 2.1-3, book.firstLine-lastLine) built from consecutive lines up to . ? ! or ; at a line end. */
+function extract(xmlPath){
+  const xml=fs.readFileSync(xmlPath,'utf8'),b=xml.search(/<body[\s>]/);
+  const body=b<0?xml:xml.slice(b),out=[],divs=[];
+  let p=null,line=null,verse=[],skip=0;
+  const refBase=()=>divs.filter(d=>d!==null).join('.');
+  const flushVerse=()=>{if(!verse.length)return;
+    const a=verse[0].n,z=verse[verse.length-1].n,base=refBase();
+    out.push({ref:(base?base+'.':'')+(a===z?a:a+'-'+z),la:clean(verse.map(v=>v.text).join(' '))});verse=[]};
+  const re=/<(\/?)([A-Za-z][\w.:-]*)([^>]*?)(\/?)>|([^<]+)/g;let m;
+  while((m=re.exec(body))){
+    if(m[5]!==undefined){if(skip)continue;if(p!==null)p+=m[5];else if(line!==null)line.text+=m[5];continue}
+    const close=m[1]==='/',name=m[2],attrs=m[3],self=m[4]==='/';
+    if(name==='note'||name==='head'||name==='speaker'||name==='add'||name==='del'){if(!self)skip+=close?-1:1;if(skip<0)skip=0;continue}
+    if(name==='div'){
+      if(close){flushVerse();divs.pop()}
+      else if(!self){const n=/\bn="([^"]*)"/.exec(attrs);divs.push(/type="textpart"/.test(attrs)&&n?n[1]:null)}
+      continue}
+    if(name==='p'){
+      if(!close&&!self)p='';
+      else if(close&&p!==null){const la=clean(p);if(la)out.push({ref:refBase(),la});p=null}
+      continue}
+    if(name==='l'){
+      if(!close&&!self){const n=/\bn="([^"]*)"/.exec(attrs);line={n:n?n[1]:String(verse.length+1),text:''}}
+      else if(close&&line){line.text=clean(line.text);verse.push(line);const t=line.text;line=null;if(/[.?!;]$/.test(t))flushVerse()}
+      continue}
+  }
+  flushVerse();return out;
+}
+/* "A. B." -> ["A.","B."]: a split after . ? ! when a capital letter follows */
+const splitSentences=t=>t.split(/(?<=[.?!])\s+(?=[A-Z])/).filter(Boolean);
+/* lower case, no macrons, no punctuation, single spaces: how Latin is compared against its source */
+const fold=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z\s]/g,' ').replace(/\s+/g,' ').trim();
+/* Problems found in quote files, as readable strings; [] means all clear.
+   sources maps "<urn>:<ref>" to the passage text; topicIds is the set of valid topic ids. */
+function validate(quotes,sources,topicIds){
+  const out=[],ids=new Set();
+  for(const q of quotes){
+    const at=`${q.id||'(no id)'}: `;
+    if(!q.id||ids.has(q.id))out.push(at+'duplicate or missing id');ids.add(q.id);
+    for(const k of['author','work','urn','ref'])if(!q[k])out.push(at+'missing '+k);
+    if(!Array.isArray(q.segments)||!q.segments.length){out.push(at+'no segments');continue}
+    if(!q.segments.some(s=>!s.omit&&s.la&&s.la.trim()))out.push(at+'no required segment with Latin');
+    const src=sources[q.urn+':'+q.ref];
+    if(src===undefined)out.push(at+'unknown ref '+q.urn+':'+q.ref);
+    let cursor=0;const fs_=src===undefined?null:fold(src);
+    q.segments.forEach((s,i)=>{
+      const tag=at+`segment ${i+1}: `;
+      if(!s.la||!s.la.trim())out.push(tag+'empty Latin');
+      if(!s.en||!s.en.trim())out.push(tag+'empty English');
+      (s.tags||[]).forEach(t=>{if(!topicIds.has(t))out.push(tag+'unknown topic '+t)});
+      if(!s.tags||!s.tags.length)out.push(tag+'no topic tags');
+      if(fs_!==null&&s.la&&s.la.trim()){
+        const f=fold(s.la),at2=fs_.indexOf(f,cursor);
+        if(at2<0){out.push(fs_.includes(f)?tag+'out of order in the source':tag+'Latin not found in the source '+q.ref)}
+        else cursor=at2+f.length}
+    });
+  }
+  return out;
+}
+module.exports={extract,splitSentences,fold,validate};

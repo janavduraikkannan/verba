@@ -1,0 +1,4 @@
+[{"id":"m1","author":"Caesar","work":"Dē Bellō Gallicō","urn":"test.mini","ref":"1.1.1","verified":true,"gloss":[],
+  "segments":[{"la":"Gallia est omnis divisa","en":"Gaul is all divided","tags":["nom"]},{"la":"in partes tres","en":"into three parts","tags":["acc"],"omit":true}]},
+ {"id":"m2","author":"Vergil","work":"Aeneid","urn":"test.mini","ref":"2.1-3","verified":false,"gloss":[],
+  "segments":[{"la":"Arma virumque cano","en":"I sing of arms and the man","tags":["acc"]}]}]

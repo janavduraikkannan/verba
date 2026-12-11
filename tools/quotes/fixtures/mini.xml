@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI.2><teiHeader><fileDesc><titleStmt><title>Mini</title></titleStmt></fileDesc></teiHeader>
+<text><body xml:base="urn:cts:latinLit:test.mini.perseus-lat2">
+<div type="edition" xml:lang="lat">
+<div n="1" type="textpart" subtype="book"><head>LIBER PRIMUS</head>
+<div type="textpart" subtype="chapter" n="1">
+<div type="textpart" subtype="section" n="1">
+<p>Gallia est omnis divisa in partes tres, quarum unam incolunt Belgae.<note>a note</note> Hi omnes   lingua [differunt] differunt.</p></div>
+<div type="textpart" subtype="section" n="2">
+<p>Horum omnium fortissimi sunt Belgae &amp; Galli.</p></div>
+</div></div>
+<div n="2" type="textpart" subtype="book">
+<l n="1">Arma virumque cano, Troiae qui primus ab oris</l>
+<l n="2">Italiam, fato profugus, Laviniaque venit</l>
+<l n="3">litora.</l>
+<l n="4">multum ille et terris iactatus et alto?</l>
+</div>
+</div></body></text></TEI.2>
