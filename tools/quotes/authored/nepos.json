@@ -1,0 +1,27 @@
+{
+"phi0588.abo001":{
+"4#3":{"en":["Then they approached Attica and led their forces down into the plain of Marathon."],
+ "tags":[["acc","adv","conj","d1","d2","perf","placeTo","poss"]]},
+"5#10":{"en":["Nothing more famous than this battle has yet arisen:","for no band so small ever overthrew such great resources."],
+ "tags":[["ablcomp","adj3","adv","comp","d1","nom","perf","rel"],["acc","adj12","adv","d1","d3","nom","perf"]],"omit":[false,true]},
+"2#9":{"pieces":["pari felicitate ceteras insulas,","quae Cyclades nominantur,","sub Atheniensium redegit potestatem."],
+ "en":["With equal good fortune the other islands,","which are called the Cyclades,","he brought under the power of the Athenians."],
+ "tags":[["acc","adj12","d1","d3","manner"],["d3","nom","ppas","rel"],["acc","d3","gen","perf"]],"omit":[false,true,false]}
+},
+"phi0588.abo002":{
+"5#4":{"en":["Thus by the wisdom of one man Greece was set free and Asia gave way to Europe."],
+ "tags":[["adj12","adv","conj","d1","d2","dat","gen","means","nom","perf","perfpas"]]},
+"8#1":{"en":["Yet he did not escape the envy of his fellow citizens."],
+ "tags":[["acc","adv","d1","d3","gen","perf","poss"]]}
+},
+"phi0588.abo003":{
+"1#6":{"en":["He did not endure the lawful penalty of ten years."],
+ "tags":[["acc","adj12","d1","d2","demo","gen","irr","nom","perf"]]}
+},
+"phi0588.abo005":{
+"2#3":{"en":["And so he both kept the people of the city in his own power and had the greatest influence with the army through his authority."],
+ "tags":[["acc","adj12","conj","d1","d2","d3","demo","means","nom","pa2","perf","placeWhere","poss","sup"]]},
+"2#6":{"en":["For after the enemy's ships had been captured, he immediately led his forces out of the fleet and overthrew the greatest force of the barbarians in a single encounter."],
+ "tags":[["abs","acc","adj12","adv","conj","d1","d2","d3","d45","gen","means","perf","placeFrom","poss","ppart","sup"]]}
+}
+}

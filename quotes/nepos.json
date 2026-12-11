@@ -1,0 +1,251 @@
+[
+ {
+  "id": "nep-abo001-2-9",
+  "author": "Cornelius Nepos",
+  "work": "Vītae: Miltiadēs",
+  "urn": "phi0588.abo001",
+  "ref": "2",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "pari felicitate ceteras insulas,",
+    "en": "With equal good fortune the other islands,",
+    "tags": [
+     "acc",
+     "adj12",
+     "d1",
+     "d3",
+     "manner"
+    ]
+   },
+   {
+    "la": "quae Cyclades nominantur,",
+    "en": "which are called the Cyclades,",
+    "tags": [
+     "d3",
+     "nom",
+     "ppas",
+     "rel"
+    ],
+    "omit": true
+   },
+   {
+    "la": "sub Atheniensium redegit potestatem.",
+    "en": "he brought under the power of the Athenians.",
+    "tags": [
+     "acc",
+     "d3",
+     "gen",
+     "perf"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nep-abo001-4-3",
+  "author": "Cornelius Nepos",
+  "work": "Vītae: Miltiadēs",
+  "urn": "phi0588.abo001",
+  "ref": "4",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "inde ad Atticam accesserunt ac suas copias in campum Marathona deduxerunt.",
+    "en": "Then they approached Attica and led their forces down into the plain of Marathon.",
+    "tags": [
+     "acc",
+     "adv",
+     "conj",
+     "d1",
+     "d2",
+     "perf",
+     "placeTo",
+     "poss"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nep-abo001-5-10",
+  "author": "Cornelius Nepos",
+  "work": "Vītae: Miltiadēs",
+  "urn": "phi0588.abo001",
+  "ref": "5",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "qua pugna nihil adhuc exstitit nobilius:",
+    "en": "Nothing more famous than this battle has yet arisen:",
+    "tags": [
+     "ablcomp",
+     "adj3",
+     "adv",
+     "comp",
+     "d1",
+     "nom",
+     "perf",
+     "rel"
+    ]
+   },
+   {
+    "la": "nulla enim umquam tam exigua manus tantas opes prostravit.",
+    "en": "for no band so small ever overthrew such great resources.",
+    "tags": [
+     "acc",
+     "adj12",
+     "adv",
+     "d1",
+     "d3",
+     "nom",
+     "perf"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "nep-abo002-5-4",
+  "author": "Cornelius Nepos",
+  "work": "Vītae: Themistoclēs",
+  "urn": "phi0588.abo002",
+  "ref": "5",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "sic unius viri prudentia Graecia liberata est Europaeque succubuit Asia.",
+    "en": "Thus by the wisdom of one man Greece was set free and Asia gave way to Europe.",
+    "tags": [
+     "adj12",
+     "adv",
+     "conj",
+     "d1",
+     "d2",
+     "dat",
+     "gen",
+     "means",
+     "nom",
+     "perf",
+     "perfpas"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nep-abo002-8-1",
+  "author": "Cornelius Nepos",
+  "work": "Vītae: Themistoclēs",
+  "urn": "phi0588.abo002",
+  "ref": "8",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Tamen non effugit civium suorum invidiam.",
+    "en": "Yet he did not escape the envy of his fellow citizens.",
+    "tags": [
+     "acc",
+     "adv",
+     "d1",
+     "d3",
+     "gen",
+     "perf",
+     "poss"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nep-abo003-1-6",
+  "author": "Cornelius Nepos",
+  "work": "Vītae: Aristidēs",
+  "urn": "phi0588.abo003",
+  "ref": "1",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "hic decem annorum legitimam poenam non pertulit.",
+    "en": "He did not endure the lawful penalty of ten years.",
+    "tags": [
+     "acc",
+     "adj12",
+     "d1",
+     "d2",
+     "demo",
+     "gen",
+     "irr",
+     "nom",
+     "perf"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nep-abo005-2-3",
+  "author": "Cornelius Nepos",
+  "work": "Vītae: Cimōn",
+  "urn": "phi0588.abo005",
+  "ref": "2",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "itaque hic et populum urbanum in sua tenuit potestate et apud exercitum plurimum valuit auctoritate.",
+    "en": "And so he both kept the people of the city in his own power and had the greatest influence with the army through his authority.",
+    "tags": [
+     "acc",
+     "adj12",
+     "conj",
+     "d1",
+     "d2",
+     "d3",
+     "demo",
+     "means",
+     "nom",
+     "pa2",
+     "perf",
+     "placeWhere",
+     "poss",
+     "sup"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nep-abo005-2-6",
+  "author": "Cornelius Nepos",
+  "work": "Vītae: Cimōn",
+  "urn": "phi0588.abo005",
+  "ref": "2",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "namque hostium navibus captis statim ex classe copias suas eduxit barbarorumque maximam vim uno concursu prostravit.",
+    "en": "For after the enemy's ships had been captured, he immediately led his forces out of the fleet and overthrew the greatest force of the barbarians in a single encounter.",
+    "tags": [
+     "abs",
+     "acc",
+     "adj12",
+     "adv",
+     "conj",
+     "d1",
+     "d2",
+     "d3",
+     "d45",
+     "gen",
+     "means",
+     "perf",
+     "placeFrom",
+     "poss",
+     "ppart",
+     "sup"
+    ]
+   }
+  ]
+ }
+]

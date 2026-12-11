@@ -1,0 +1,361 @@
+[
+ {
+  "id": "sall-cat-2-6",
+  "author": "Sallust",
+  "work": "Bellum Catilinae",
+  "urn": "phi0631.phi001",
+  "ref": "2",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "ita imperium semper ad optumum quemque a minus bono transfertur.",
+    "en": "Thus power is always transferred from the worse man to the best.",
+    "tags": [
+     "adj12",
+     "adv",
+     "comp",
+     "d2",
+     "nom",
+     "placeFrom",
+     "placeTo",
+     "ppas",
+     "sup"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sall-cat-2-1",
+  "author": "Sallust",
+  "work": "Bellum Catilinae",
+  "urn": "phi0631.phi001",
+  "ref": "2",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Sed in magna copia rerum aliud alii natura iter ostendit.",
+    "en": "But in a great abundance of things, nature shows one man one path, another man another.",
+    "tags": [
+     "acc",
+     "adj12",
+     "d1",
+     "d3",
+     "dat",
+     "gen",
+     "nom",
+     "pa2",
+     "placeWhere"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sall-cat-5-5",
+  "author": "Sallust",
+  "work": "Bellum Catilinae",
+  "urn": "phi0631.phi001",
+  "ref": "5",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "vastus animus inmoderata incredibilia nimis alta semper cupiebat.",
+    "en": "His monstrous spirit was always desiring things immoderate, incredible, too lofty.",
+    "tags": [
+     "acc",
+     "adj12",
+     "adj3",
+     "adv",
+     "d2",
+     "impf",
+     "nom",
+     "pa3i"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sall-cat-8-1",
+  "author": "Sallust",
+  "work": "Bellum Catilinae",
+  "urn": "phi0631.phi001",
+  "ref": "8",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Sed profecto fortuna in omni re dominatur;",
+    "en": "But assuredly fortune rules in every matter;",
+    "tags": [
+     "adj3",
+     "adv",
+     "d1",
+     "d45",
+     "nom",
+     "pa1",
+     "placeWhere"
+    ]
+   },
+   {
+    "la": "ea res cunctas ex lubidine magis quam ex vero celebrat obscuratque.",
+    "en": "she makes all things famous or obscure by whim rather than by truth.",
+    "tags": [
+     "acc",
+     "adj12",
+     "adv",
+     "cause",
+     "conj",
+     "d3",
+     "d45",
+     "pa1"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "sall-cat-20-8",
+  "author": "Sallust",
+  "work": "Bellum Catilinae",
+  "urn": "phi0631.phi001",
+  "ref": "20",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "tantummodo incepto opus est,",
+    "en": "Only a start is needed,",
+    "tags": [
+     "adv",
+     "d2",
+     "esse",
+     "means"
+    ]
+   },
+   {
+    "la": "cetera res expediet.",
+    "en": "the rest will sort itself out.",
+    "tags": [
+     "adj12",
+     "d45",
+     "fut",
+     "nom",
+     "pa4"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "sall-cat-25-1",
+  "author": "Sallust",
+  "work": "Bellum Catilinae",
+  "urn": "phi0631.phi001",
+  "ref": "25",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Sed in iis erat Sempronia,",
+    "en": "But among them was Sempronia,",
+    "tags": [
+     "d1",
+     "esse",
+     "nom",
+     "placeWhere"
+    ]
+   },
+   {
+    "la": "quae multa saepe virilis audaciae facinora commiserat.",
+    "en": "who had often committed many deeds of masculine daring.",
+    "tags": [
+     "acc",
+     "adj3",
+     "adv",
+     "d1",
+     "d3",
+     "gen",
+     "nom",
+     "plup",
+     "rel"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "sall-cat-28-3",
+  "author": "Sallust",
+  "work": "Bellum Catilinae",
+  "urn": "phi0631.phi001",
+  "ref": "28",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "ita illi ianua prohibiti tantum facinus frustra susceperant.",
+    "en": "Thus, kept out at the door, they had undertaken so great a crime in vain.",
+    "tags": [
+     "acc",
+     "adj12",
+     "adv",
+     "d1",
+     "d3",
+     "demo",
+     "nom",
+     "plup",
+     "ppart",
+     "sep"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sall-cat-38-4",
+  "author": "Sallust",
+  "work": "Bellum Catilinae",
+  "urn": "phi0631.phi001",
+  "ref": "38",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "neque illis modestia neque modus contentionis erat:",
+    "en": "Neither of them had moderation or restraint in the struggle:",
+    "tags": [
+     "conj",
+     "d1",
+     "d2",
+     "d3",
+     "datposs",
+     "esse",
+     "gen",
+     "nom"
+    ]
+   },
+   {
+    "la": "utrique victoriam crudeliter exercebant.",
+    "en": "both sides were exercising victory cruelly.",
+    "tags": [
+     "acc",
+     "adv",
+     "d1",
+     "d2",
+     "impf",
+     "nom",
+     "pa2"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "sall-cat-51-11",
+  "author": "Sallust",
+  "work": "Bellum Catilinae",
+  "urn": "phi0631.phi001",
+  "ref": "51",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "sed ea res magnae initium cladis fuit.",
+    "en": "But that event was the beginning of a great disaster.",
+    "tags": [
+     "adj12",
+     "d2",
+     "d3",
+     "d45",
+     "esse",
+     "gen",
+     "nom",
+     "perf"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sall-cat-53-11",
+  "author": "Sallust",
+  "work": "Bellum Catilinae",
+  "urn": "phi0631.phi001",
+  "ref": "53",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "in altero miseris perfugium erat,",
+    "en": "In the one there was refuge for the wretched,",
+    "tags": [
+     "adj12",
+     "d2",
+     "datref",
+     "esse",
+     "nom",
+     "placeWhere"
+    ]
+   },
+   {
+    "la": "in altero malis pernicies.",
+    "en": "in the other, destruction for the wicked.",
+    "tags": [
+     "adj12",
+     "d3",
+     "datref",
+     "gap",
+     "nom",
+     "placeWhere"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "sall-cat-60-6",
+  "author": "Sallust",
+  "work": "Bellum Catilinae",
+  "urn": "phi0631.phi001",
+  "ref": "60",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "deinde utrimque ex lateribus ceteros aggreditur.",
+    "en": "Then he attacks the rest from both sides, from the flanks.",
+    "tags": [
+     "acc",
+     "adj12",
+     "adv",
+     "d3",
+     "dep",
+     "placeFrom"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sall-cat-60-7",
+  "author": "Sallust",
+  "work": "Bellum Catilinae",
+  "urn": "phi0631.phi001",
+  "ref": "60",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Manlius et Faesulanus in primis pugnantes cadunt.",
+    "en": "Manlius and the man from Faesulae fall fighting among the foremost.",
+    "tags": [
+     "conj",
+     "d2",
+     "nom",
+     "pa3",
+     "placeWhere",
+     "ppart"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,327 @@
+[
+ {
+  "id": "verg-aen-1.88-89-1",
+  "author": "Vergil",
+  "work": "Aenēis",
+  "urn": "phi0690.phi003",
+  "ref": "1.88-89",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Eripiunt subito nubes caelumque diemque Teucrorum ex oculis;",
+    "en": "Suddenly clouds snatch sky and day away from the eyes of the Trojans;",
+    "tags": [
+     "acc",
+     "adv",
+     "conj",
+     "d1",
+     "d2",
+     "d3",
+     "d45",
+     "gen",
+     "nom",
+     "pa3i",
+     "placeFrom"
+    ]
+   },
+   {
+    "la": "ponto nox incubat atra.",
+    "en": "black night rests on the sea.",
+    "tags": [
+     "adj12",
+     "d2",
+     "d3",
+     "dat",
+     "nom",
+     "pa1"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "verg-aen-1.338-1",
+  "author": "Vergil",
+  "work": "Aenēis",
+  "urn": "phi0690.phi003",
+  "ref": "1.338",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Punica regna vides,",
+    "en": "You see Punic kingdoms,",
+    "tags": [
+     "acc",
+     "adj12",
+     "d2",
+     "pa2"
+    ]
+   },
+   {
+    "la": "Tyrios et Agenoris urbem;",
+    "en": "Tyrians and the city of Agenor;",
+    "tags": [
+     "acc",
+     "adj12",
+     "conj",
+     "d2",
+     "d3",
+     "gen"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "verg-aen-1.340-342-2",
+  "author": "Vergil",
+  "work": "Aenēis",
+  "urn": "phi0690.phi003",
+  "ref": "1.340-342",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Longa est iniuria,",
+    "en": "Long is the wrong,",
+    "tags": [
+     "adj12",
+     "d1",
+     "esse",
+     "nom"
+    ]
+   },
+   {
+    "la": "longae ambages;",
+    "en": "long the tangle of the tale;",
+    "tags": [
+     "adj12",
+     "d3",
+     "gap",
+     "nom"
+    ],
+    "omit": true
+   },
+   {
+    "la": "sed summa sequar fastigia rerum.",
+    "en": "but I shall pursue the main points of the matter.",
+    "tags": [
+     "acc",
+     "adj12",
+     "d2",
+     "d45",
+     "dep",
+     "fut",
+     "gen"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "verg-aen-1.380-1",
+  "author": "Vergil",
+  "work": "Aenēis",
+  "urn": "phi0690.phi003",
+  "ref": "1.380",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Italiam quaero patriam et genus ab Iove summo.",
+    "en": "I seek Italy, my homeland, and a race from highest Jove.",
+    "tags": [
+     "acc",
+     "adj12",
+     "appos",
+     "conj",
+     "d1",
+     "d3",
+     "pa3",
+     "placeFrom"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "verg-aen-1.462-1",
+  "author": "Vergil",
+  "work": "Aenēis",
+  "urn": "phi0690.phi003",
+  "ref": "1.462",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "sunt lacrimae rerum et mentem mortalia tangunt.",
+    "en": "There are tears for things, and mortal things touch the heart.",
+    "tags": [
+     "acc",
+     "adj3",
+     "conj",
+     "d1",
+     "d3",
+     "d45",
+     "esse",
+     "genso",
+     "nom",
+     "pa3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "verg-aen-1.483-484-1",
+  "author": "Vergil",
+  "work": "Aenēis",
+  "urn": "phi0690.phi003",
+  "ref": "1.483-484",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Ter circum Iliacos raptaverat Hectora muros, exanimumque auro corpus vendebat Achilles.",
+    "en": "Three times around the walls of Troy he had dragged Hector, and Achilles was selling the lifeless body for gold.",
+    "tags": [
+     "acc",
+     "adj12",
+     "adj3",
+     "adv",
+     "conj",
+     "d2",
+     "d3",
+     "impf",
+     "means",
+     "nom",
+     "plup"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "verg-aen-1.567-568-1",
+  "author": "Vergil",
+  "work": "Aenēis",
+  "urn": "phi0690.phi003",
+  "ref": "1.567-568",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Non obtusa adeo gestamus pectora Poeni,",
+    "en": "We Phoenicians do not bear hearts so dull,",
+    "tags": [
+     "acc",
+     "adj12",
+     "adv",
+     "d2",
+     "d3",
+     "nom",
+     "pa1"
+    ]
+   },
+   {
+    "la": "nec tam aversus equos Tyria Sol iungit ab urbe.",
+    "en": "nor does the Sun yoke his horses so far from the Tyrian city.",
+    "tags": [
+     "acc",
+     "adj12",
+     "adv",
+     "conj",
+     "d1",
+     "d2",
+     "d3",
+     "nom",
+     "pa3",
+     "placeFrom",
+     "ppart"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "verg-aen-1.579-582-1",
+  "author": "Vergil",
+  "work": "Aenēis",
+  "urn": "phi0690.phi003",
+  "ref": "1.579-582",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "His animum arrecti dictis et fortis Achates et pater Aeneas iamdudum erumpere nubem ardebant.",
+    "en": "Roused in spirit by these words, both brave Achates and father Aeneas had long been eager to burst out of the cloud.",
+    "tags": [
+     "acc",
+     "adj3",
+     "adv",
+     "conj",
+     "d2",
+     "d3",
+     "demo",
+     "impf",
+     "inf",
+     "means",
+     "nom",
+     "pa2",
+     "ppart"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "verg-aen-1.646-1",
+  "author": "Vergil",
+  "work": "Aenēis",
+  "urn": "phi0690.phi003",
+  "ref": "1.646",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "omnis in Ascanio cari stat cura parentis.",
+    "en": "All the concern of the dear father rests on Ascanius.",
+    "tags": [
+     "adj12",
+     "adj3",
+     "d1",
+     "d2",
+     "d3",
+     "gen",
+     "nom",
+     "pa1",
+     "placeWhere"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "verg-aen-1.656-1",
+  "author": "Vergil",
+  "work": "Aenēis",
+  "urn": "phi0690.phi003",
+  "ref": "1.656",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Haec celerans ita ad naves tendebat Achates.",
+    "en": "Hurrying these things, Achates thus was making his way to the ships.",
+    "tags": [
+     "acc",
+     "adv",
+     "d1",
+     "d3",
+     "demo",
+     "impf",
+     "nom",
+     "pa3",
+     "placeTo",
+     "ppart"
+    ]
+   }
+  ]
+ }
+]

@@ -37,8 +37,8 @@ function extract(xmlPath){
   }
   flushVerse();return out;
 }
-/* "A. B." -> ["A.","B."]: a split after . ? ! when a capital letter follows */
-const splitSentences=t=>t.split(/(?<=[.?!])\s+(?=[A-Z])/).filter(Boolean);
+/* "A. b." -> ["A.","b."]: a split after . ? ! (some editions start sentences in lower case), except after an abbreviation such as Q. or Cn. */
+const splitSentences=t=>t.split(/(?<=[.?!])\s+/).reduce((o,s)=>{if(o.length&&/(^|\s)[A-Z][a-z]{0,2}\.$/.test(o[o.length-1]))o[o.length-1]+=' '+s;else o.push(s);return o},[]).filter(Boolean);
 /* lower case, no macrons, no punctuation, single spaces: how Latin is compared against its source */
 const fold=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z\s]/g,' ').replace(/\s+/g,' ').trim();
 /* Problems found in quote files, as readable strings; [] means all clear.

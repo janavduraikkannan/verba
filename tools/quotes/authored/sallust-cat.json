@@ -1,0 +1,266 @@
+{
+ "2#6": {
+  "en": [
+   "Thus power is always transferred from the worse man to the best."
+  ],
+  "tags": [
+   [
+    "adj12",
+    "adv",
+    "comp",
+    "d2",
+    "nom",
+    "placeFrom",
+    "placeTo",
+    "ppas",
+    "sup"
+   ]
+  ]
+ },
+ "2#1": {
+  "en": [
+   "But in a great abundance of things, nature shows one man one path, another man another."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj12",
+    "d1",
+    "d3",
+    "dat",
+    "gen",
+    "nom",
+    "pa2",
+    "placeWhere"
+   ]
+  ]
+ },
+ "5#5": {
+  "en": [
+   "His monstrous spirit was always desiring things immoderate, incredible, too lofty."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj12",
+    "adj3",
+    "adv",
+    "d2",
+    "impf",
+    "nom",
+    "pa3i"
+   ]
+  ]
+ },
+ "8#1": {
+  "en": [
+   "But assuredly fortune rules in every matter;",
+   "she makes all things famous or obscure by whim rather than by truth."
+  ],
+  "tags": [
+   [
+    "adj3",
+    "adv",
+    "d1",
+    "d45",
+    "nom",
+    "pa1",
+    "placeWhere"
+   ],
+   [
+    "acc",
+    "adj12",
+    "adv",
+    "cause",
+    "conj",
+    "d3",
+    "d45",
+    "pa1"
+   ]
+  ],
+  "omit": [
+   false,
+   true
+  ]
+ },
+ "20#8": {
+  "en": [
+   "Only a start is needed,",
+   "the rest will sort itself out."
+  ],
+  "tags": [
+   [
+    "adv",
+    "d2",
+    "esse",
+    "means"
+   ],
+   [
+    "adj12",
+    "d45",
+    "fut",
+    "nom",
+    "pa4"
+   ]
+  ],
+  "omit": [
+   false,
+   true
+  ]
+ },
+ "25#1": {
+  "en": [
+   "But among them was Sempronia,",
+   "who had often committed many deeds of masculine daring."
+  ],
+  "tags": [
+   [
+    "d1",
+    "esse",
+    "nom",
+    "placeWhere"
+   ],
+   [
+    "acc",
+    "adj3",
+    "adv",
+    "d1",
+    "d3",
+    "gen",
+    "nom",
+    "plup",
+    "rel"
+   ]
+  ],
+  "omit": [
+   false,
+   true
+  ]
+ },
+ "28#3": {
+  "en": [
+   "Thus, kept out at the door, they had undertaken so great a crime in vain."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj12",
+    "adv",
+    "d1",
+    "d3",
+    "demo",
+    "nom",
+    "plup",
+    "ppart",
+    "sep"
+   ]
+  ]
+ },
+ "38#4": {
+  "en": [
+   "Neither of them had moderation or restraint in the struggle:",
+   "both sides were exercising victory cruelly."
+  ],
+  "tags": [
+   [
+    "conj",
+    "d1",
+    "d2",
+    "d3",
+    "datposs",
+    "esse",
+    "gen",
+    "nom"
+   ],
+   [
+    "acc",
+    "adv",
+    "d1",
+    "d2",
+    "impf",
+    "nom",
+    "pa2"
+   ]
+  ],
+  "omit": [
+   false,
+   true
+  ]
+ },
+ "51#11": {
+  "en": [
+   "But that event was the beginning of a great disaster."
+  ],
+  "tags": [
+   [
+    "adj12",
+    "d2",
+    "d3",
+    "d45",
+    "esse",
+    "gen",
+    "nom",
+    "perf"
+   ]
+  ],
+  "start": "sed ea res"
+ },
+ "53#11": {
+  "en": [
+   "In the one there was refuge for the wretched,",
+   "in the other, destruction for the wicked."
+  ],
+  "tags": [
+   [
+    "adj12",
+    "d2",
+    "datref",
+    "esse",
+    "nom",
+    "placeWhere"
+   ],
+   [
+    "adj12",
+    "d3",
+    "datref",
+    "gap",
+    "nom",
+    "placeWhere"
+   ]
+  ],
+  "omit": [
+   false,
+   true
+  ]
+ },
+ "60#7": {
+  "en": [
+   "Manlius and the man from Faesulae fall fighting among the foremost."
+  ],
+  "tags": [
+   [
+    "conj",
+    "d2",
+    "nom",
+    "pa3",
+    "placeWhere",
+    "ppart"
+   ]
+  ]
+ },
+ "60#6": {
+  "en": [
+   "Then he attacks the rest from both sides, from the flanks."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj12",
+    "adv",
+    "d3",
+    "dep",
+    "placeFrom"
+   ]
+  ]
+ }
+}

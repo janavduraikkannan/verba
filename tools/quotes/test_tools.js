@@ -48,4 +48,6 @@ const repoLic=L.readRepoLicence('Unless otherwise indicated, all contents of thi
 eq(L.licenceOk(repoLic),true,'repo-level CC BY-SA 4.0 accepted');
 eq(L.licenceOk(L.readRepoLicence('All rights reserved.')),false,'no repo licence refused');
 eq(L.licenceOk(L.readRepoLicence('licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License')),false,'repo NonCommercial refused');
+/* lower-case sentence starts (Nepos, Sallust), but not after abbreviations like "Q." or "Cn." */
+eq(L.splitSentences('Themistocles fuit Atheniensis. huius vitia sunt emendata. pater eius Q. Marcius venit.'),['Themistocles fuit Atheniensis.','huius vitia sunt emendata.','pater eius Q. Marcius venit.'],'lower-case sentence starts split, abbreviations kept');
 if(fails){console.log(fails+' failure(s)');process.exitCode=1}else console.log('quote tools ok');

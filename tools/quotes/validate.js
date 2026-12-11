@@ -13,7 +13,7 @@ const sources={};
 for(const urn of new Set(quotes.map(q=>q.urn))){
   const [a,w]=String(urn).split('.'),folder=path.join(perseus,'data',a||'',w||'');
   const f=fs.existsSync(folder)&&fs.readdirSync(folder).find(x=>/-lat\d*\.xml$/.test(x));
-  if(f)extract(path.join(folder,f)).forEach(p=>{sources[urn+':'+p.ref]=p.la});
+  if(f)extract(path.join(folder,f)).forEach(p=>{const k=urn+':'+p.ref;sources[k]=sources[k]?sources[k]+' '+p.la:p.la}); /* a ref can repeat (Sallust prints some chapters in several paragraphs): join them */
 }
 const problems=validate(quotes,sources,topicIds);
 problems.forEach(p=>console.log(p));
