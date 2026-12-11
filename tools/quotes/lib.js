@@ -81,4 +81,8 @@ function buildQuote({id,urn,ref,author,work,pieces:ps,tags,authored}){
   return{id,author,work,urn,ref,verified:true,gloss:authored.gloss||[],
     segments:ps.map((la,i)=>{const seg={la,en:authored.en[i],tags:tags[i]};if(authored.omit&&authored.omit[i])seg.omit=true;return seg})};
 }
-module.exports={extract,splitSentences,fold,validate,pieces,pieceTags,buildQuote};
+/* <licence target="..."> from a Perseus TEI header, or null */
+function readLicence(xml){const m=/<licence\b[^>]*\btarget="([^"]*)"[^>]*>([\s\S]*?)<\/licence>/.exec(xml);return m?{target:m[1],text:m[2].replace(/\s+/g,' ').trim()}:null}
+/* CC BY-SA 4.0 or public domain only */
+const licenceOk=l=>!!l&&(/^https?:\/\/creativecommons\.org\/licenses\/by-sa\/4\.0\/?$/.test(l.target)||/^https?:\/\/creativecommons\.org\/publicdomain\//.test(l.target));
+module.exports={readLicence,licenceOk,extract,splitSentences,fold,validate,pieces,pieceTags,buildQuote};

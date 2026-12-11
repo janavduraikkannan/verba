@@ -36,4 +36,11 @@ eq(L.pieceTags(['Gallia est omnis divisa in partes tres,','quarum'],toks),[['acc
 eq(L.pieceTags(['Gallia est'],toks),null,'word count mismatch cannot be aligned');
 const built=L.buildQuote({id:'x-1',urn:'test.mini',ref:'1.1.1',author:'Caesar',work:'Dē Bellō Gallicō',pieces:['A b,','c d.'],tags:[['nom'],['acc']],authored:{en:['A b,','C d.'],omit:[false,true],gloss:[['d','e']]}});
 eq(built,{id:'x-1',author:'Caesar',work:'Dē Bellō Gallicō',urn:'test.mini',ref:'1.1.1',verified:true,gloss:[['d','e']],segments:[{la:'A b,',en:'A b,',tags:['nom']},{la:'c d.',en:'C d.',tags:['acc'],omit:true}]},'built quote');
+/* ---- licence reader (Task 8) ---- */
+const hdr=u=>`<teiHeader><availability><licence target="${u}">Available under a Creative Commons license</licence></availability></teiHeader>`;
+const sa=L.readLicence(hdr('https://creativecommons.org/licenses/by-sa/4.0/')),nc=L.readLicence(hdr('https://creativecommons.org/licenses/by-nc-sa/4.0/'));
+eq([sa.target,L.licenceOk(sa)],['https://creativecommons.org/licenses/by-sa/4.0/',true],'CC BY-SA 4.0 accepted');
+eq(L.licenceOk(nc),false,'NonCommercial refused');
+eq(L.licenceOk(L.readLicence('<teiHeader></teiHeader>')),false,'missing licence refused');
+eq(L.licenceOk(L.readLicence(hdr('https://creativecommons.org/publicdomain/zero/1.0/'))),true,'public domain accepted');
 if(fails){console.log(fails+' failure(s)');process.exitCode=1}else console.log('quote tools ok');

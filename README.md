@@ -29,6 +29,7 @@ Verba builds fresh Latin sentences from the topics you pick, then has you transl
 - **Optional accounts and a live leaderboard.** A personal account key keeps your progress on every device. You can also set a password and log in with your username instead; the account key always works too.
 - **Practice Test mode.** A tab that lists pages in groups. The first group, Present, future & imperfect verbs, has a Study Guide and a 20-question Practice Test. Code grades every answer; the AI (your key or the local AI) then explains each miss. Choose to check as you go or all at the end.
 - **Report a problem.** When an answer is marked wrong, a button lets you send that one question, with details the owner needs to fix it, to the person who runs the site. Nothing is sent unless you press Send report. The button is on by default only so you have the choice, and the gear (Settings) turns it off.
+- **Quotes mode.** A hand-checked set of real Latin quotations (Latin to English only) that use only the grammar you've ticked, with the source credited under each one and 1.25× XP. Turn it on from the three-line button beside Latin: *Allow Quotes* mixes them in, *Only Quotes* shows only quotes. Long quotes are shortened by omission (shown as …) to fit your topics.
 - **Light and dark mode.**
 
 ## Getting started
@@ -91,6 +92,7 @@ Suggestions, bug reports and pull requests are welcome, but **none are guarantee
 
 ## Credits
 
+- Quotations: Latin text from the [Perseus Digital Library](https://www.perseus.tufts.edu) (Tufts University), [`canonical-latinLit`](https://github.com/PerseusDL/canonical-latinLit), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); excerpted, cut into pieces and tagged, with English written for Verba. Sources and changes are listed in [`quotes/SOURCES.md`](quotes/SOURCES.md).
 - Icons by Lorc and Delapouite from [game-icons.net](https://game-icons.net), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) (see `img/icons/LICENSE-game-icons.txt`) Each icon's author is listed in `img/icons/CREDITS.md`..
 - Day and night switch after Adam Argyle, "Building a theme switch component" ([web.dev](https://web.dev/articles/building/a-theme-switch-component), Apache 2.0), with a sun from [Feather Icons](https://feathericons.com) (MIT) and easings from [Open Props](https://open-props.style) (MIT).
 - Confetti by [canvas-confetti](https://github.com/catdad/canvas-confetti) (ISC).
@@ -110,6 +112,7 @@ Suggestions, bug reports and pull requests are welcome, but **none are guarantee
 
 These are **not** covered by the licenses above and keep their own terms:
 
+- **Quotations** (`quotes/`) are excerpts of texts from the Perseus Digital Library under CC BY-SA 4.0 and **keep that license** (`quotes/LICENSE`, `quotes/SOURCES.md`); they are not under the AGPL.
 - **Icons** (`img/icons/`) are from [game-icons.net](https://game-icons.net) under CC BY 3.0 and **stay under CC BY 3.0**; they are not relicensed. Authors are listed in `img/icons/CREDITS.md`.
 - **WebLLM** (`js/vendor/webllm.js`) is under the Apache License 2.0 (`js/vendor/LICENSE-webllm.txt`). It is third-party code and keeps that license.
 - **Fonts** (Fraunces, Figtree, Gentium Book Plus) are loaded from Google Fonts at run time under the SIL Open Font License 1.1.
