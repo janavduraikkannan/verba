@@ -65,4 +65,8 @@ for(const typed of['Gaul is all divided','  gaul   is all divided ','Gaul is all
   if(!G.gradeEnglish(p1,typed).ok)F('typed answer refused: '+JSON.stringify(typed));
 if(G.gradeEnglish(p1,'Gaul is all united').ok)F('wrong answer accepted');
 if(p1.choice||p1.form)F('quote must not be a choice/form question');
+/* ---- verified first (Task 7) ---- */
+const ver={...quote,id:'v',verified:true},unv={...quote,id:'u',verified:false};
+for(const r of[0,0.5,0.99])eq(Q.pickQuote([unv,ver,unv],new Set(['nom']),new Set(),()=>r).quote.id,'v','verified quote preferred (rand '+r+')');
+eq(Q.pickQuote([unv],new Set(['nom']),new Set(),()=>0).quote.id,'u','unverified used when nothing verified');
 if(fails){console.log(fails+' failure(s)');process.exitCode=1}else console.log('quotes logic ok');

@@ -36,8 +36,8 @@ function eligibleQuotes(quotes,selected,focus){
   return out;
 }
 function pickQuote(quotes,selected,focus,rand=Math.random){
-  const all=eligibleQuotes(quotes,selected,focus);
-  return all.length?all[Math.floor(rand()*all.length)]:null;
+  const all=eligibleQuotes(quotes,selected,focus),good=all.filter(p=>p.quote.verified!==false),pool=good.length?good:all;
+  return pool.length?pool[Math.floor(rand()*pool.length)]:null;
 }
 function shouldUseQuote(state,haveEligible,rand=Math.random){
   if(!haveEligible||!state.allow)return false;
