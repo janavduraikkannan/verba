@@ -1,0 +1,8 @@
+[
+{"id":"test-bg-1-1-1","author":"Caesar","work":"Dē Bellō Gallicō","ref":"1.1.1","verified":false,"gloss":[["partēs","parts"]],
+ "segments":[{"la":"Gallia est omnis dīvīsa","en":"Gaul is all divided","tags":["nom"]},{"la":"in partēs trēs","en":"into three parts","tags":["acc"],"omit":true}]},
+{"id":"test-aen-1-1","author":"Vergil","work":"Aeneid","ref":"1.1","verified":false,"gloss":[],
+ "segments":[{"la":"arma virumque canō","en":"I sing of arms and the man","tags":["acc"]}]},
+{"id":"test-aen-2-49","author":"Vergil","work":"Aeneid","ref":"2.49","verified":false,"gloss":[],
+ "segments":[{"la":"timeō Danaōs","en":"I fear the Greeks","tags":["acc"]},{"la":"et dōna ferentēs","en":"even bearing gifts","tags":["nom"],"omit":true}]}
+]

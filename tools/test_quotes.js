@@ -43,7 +43,7 @@ eq([Q.QUOTE_RATE,Q.QUOTE_XP_MULT],[0.25,1.25],'constants');
 const cq={...quote,work:'Dē Bellō Gallicō',ref:'1.1.1',gloss:[['partēs','parts']]};
 const p1=Q.quoteQuestion({quote:cq,segments:[cq.segments[0]]});
 eq(p1.display,'Gallia est omnis dīvīsa …','trailing omission mark');
-eq(p1.en,'Gaul is all divided …','english omission mark');
+eq([p1.en,p1.enShown],['Gaul is all divided','Gaul is all divided …'],'english clean for grading, marked for display');
 eq(p1.cite,'Caesar, Dē Bellō Gallicō 1.1.1','cite');
 eq([p1.quote,p1.end,p1.alts,p1.enAlt],[true,'',[],[]],'flags');
 eq(p1.tokens.length,4,'one token per Latin word');
@@ -52,9 +52,17 @@ eq(p2.display,'Gallia est omnis dīvīsa in partēs trēs','no omission');
 eq(p2.tokens.filter(t=>t.vocab).map(t=>t.vocab),['partēs : parts'],'gloss on matching token only');
 const mid={...quote,segments:[{la:'a',en:'A',tags:['nom']},{la:'b',en:'B',tags:['means'],omit:true},{la:'c',en:'C',tags:['nom']}]};
 const p3=Q.quoteQuestion({quote:mid,segments:[mid.segments[0],mid.segments[2]]});
-eq([p3.display,p3.en],['a … c','A … C'],'middle omission has single spaces');
+eq([p3.display,p3.en,p3.enShown],['a … c','A C','A … C'],'middle omission has single spaces');
 const lead={...quote,segments:[{la:'a',en:'A',tags:['means'],omit:true},{la:'c',en:'C',tags:['nom']}]};
 eq(Q.quoteQuestion({quote:lead,segments:[lead.segments[1]]}).display,'… c','leading omission');
 eq(Q.quoteQuestion({quote:cq,segments:cq.segments}).topic.level,'I','level from topics');
 eq(Q.quoteQuestion({quote:{...cq,segments:[{la:'x',en:'x',tags:['sjpres']}]},segments:[{la:'x',en:'x',tags:['sjpres']}]}).topic.level,'III','harder topic raises level');
+/* ---- grading and state (Task 3) ---- */
+global.store={get:(k,d)=>d,set(){}};
+eq(Q.quoteState(),{allow:false,only:false},'state defaults off');
+const G=require('../site/engine.js');
+for(const typed of['Gaul is all divided','  gaul   is all divided ','Gaul is all divided.'])
+  if(!G.gradeEnglish(p1,typed).ok)F('typed answer refused: '+JSON.stringify(typed));
+if(G.gradeEnglish(p1,'Gaul is all united').ok)F('wrong answer accepted');
+if(p1.choice||p1.form)F('quote must not be a choice/form question');
 if(fails){console.log(fails+' failure(s)');process.exitCode=1}else console.log('quotes logic ok');

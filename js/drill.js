@@ -40,7 +40,7 @@ function next(){
     const f=$('qbody').querySelector('input.full');f.focus();lastInput=f;
   }else if(q.mode!=='blank'){
     const e2l=q.mode==='e2l';q.latin=sentenceText(q)+q.end;
-    $('qbody').innerHTML=`<p class="${e2l?'english':'line'}" style="margin-top:0">${esc(e2l?cap(q.en)+q.end:q.latin)}</p><input class="full" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Type the whole sentence in ${e2l?LANG_NAME:'English'}" aria-label="Your translation">`;
+    $('qbody').innerHTML=`<p class="${e2l?'english':'line'}" style="margin-top:0">${esc(e2l?cap(q.en)+q.end:q.latin)}</p>${q.quote?`<p class="cite" style="margin-top:-6px">${esc(q.cite)}</p>`:''}<input class="full" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Type the whole sentence in ${e2l?LANG_NAME:'English'}" aria-label="Your translation">`;
     const seen=new Set();
     $('vlist').innerHTML=[...q.tokens.map(t=>t.vocab),...(q.extraVocab||[])].filter(v=>v&&!seen.has(v)&&seen.add(v)).map(v=>vocabLi(v)).join('');
     const f=$('qbody').querySelector('input');f.focus();lastInput=f;
@@ -61,5 +61,5 @@ function next(){
   renderCharts(q);renderChat();score();
   setFelix(q.greetMood);
 }
-const makeNext=()=>modeSel()==='id'?makeIdentify():tab==='build'?makeBuilt(bFrames,bIngs,$('per').value,bFocus):(tFocus.size?makeFocused(selected,tFocus):makeQuestion(selected,false));
+const makeNext=()=>modeSel()==='id'?makeIdentify():(typeof nextQuote==='function'&&nextQuote())||(tab==='build'?makeBuilt(bFrames,bIngs,$('per').value,bFocus):(tFocus.size?makeFocused(selected,tFocus):makeQuestion(selected,false)));
 function score(){$('score').innerHTML=`<b>${stats.right}</b> of <b>${stats.total}</b> correct · streak <b>${stats.streak}</b>`}

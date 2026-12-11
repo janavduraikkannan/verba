@@ -53,6 +53,7 @@ function sync(){
   }
   const n=selected.size;$('startbtn').disabled=!n;
   $('count').textContent=n?`${n} topic${n>1?'s':''} selected`+(tFocus.size?`, ${tFocus.size} in focus`:''):'Choose at least one topic';
+  {const qb=n&&typeof quoteBlock==='function'?quoteBlock():'';if(qb){$('startbtn').disabled=true;$('count').textContent=qb}}
   document.querySelectorAll('.all').forEach(b=>{const boxes=[...b.parentNode.querySelectorAll('input')];b.textContent=boxes.every(x=>x.checked)?'Clear all':'Select all'});
   store.set('topics',[...selected]);store.set('tFocus',[...tFocus]);
 }

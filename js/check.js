@@ -36,7 +36,7 @@ async function checkT(){
     }
   }
   const counts=r.ok&&!q.leaked;
-  inp.classList.add(counts?'ok':r.ok&&q.leaked?'leak':'bad');stats.total++;if(counts)stats.right++;stats.streak=counts?prev+1:0;if(counts)award();
+  inp.classList.add(counts?'ok':r.ok&&q.leaked?'leak':'bad');stats.total++;if(counts)stats.right++;stats.streak=counts?prev+1:0;if(counts)award(q.quote?QUOTE_XP_MULT:1);
   q.submitted=inp.value.trim();q.result=r.ok?'correct':'incorrect';react(counts?(r.macron?'mac':'ok'):r.ok&&q.leaked?'leak':'bad');
   const model=`<span class="la">${esc(e2l?q.latin:cap(q.en)+q.end)}</span>`,order=e2l?TXT.anyOrder:'';
   const why=aiR&&aiR.reason?`<br>${latH(aiR.reason)}`:aiErr?`<br>The AI check failed (${esc(aiErr)}), so only the built-in checker ran.`:'';
@@ -51,7 +51,7 @@ async function checkT(){
   const o=$('override');if(o)o.remove();
   q.rep={builtin:r0,ai:aiR,aiErr,counted:counts,feedback:$('feedback').innerText};
   if(!r.ok&&!r.empty&&typeof reportButton==='function')reportButton($('feedback').querySelector('li'),cur);
-  addXC();if(!q.xc)showTopic();
+  if(!q.quote)addXC();if(!q.xc)showTopic();
 }
 $('qbody').addEventListener('click',e=>{
   const o=e.target.dataset&&e.target.dataset.o;if(!o||checked)return;checked=true;

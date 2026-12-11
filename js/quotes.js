@@ -57,11 +57,39 @@ function quoteQuestion({quote,segments}){
     if(shown.has(s)){la.push(s.la);en.push(s.en);cut=false}
     else if(!cut){la.push('…');en.push('…');cut=true}
   });
+  const enClean=en.filter(w=>w!=='…').join(' ');
   const gloss=new Map((quote.gloss||[]).map(([l,e])=>[quoteFold(l),l+' : '+e]));
   const display=la.join(' ');
   const tokens=display.split(/\s+/).filter(w=>w&&w!=='…').map(w=>{const t={la:w,post:''},g=gloss.get(quoteFold(w));if(g)t.vocab=g;return t});
-  return{quote:true,display,en:en.join(' '),enAlt:[],alts:[],end:'',tokens,
+  return{quote:true,display,en:enClean,enShown:en.join(' '),enAlt:[],alts:[],end:'',tokens,
     cite:quote.author+', '+quote.work+' '+quote.ref,
     topic:{id:'quote',name:'Quote: '+quote.author+' '+quote.ref,level:quoteLevel(segments.flatMap(s=>s.tags))}};
 }
-if(typeof module!=='undefined')module.exports={QUOTE_BASE,QUOTE_RATE,QUOTE_XP_MULT,applyToggle,shownSegments,eligibleQuotes,pickQuote,shouldUseQuote,quoteQuestion};
+/* ---------- page wiring (browser only) ---------- */
+/* saved per language, so the choice follows the account */
+const quoteState=()=>{const only=!!store.get('quotesOnly',false);return{allow:only||!!store.get('quotesAllow',false),only}};
+if(typeof document!=='undefined'){
+  let QUOTES=[],quotesState='idle'; // idle, loading, ready
+  const quoteOn=()=>typeof SITE!=='undefined'&&SITE.quotes===true;
+  /* quotes/index.json lists the data files; they are fetched once, when Allow is first needed */
+  function loadQuotes(){
+    if(quotesState!=='idle')return;quotesState='loading';
+    fetch('quotes/index.json').then(r=>r.json()).then(ix=>Promise.all(ix.files.map(f=>fetch('quotes/'+f).then(r=>r.json()))))
+      .then(all=>{QUOTES=all.flat()}).catch(()=>{QUOTES=[]}).finally(()=>{quotesState='ready';if(typeof sync==='function')sync()});
+  }
+  /* quotes appear only in Latin to English on the Topics tab */
+  function quoteRun(){if(!quoteOn()||tab!=='topics'||modeSel()!=='l2e'||!quoteState().allow)return false;loadQuotes();return true}
+  function nextQuote(){
+    if(!quoteRun())return null;
+    const pick=pickQuote(QUOTES,selected,tFocus);
+    return shouldUseQuote(quoteState(),!!pick)?quoteQuestion(pick):null;
+  }
+  /* '' when practice may start; otherwise why it can't (only when Only Quotes is on) */
+  function quoteBlock(){
+    if(!quoteRun()||!quoteState().only)return'';
+    if(quotesState!=='ready')return'Loading quotes…';
+    return pickQuote(QUOTES,selected,tFocus)?'':'No quotes match these topics yet';
+  }
+  document.addEventListener('change',e=>{if(e.target&&e.target.name==='mode'&&typeof sync==='function')sync()});
+}
+if(typeof module!=='undefined')module.exports={QUOTE_BASE,QUOTE_RATE,QUOTE_XP_MULT,applyToggle,shownSegments,eligibleQuotes,pickQuote,shouldUseQuote,quoteQuestion,quoteState};
