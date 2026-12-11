@@ -260,6 +260,7 @@
    ],
    [
     "acc",
+    "adj12",
     "adj3",
     "comp",
     "d2",
@@ -635,6 +636,7 @@
     "d2",
     "d3",
     "d45",
+    "ddat",
     "nom",
     "perf",
     "placeFrom",

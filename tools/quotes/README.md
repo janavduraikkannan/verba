@@ -14,3 +14,5 @@ Pipeline for building `quotes/*.json` from the Perseus `canonical-latinLit` text
    found, in order, in the source text.
 
 English renderings are written fresh, never copied from a published translation.
+
+`authored/` holds content (Latin excerpts under CC BY-SA 4.0, plus the English): it falls under `quotes/LICENSE`, not the AGPL. `parse.py` uses Stanza Latin models only to propose tags; nothing from the models is published.
