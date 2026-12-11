@@ -85,4 +85,6 @@ function buildQuote({id,urn,ref,author,work,pieces:ps,tags,authored}){
 function readLicence(xml){const m=/<licence\b[^>]*\btarget="([^"]*)"[^>]*>([\s\S]*?)<\/licence>/.exec(xml);return m?{target:m[1],text:m[2].replace(/\s+/g,' ').trim()}:null}
 /* CC BY-SA 4.0 or public domain only */
 const licenceOk=l=>!!l&&(/^https?:\/\/creativecommons\.org\/licenses\/by-sa\/4\.0\/?$/.test(l.target)||/^https?:\/\/creativecommons\.org\/publicdomain\//.test(l.target));
-module.exports={readLicence,licenceOk,extract,splitSentences,fold,validate,pieces,pieceTags,buildQuote};
+/* the repository-level statement (README) as a licence: only CC BY-SA 4.0 counts; the NonCommercial variants do not */
+function readRepoLicence(text){return /Unless otherwise indicated[\s\S]{0,120}licensed under a\s+Creative Commons Attribution-ShareAlike 4\.0 International License/i.test(text)?{target:'https://creativecommons.org/licenses/by-sa/4.0/',text:'repository-level statement: CC BY-SA 4.0 unless otherwise indicated'}:null}
+module.exports={readRepoLicence,readLicence,licenceOk,extract,splitSentences,fold,validate,pieces,pieceTags,buildQuote};

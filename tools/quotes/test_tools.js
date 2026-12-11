@@ -43,4 +43,9 @@ eq([sa.target,L.licenceOk(sa)],['https://creativecommons.org/licenses/by-sa/4.0/
 eq(L.licenceOk(nc),false,'NonCommercial refused');
 eq(L.licenceOk(L.readLicence('<teiHeader></teiHeader>')),false,'missing licence refused');
 eq(L.licenceOk(L.readLicence(hdr('https://creativecommons.org/publicdomain/zero/1.0/'))),true,'public domain accepted');
+/* header without a licence falls back to the repo-level licence (Perseus: "unless otherwise indicated", CC BY-SA 4.0) */
+const repoLic=L.readRepoLicence('Unless otherwise indicated, all contents of this repository are licensed under a \nCreative Commons Attribution-ShareAlike 4.0 International License. You must');
+eq(L.licenceOk(repoLic),true,'repo-level CC BY-SA 4.0 accepted');
+eq(L.licenceOk(L.readRepoLicence('All rights reserved.')),false,'no repo licence refused');
+eq(L.licenceOk(L.readRepoLicence('licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License')),false,'repo NonCommercial refused');
 if(fails){console.log(fails+' failure(s)');process.exitCode=1}else console.log('quote tools ok');
