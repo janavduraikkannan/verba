@@ -68,4 +68,17 @@ function validate(quotes,sources,topicIds){
   }
   return out;
 }
-module.exports={extract,splitSentences,fold,validate};
+/* "A b, c d." -> ["A b,","c d."]: a sentence cut after commas and semicolons into pieces that can be shortened away */
+const pieces=t=>t.split(/(?<=[,;:])\s+/).filter(Boolean);
+/* topic ids per piece, from per-word tags ([{form, tags, upos}], punctuation allowed); null when words and tokens don't line up */
+function pieceTags(ps,tokens){
+  const words=ps.map(p=>p.split(/\s+/).filter(w=>/[A-Za-z]/.test(w)).length),toks=tokens.filter(t=>t.upos!=='PUNCT');
+  if(words.reduce((a,b)=>a+b,0)!==toks.length)return null;
+  let at=0;return words.map(n=>{const set=new Set();toks.slice(at,at+n).forEach(t=>t.tags.forEach(x=>set.add(x)));at+=n;return[...set].sort()});
+}
+/* one quote file entry; authored = {en: [English per piece], omit: [bool per piece], gloss: [[latin, english]]} */
+function buildQuote({id,urn,ref,author,work,pieces:ps,tags,authored}){
+  return{id,author,work,urn,ref,verified:true,gloss:authored.gloss||[],
+    segments:ps.map((la,i)=>{const seg={la,en:authored.en[i],tags:tags[i]};if(authored.omit&&authored.omit[i])seg.omit=true;return seg})};
+}
+module.exports={extract,splitSentences,fold,validate,pieces,pieceTags,buildQuote};

@@ -1,0 +1,706 @@
+[
+ {
+  "id": "caes-bg-1.1.1-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "1.1.1",
+  "verified": true,
+  "gloss": [
+   [
+    "incolunt",
+    "inhabit"
+   ],
+   [
+    "divisa",
+    "divided"
+   ]
+  ],
+  "segments": [
+   {
+    "la": "Gallia est omnis divisa in partes tres,",
+    "en": "Gaul as a whole is divided into three parts,",
+    "tags": [
+     "acc",
+     "adj3",
+     "d1",
+     "d3",
+     "nom",
+     "perfpas"
+    ]
+   },
+   {
+    "la": "quarum unam incolunt Belgae, aliam Aquitani, tertiam qui ipsorum lingua Celtae, nostra Galli appellantur.",
+    "en": "of which the Belgae inhabit one, the Aquitani another, and those who in their own language are called Celts, in ours Gauls, the third.",
+    "tags": [
+     "acc",
+     "adj12",
+     "d1",
+     "d2",
+     "gap",
+     "gen",
+     "genpart",
+     "nom",
+     "pa3",
+     "poss",
+     "ppas",
+     "rel"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-1.1.4-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "1.1.4",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "proximique sunt Germanis,",
+    "en": "and they are nearest to the Germans,",
+    "tags": [
+     "adj12",
+     "conj",
+     "d2",
+     "dat",
+     "esse",
+     "sup"
+    ]
+   },
+   {
+    "la": "qui trans Rhenum incolunt,",
+    "en": "who live across the Rhine,",
+    "tags": [
+     "acc",
+     "d2",
+     "pa3",
+     "rel"
+    ],
+    "omit": true
+   },
+   {
+    "la": "quibuscum continenter bellum gerunt.",
+    "en": "with whom they continually wage war.",
+    "tags": [
+     "accomp",
+     "acc",
+     "adv",
+     "d2",
+     "pa3",
+     "rel"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-1.2.1-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "1.2.1",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Apud Helvetios longe nobilissimus fuit et ditissimus Orgetorix.",
+    "en": "Among the Helvetii, by far the most noble and the wealthiest was Orgetorix.",
+    "tags": [
+     "acc",
+     "adj12",
+     "adv",
+     "conj",
+     "d2",
+     "esse",
+     "nom",
+     "perf",
+     "sup"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-1.10.4-3",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "1.10.4",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Hi sunt extra provinciam trans Rhodanum primi.",
+    "en": "These are the first beyond the province, across the Rhone.",
+    "tags": [
+     "acc",
+     "adj12",
+     "d1",
+     "d2",
+     "demo",
+     "esse",
+     "nom"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-1.11.1-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "1.11.1",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Helvetii iam per angustias et fines Sequanorum suas copias traduxerant et in Haeduorum fines pervenerant eorumque agros populabantur.",
+    "en": "The Helvetii had already led their forces through the narrow pass and the territory of the Sequani, had reached the territory of the Haedui, and were ravaging their fields.",
+    "tags": [
+     "acc",
+     "adv",
+     "conj",
+     "d1",
+     "d2",
+     "d3",
+     "dep",
+     "gen",
+     "impf",
+     "placeTo",
+     "plup",
+     "poss"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-1.12.5-2",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "1.12.5",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Cassium consulem interfecerat et eius exercitum sub iugum miserat.",
+    "en": "He had killed the consul Cassius and had sent his army under the yoke.",
+    "tags": [
+     "acc",
+     "appos",
+     "conj",
+     "d2",
+     "d3",
+     "gen",
+     "plup"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-1.18.2-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "1.18.2",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Quaerit ex solo ea quae in conventu dixerat.",
+    "en": "He asks him, alone, about the things that he had said in the assembly.",
+    "tags": [
+     "acc",
+     "d2",
+     "d45",
+     "pa3",
+     "placeWhere",
+     "plup",
+     "rel",
+     "sep"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-1.30.1-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "1.30.1",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Bello Helvetiorum confecto totius fere Galliae legati,",
+    "en": "When the war of the Helvetii had been finished, envoys from almost all of Gaul,",
+    "tags": [
+     "abs",
+     "adj12",
+     "adv",
+     "d1",
+     "d2",
+     "gen",
+     "nom",
+     "ppart"
+    ]
+   },
+   {
+    "la": "principes civitatum,",
+    "en": "the leading men of the states,",
+    "tags": [
+     "appos",
+     "d3",
+     "gen",
+     "nom"
+    ],
+    "omit": true
+   },
+   {
+    "la": "ad Caesarem gratulatum convenerunt:",
+    "en": "came to Caesar to congratulate him:",
+    "tags": [
+     "d2",
+     "perf",
+     "placeTo",
+     "supine"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-1.43.1-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "1.43.1",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Planities erat magna et in ea tumulus terrenus satis grandis.",
+    "en": "There was a large plain, and on it a fairly big earth mound.",
+    "tags": [
+     "adj12",
+     "adj3",
+     "adv",
+     "conj",
+     "d2",
+     "d45",
+     "esse",
+     "nom",
+     "placeWhere"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-1.47.5-3",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "1.47.5",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Conantes dicere prohibuit et in catenas coniecit.",
+    "en": "He stopped them as they tried to speak and threw them into chains.",
+    "tags": [
+     "conj",
+     "d1",
+     "dep",
+     "inf",
+     "perf",
+     "placeTo",
+     "ppart"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-1.49.4-2",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "1.49.4",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Munitis castris duas ibi legiones reliquit et partem auxiliorum,",
+    "en": "When the camp had been fortified, he left two legions there and part of the auxiliaries,",
+    "tags": [
+     "abs",
+     "acc",
+     "adv",
+     "conj",
+     "d2",
+     "d3",
+     "genpart",
+     "perf",
+     "ppart"
+    ]
+   },
+   {
+    "la": "quattuor reliquas legiones in castra maiora reduxit.",
+    "en": "the other four legions he led back into the larger camp.",
+    "tags": [
+     "acc",
+     "adj3",
+     "comp",
+     "d2",
+     "d3",
+     "perf",
+     "placeTo"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-1.50.2-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "1.50.2",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Ubi ne tum quidem eos prodire intellexit,",
+    "en": "When he understood that not even then did they come forward,",
+    "tags": [
+     "acc",
+     "adv",
+     "indst",
+     "perf",
+     "pron"
+    ],
+    "omit": true
+   },
+   {
+    "la": "circiter meridiem exercitum in castra reduxit.",
+    "en": "about noon he led the army back into the camp.",
+    "tags": [
+     "acc",
+     "adv",
+     "d2",
+     "d45",
+     "perf",
+     "placeTo"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-2.5.4-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "2.5.4",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "His mandatis eum a se dimittit.",
+    "en": "With these instructions, he sends him away from himself.",
+    "tags": [
+     "abs",
+     "demo",
+     "pa3",
+     "placeFrom",
+     "pron"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-2.8.5-2",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "2.8.5",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Hostes item suas copias ex castris eductas instruxerunt.",
+    "en": "The enemy likewise drew up their forces, led out from camp.",
+    "tags": [
+     "acc",
+     "adv",
+     "d1",
+     "d3",
+     "nom",
+     "perf",
+     "placeFrom",
+     "poss",
+     "ppart"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-2.9.1-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "2.9.1",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Palus erat non magna inter nostrum atque hostium exercitum.",
+    "en": "There was a marsh, not large, between our army and the enemy's.",
+    "tags": [
+     "acc",
+     "adj12",
+     "adv",
+     "conj",
+     "d3",
+     "d45",
+     "esse",
+     "gen",
+     "nom",
+     "poss"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-2.10.2-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "2.10.2",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Hostes impeditos nostri in flumine adgressi magnum eorum numerum occiderunt;",
+    "en": "Our men attacked the enemy, who were hampered in the river, and killed a great number of them;",
+    "tags": [
+     "acc",
+     "adj12",
+     "d2",
+     "d3",
+     "dep",
+     "gen",
+     "nom",
+     "perf",
+     "placeWhere",
+     "ppart"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-2.18.3-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "2.18.3",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Intra eas silvas hostes in occulto sese continebant;",
+    "en": "Within those woods the enemy kept themselves in hiding;",
+    "tags": [
+     "acc",
+     "adj12",
+     "d1",
+     "d3",
+     "impf",
+     "placeWhere",
+     "pron"
+    ]
+   },
+   {
+    "la": "in aperto loco secundum flumen paucae stationes equitum videbantur.",
+    "en": "in open ground along the river a few cavalry posts could be seen.",
+    "tags": [
+     "acc",
+     "adj12",
+     "d1",
+     "d2",
+     "d3",
+     "gen",
+     "ipas",
+     "nom",
+     "placeWhere"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-2.20.2-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "2.20.2",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Quarum rerum magnam partem temporis brevitas et incursus hostium impediebat.",
+    "en": "Of these things, the shortness of time and the attack of the enemy hindered a great part.",
+    "tags": [
+     "acc",
+     "adj12",
+     "conj",
+     "d3",
+     "d45",
+     "gen",
+     "genpart",
+     "impf",
+     "nom",
+     "rel"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-2.29.2-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "2.29.2",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "cunctis oppidis castellisque desertis sua omnia in unum oppidum egregie natura munitum contulerunt.",
+    "en": "Having abandoned all their towns and forts, they carried all their possessions into one town, excellently fortified by nature.",
+    "tags": [
+     "abs",
+     "adj12",
+     "adv",
+     "conj",
+     "d1",
+     "d2",
+     "irr",
+     "means",
+     "perf",
+     "placeTo",
+     "poss",
+     "ppart"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-3.6.3-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "3.6.3",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Sic omnibus hostium copiis fusis armisque exutis se intra munitiones suas recipiunt.",
+    "en": "Thus, when all the enemy's forces had been routed and stripped of their arms, they withdraw inside their fortifications.",
+    "tags": [
+     "abs",
+     "acc",
+     "adj3",
+     "adv",
+     "conj",
+     "d1",
+     "d2",
+     "d3",
+     "gen",
+     "pa3i",
+     "poss",
+     "ppart",
+     "pron"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-3.21.2-2",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "3.21.2",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Quibus fortiter resistentibus vineas turresque egit.",
+    "en": "While these resisted bravely, he advanced mantlets and towers.",
+    "tags": [
+     "abs",
+     "acc",
+     "adv",
+     "conj",
+     "d1",
+     "d3",
+     "perf",
+     "ppart",
+     "rel"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-4.1.3-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "4.1.3",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Sueborum gens est longe maxima et bellicosissima Germanorum omnium.",
+    "en": "The tribe of the Suebi is by far the largest and most warlike of all the Germans.",
+    "tags": [
+     "adj12",
+     "adj3",
+     "adv",
+     "conj",
+     "d2",
+     "d3",
+     "esse",
+     "gen",
+     "genpart",
+     "nom",
+     "sup"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-4.1.6-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "4.1.6",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Sic neque agri cultura nec ratio atque usus belli intermittitur.",
+    "en": "Thus neither farming nor the system and practice of war is interrupted.",
+    "tags": [
+     "adv",
+     "conj",
+     "d1",
+     "d2",
+     "d3",
+     "gen",
+     "nom",
+     "ppas"
+    ]
+   }
+  ]
+ }
+]

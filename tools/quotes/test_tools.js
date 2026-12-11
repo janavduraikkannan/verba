@@ -28,4 +28,12 @@ bad(q=>q[0].segments.forEach(s=>s.omit=true),/required/i,'no required segment');
 bad(q=>q[0].ref='9.9.9',/unknown ref/i,'unknown ref');
 bad(q=>{q[0].segments[1].la='Gallia';},/order/i,'segments out of order');
 bad(q=>q[0].segments[0].en='',/english/i,'empty english');
+/* ---- pieces, tag alignment, building (Task 6) ---- */
+eq(L.pieces('Gallia est omnis divisa in partes tres, quarum unam incolunt Belgae, aliam Aquitani.'),['Gallia est omnis divisa in partes tres,','quarum unam incolunt Belgae,','aliam Aquitani.'],'pieces split at commas');
+eq(L.pieces('Arma virumque cano; Troiae qui primus.'),['Arma virumque cano;','Troiae qui primus.'],'pieces split at semicolons');
+const toks=[['Gallia',['nom','d1']],['est',['esse']],['omnis',['adj3']],['divisa',[]],['in',[]],['partes',['acc','d3']],['tres',[]],[',',[]],['quarum',['rel']]].map(([form,tags])=>({form,tags,upos:form===','?'PUNCT':'X'}));
+eq(L.pieceTags(['Gallia est omnis divisa in partes tres,','quarum'],toks),[['acc','adj3','d1','d3','esse','nom'],['rel']],'tags per piece, sorted');
+eq(L.pieceTags(['Gallia est'],toks),null,'word count mismatch cannot be aligned');
+const built=L.buildQuote({id:'x-1',urn:'test.mini',ref:'1.1.1',author:'Caesar',work:'Dē Bellō Gallicō',pieces:['A b,','c d.'],tags:[['nom'],['acc']],authored:{en:['A b,','C d.'],omit:[false,true],gloss:[['d','e']]}});
+eq(built,{id:'x-1',author:'Caesar',work:'Dē Bellō Gallicō',urn:'test.mini',ref:'1.1.1',verified:true,gloss:[['d','e']],segments:[{la:'A b,',en:'A b,',tags:['nom']},{la:'c d.',en:'C d.',tags:['acc'],omit:true}]},'built quote');
 if(fails){console.log(fails+' failure(s)');process.exitCode=1}else console.log('quote tools ok');
