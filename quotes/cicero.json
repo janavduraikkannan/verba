@@ -1,0 +1,754 @@
+[
+ {
+  "id": "cic-phi013-1.1-1",
+  "author": "Cicero",
+  "work": "In Catilīnam",
+  "urn": "phi0474.phi013",
+  "ref": "1.1",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "quo usque tandem abutere, Catilina,",
+    "en": "How long, Catilina, will you abuse",
+    "tags": [
+     "adv",
+     "dep",
+     "pa3",
+     "voc"
+    ]
+   },
+   {
+    "la": "patientia nostra?",
+    "en": "our patience?",
+    "tags": [
+     "d1",
+     "means",
+     "poss"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi013-1.1-3",
+  "author": "Cicero",
+  "work": "In Catilīnam",
+  "urn": "phi0474.phi013",
+  "ref": "1.1",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "quem ad finem sese effrenata iactabit audacia?",
+    "en": "To what limit will that unbridled audacity of yours vaunt itself?",
+    "tags": [
+     "acc",
+     "adj12",
+     "d1",
+     "d3",
+     "fut",
+     "nom",
+     "pa1",
+     "pron",
+     "ques"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi013-1.13-2",
+  "author": "Cicero",
+  "work": "In Catilīnam",
+  "urn": "phi0474.phi013",
+  "ref": "1.13",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "exire ex urbe iubet consul hostem.",
+    "en": "The consul orders the enemy to leave the city.",
+    "tags": [
+     "acc",
+     "d3",
+     "inf",
+     "nom",
+     "pa2",
+     "placeFrom"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi013-1.13-7",
+  "author": "Cicero",
+  "work": "In Catilīnam",
+  "urn": "phi0474.phi013",
+  "ref": "1.13",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "quae nota domesticae turpitudinis non inusta vitae tuae est?",
+    "en": "What mark of domestic disgrace has not been branded on your life?",
+    "tags": [
+     "adj3",
+     "d1",
+     "d3",
+     "dat",
+     "gen",
+     "nom",
+     "perfpas",
+     "poss",
+     "ques"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi013-1.13-8",
+  "author": "Cicero",
+  "work": "In Catilīnam",
+  "urn": "phi0474.phi013",
+  "ref": "1.13",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "quod privatarum rerum dedecus non haeret in fama?",
+    "en": "What disgrace in your private affairs does not cling to your reputation?",
+    "tags": [
+     "adj12",
+     "d1",
+     "d2",
+     "d45",
+     "gen",
+     "nom",
+     "pa2",
+     "placeWhere",
+     "ques"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi013-1.28-3",
+  "author": "Cicero",
+  "work": "In Catilīnam",
+  "urn": "phi0474.phi013",
+  "ref": "1.28",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "at numquam in hac urbe qui a re publica defecerunt civium iura tenuerunt.",
+    "en": "But never in this city did those who fell away from the republic keep the rights of citizens.",
+    "tags": [
+     "acc",
+     "adv",
+     "d2",
+     "d3",
+     "d45",
+     "demo",
+     "gen",
+     "nom",
+     "perf",
+     "placeFrom",
+     "placeWhere",
+     "rel"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi013-2.4-3",
+  "author": "Cicero",
+  "work": "In Catilīnam",
+  "urn": "phi0474.phi013",
+  "ref": "2.4",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Vtinam ille omnis secum suas copias eduxisset!",
+    "en": "If only he had led out all his forces with him!",
+    "tags": [
+     "acc",
+     "accomp",
+     "adj3",
+     "d1",
+     "demo",
+     "nom",
+     "poss",
+     "sjperf"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi013-2.21-2",
+  "author": "Cicero",
+  "work": "In Catilīnam",
+  "urn": "phi0474.phi013",
+  "ref": "2.21",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "hosce ego non tam milites acris quam infitiatores lentos esse arbitror.",
+    "en": "I think that these are not so much keen soldiers as slow debtors.",
+    "tags": [
+     "acc",
+     "adj12",
+     "adj3",
+     "adv",
+     "d2",
+     "d3",
+     "demo",
+     "dep",
+     "indesse",
+     "pron"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi013-2.22-1",
+  "author": "Cicero",
+  "work": "In Catilīnam",
+  "urn": "phi0474.phi013",
+  "ref": "2.22",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Quintum genus est parricidarum,",
+    "en": "The fifth class is of parricides,",
+    "tags": [
+     "adj12",
+     "d3",
+     "esse",
+     "gen",
+     "nom"
+    ]
+   },
+   {
+    "la": "sicariorum,",
+    "en": "of assassins,",
+    "tags": [
+     "d2",
+     "gap",
+     "gen"
+    ],
+    "omit": true
+   },
+   {
+    "la": "denique omnium facinerosorum.",
+    "en": "and finally of all criminals.",
+    "tags": [
+     "adj3",
+     "adv",
+     "d2",
+     "gap",
+     "gen"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "cic-phi013-4.7-5",
+  "author": "Cicero",
+  "work": "In Catilīnam",
+  "urn": "phi0474.phi013",
+  "ref": "4.7",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "itaque eam sapientes numquam inviti, fortes saepe etiam libenter oppetiverunt.",
+    "en": "And so wise men have never met it unwillingly, and brave men have often met it even willingly.",
+    "tags": [
+     "acc",
+     "adj3",
+     "adv",
+     "d3",
+     "nom",
+     "perf",
+     "pron"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi013-4.11-3",
+  "author": "Cicero",
+  "work": "In Catilīnam",
+  "urn": "phi0474.phi013",
+  "ref": "4.11",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "ego enim de meo sensu iudico.",
+    "en": "For I judge from my own feeling.",
+    "tags": [
+     "d45",
+     "pa1",
+     "placeFrom",
+     "poss",
+     "pron"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi013-4.15-4",
+  "author": "Cicero",
+  "work": "In Catilīnam",
+  "urn": "phi0474.phi013",
+  "ref": "4.15",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "quid ego hic equites Romanos commemorem?",
+    "en": "Why should I mention the Roman knights here?",
+    "tags": [
+     "acc",
+     "adj12",
+     "adv",
+     "d3",
+     "pron",
+     "ques",
+     "sjpres"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi013-4.20-1",
+  "author": "Cicero",
+  "work": "In Catilīnam",
+  "urn": "phi0474.phi013",
+  "ref": "4.20",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "nunc ante quam ad sententiam redeo,",
+    "en": "now, before I return to my motion,",
+    "tags": [
+     "adv",
+     "d1",
+     "irr",
+     "placeTo"
+    ],
+    "omit": true
+   },
+   {
+    "la": "de me pauca dicam.",
+    "en": "I will say a few things about myself.",
+    "tags": [
+     "acc",
+     "adj12",
+     "fut",
+     "pa3",
+     "placeFrom",
+     "pron"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi016-2-2",
+  "author": "Cicero",
+  "work": "Prō Archiā",
+  "urn": "phi0474.phi016",
+  "ref": "2",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "etenim omnes artes quae ad humanitatem pertinent habent quoddam commune vinclum et quasi cognatione quadam inter se continentur.",
+    "en": "For all the arts that pertain to humanity have a certain common bond and are, as it were, held together by a certain kinship.",
+    "tags": [
+     "acc",
+     "adj3",
+     "adj12",
+     "conj",
+     "d1",
+     "d2",
+     "d3",
+     "means",
+     "nom",
+     "pa2",
+     "placeTo",
+     "ppas",
+     "pron",
+     "rel"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi016-9-5",
+  "author": "Cicero",
+  "work": "Prō Archiā",
+  "urn": "phi0474.phi016",
+  "ref": "9",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "his igitur tabulis nullam lituram in nomine A. Licini videtis.",
+    "en": "On these records, then, you see no erasure in the name of Aulus Licinius.",
+    "tags": [
+     "acc",
+     "adj12",
+     "d1",
+     "d2",
+     "demo",
+     "gen",
+     "pa2",
+     "placeWhere"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi051-4-6",
+  "author": "Cicero",
+  "work": "Dē Senectūte",
+  "urn": "phi0474.phi051",
+  "ref": "4",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "primum quis coegit eos falsum putare?",
+    "en": "First, who forced them to think it false?",
+    "tags": [
+     "acc",
+     "adj12",
+     "adv",
+     "inf",
+     "perf",
+     "ques"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi051-4-7",
+  "author": "Cicero",
+  "work": "Dē Senectūte",
+  "urn": "phi0474.phi051",
+  "ref": "4",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "qui enim citius adulescentiae senectus quam pueritiae adulescentia obrepit?",
+    "en": "For how much more quickly does old age creep upon youth than youth upon boyhood?",
+    "tags": [
+     "adv",
+     "comp",
+     "d1",
+     "d3",
+     "dat",
+     "nom",
+     "pa3",
+     "ques"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi051-47-1",
+  "author": "Cicero",
+  "work": "Dē Senectūte",
+  "urn": "phi0474.phi051",
+  "ref": "47",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "At non est voluptatum tanta quasi titillatio in senibus.",
+    "en": "But there is not so great, as it were, a titillation of pleasures in old men.",
+    "tags": [
+     "adj12",
+     "adv",
+     "d1",
+     "d3",
+     "esse",
+     "gen",
+     "nom",
+     "placeWhere"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi051-56-2",
+  "author": "Cicero",
+  "work": "Dē Senectūte",
+  "urn": "phi0474.phi051",
+  "ref": "56",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "poteratne tantus animus efficere non iucundam senectutem?",
+    "en": "Could so great a spirit make old age not pleasant?",
+    "tags": [
+     "acc",
+     "adj12",
+     "adj3",
+     "d2",
+     "d3",
+     "inf",
+     "nom",
+     "ques",
+     "sum"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi051-68-2",
+  "author": "Cicero",
+  "work": "Dē Senectūte",
+  "urn": "phi0474.phi051",
+  "ref": "68",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "At sperat adulescens diu se victurum,",
+    "en": "But the young man hopes that he will live long,",
+    "tags": [
+     "adv",
+     "d3",
+     "indst3",
+     "nom",
+     "pa1",
+     "pron"
+    ]
+   },
+   {
+    "la": "quod sperare idem senex non potest.",
+    "en": "which the old man likewise cannot hope.",
+    "tags": [
+     "d3",
+     "inf",
+     "nom",
+     "pa1",
+     "rel",
+     "sum"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "cic-phi052-23-2",
+  "author": "Cicero",
+  "work": "Dē Amīcitiā",
+  "urn": "phi0474.phi052",
+  "ref": "23",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "verum etiam amicum qui intuetur, tamquam exemplar aliquod intuetur sui.",
+    "en": "But he who looks upon a friend looks upon, as it were, a copy of himself.",
+    "tags": [
+     "acc",
+     "adv",
+     "d2",
+     "dep",
+     "gen",
+     "nom",
+     "pron",
+     "rel"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi052-40-4",
+  "author": "Cicero",
+  "work": "Dē Amīcitiā",
+  "urn": "phi0474.phi052",
+  "ref": "40",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "deflexit iam aliquantulum de spatio curriculoque consuetudo maiorum.",
+    "en": "The custom of our ancestors has by now turned aside a little from the course and track.",
+    "tags": [
+     "adv",
+     "comp",
+     "conj",
+     "d2",
+     "d3",
+     "gen",
+     "nom",
+     "perf",
+     "placeFrom"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi052-41-2",
+  "author": "Cicero",
+  "work": "Dē Amīcitiā",
+  "urn": "phi0474.phi052",
+  "ref": "41",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "num quid simile populus Romanus audierat aut viderat?",
+    "en": "Had the Roman people heard or seen anything like it?",
+    "tags": [
+     "acc",
+     "adj3",
+     "conj",
+     "d2",
+     "nom",
+     "plup",
+     "ques"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi052-64-1",
+  "author": "Cicero",
+  "work": "Dē Amīcitiā",
+  "urn": "phi0474.phi052",
+  "ref": "64",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "itaque verae amicitiae difficillime reperiuntur in eis,",
+    "en": "And so true friendships are found with great difficulty among those",
+    "tags": [
+     "adj12",
+     "adv",
+     "d1",
+     "nom",
+     "placeWhere",
+     "ppas",
+     "sup"
+    ]
+   },
+   {
+    "la": "qui in honoribus reque publica versantur.",
+    "en": "who are engaged in public offices and affairs of state.",
+    "tags": [
+     "adj12",
+     "conj",
+     "d1",
+     "d3",
+     "d45",
+     "dep",
+     "placeWhere",
+     "rel"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "cic-phi052-82-4",
+  "author": "Cicero",
+  "work": "Dē Amīcitiā",
+  "urn": "phi0474.phi052",
+  "ref": "82",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "nam maximum ornamentum amicitiae tollit, qui ex ea tollit verecundiam.",
+    "en": "For he removes the greatest ornament of friendship who removes modesty from it.",
+    "tags": [
+     "acc",
+     "adj12",
+     "d1",
+     "d2",
+     "d3",
+     "gen",
+     "nom",
+     "pa3",
+     "placeFrom",
+     "rel",
+     "sup"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi052-86-1",
+  "author": "Cicero",
+  "work": "Dē Amīcitiā",
+  "urn": "phi0474.phi052",
+  "ref": "86",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "quo etiam magis vituperanda est rei maxime necessariae tanta incuria.",
+    "en": "Therefore even more blameworthy is such great neglect of a thing most necessary.",
+    "tags": [
+     "adj12",
+     "adj3",
+     "adv",
+     "comp",
+     "d1",
+     "d45",
+     "gen",
+     "nom",
+     "pperi",
+     "sup"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi052-96-5",
+  "author": "Cicero",
+  "work": "Dē Amīcitiā",
+  "urn": "phi0474.phi052",
+  "ref": "96",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "sed affuistis,",
+    "en": "But you were present,",
+    "tags": [
+     "esse",
+     "perf"
+    ]
+   },
+   {
+    "la": "et est in manibus oratio.",
+    "en": "and the speech is in your hands.",
+    "tags": [
+     "conj",
+     "d1",
+     "d3",
+     "esse",
+     "nom",
+     "placeWhere"
+    ],
+    "omit": true
+   }
+  ]
+ }
+]

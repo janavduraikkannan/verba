@@ -1,0 +1,1129 @@
+[
+ {
+  "id": "syr-A.5",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "A.5",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Amor animi arbitrio sumitur,",
+    "en": "Love is taken up by choice of the mind,",
+    "tags": [
+     "d2",
+     "d3",
+     "gen",
+     "means",
+     "nom",
+     "ppas"
+    ]
+   },
+   {
+    "la": "non ponitur.",
+    "en": "not laid down.",
+    "tags": [
+     "adv",
+     "ppas"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "syr-A.9",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "A.9",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Aspicere oportet, quidquid possis perdere.",
+    "en": "One must look at whatever you can lose.",
+    "tags": [
+     "acc",
+     "inf",
+     "pa2",
+     "rel",
+     "sjpres",
+     "sum"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-A.13",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "A.13",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Amans iratus multa mentitur sibi.",
+    "en": "An angry lover lies much to himself.",
+    "tags": [
+     "acc",
+     "adj12",
+     "d3",
+     "dat",
+     "dep",
+     "nom",
+     "ppart"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-A.25",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "A.25",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Avarus damno potius quam sapiens dolet.",
+    "en": "A greedy man grieves at loss rather than a wise man does.",
+    "tags": [
+     "adj12",
+     "adv",
+     "cause",
+     "comp",
+     "d2",
+     "nom",
+     "pa2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-A.29",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "A.29",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Amare iuveni fructus est,",
+    "en": "To love is a pleasure to a young man,",
+    "tags": [
+     "d3",
+     "d45",
+     "datref",
+     "esse",
+     "inf",
+     "nom"
+    ]
+   },
+   {
+    "la": "crimen seni.",
+    "en": "a crime to an old one.",
+    "tags": [
+     "d3",
+     "datref",
+     "gap",
+     "nom"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "syr-A.53",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "A.53",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Amico firmo nihil emi melius potest.",
+    "en": "Nothing better can be bought than a firm friend.",
+    "tags": [
+     "ablcomp",
+     "adj12",
+     "comp",
+     "d2",
+     "pinf",
+     "sum"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-B.5",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "B.5",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Beneficium accipere libertatem est vendere.",
+    "en": "To accept a favor is to sell one's freedom.",
+    "tags": [
+     "acc",
+     "d2",
+     "d3",
+     "esse",
+     "inf"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-B.9",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "B.9",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Bis peccas,",
+    "en": "You sin twice",
+    "tags": [
+     "adv",
+     "pa1"
+    ]
+   },
+   {
+    "la": "cum peccanti obsequium commodas.",
+    "en": "when you grant compliance to one who sins.",
+    "tags": [
+     "acc",
+     "d2",
+     "dat",
+     "pa1",
+     "ppart"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "syr-B.13",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "B.13",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Blanditia, non imperio fit dulcis Venus.",
+    "en": "Love becomes sweet by flattery, not by command.",
+    "tags": [
+     "adj3",
+     "d1",
+     "d2",
+     "d3",
+     "means",
+     "nom"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-B.17",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "B.17",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Beneficium saepe dare docere est reddere.",
+    "en": "To give a favor often is to teach how to return it.",
+    "tags": [
+     "acc",
+     "adv",
+     "d2",
+     "esse",
+     "inf"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-B.21",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "B.21",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Bis vincit qui se vincit in victoria.",
+    "en": "He conquers twice who conquers himself in victory.",
+    "tags": [
+     "adv",
+     "d1",
+     "nom",
+     "pa3",
+     "placeWhere",
+     "pron",
+     "rel"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-B.41",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "B.41",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Boni est viri etiam in morte nullum fallere.",
+    "en": "It is the part of a good man to deceive no one, even in death.",
+    "tags": [
+     "acc",
+     "adj12",
+     "adv",
+     "d2",
+     "d3",
+     "d45",
+     "esse",
+     "gen",
+     "inf",
+     "placeWhere"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-C.2",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "C.2",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Crudelis est in re aduersa obiurgatio.",
+    "en": "Rebuke in adversity is cruel.",
+    "tags": [
+     "adj3",
+     "adj12",
+     "d3",
+     "d45",
+     "esse",
+     "nom",
+     "placeWhere"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-C.30",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "C.30",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Caeci sunt oculi,",
+    "en": "The eyes are blind",
+    "tags": [
+     "adj12",
+     "d2",
+     "esse",
+     "nom"
+    ]
+   },
+   {
+    "la": "cum animus alias res agit.",
+    "en": "when the mind is busy with other things.",
+    "tags": [
+     "acc",
+     "adj12",
+     "d2",
+     "d45",
+     "nom",
+     "pa3"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "syr-C.42",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "C.42",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Consilium in dubiis remedium prudentis est.",
+    "en": "In doubtful matters, counsel is the remedy of a prudent man.",
+    "tags": [
+     "adj12",
+     "adj3",
+     "d2",
+     "d3",
+     "esse",
+     "gen",
+     "nom",
+     "placeWhere"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-D.1",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "D.1",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Discipulus est prioris posterior dies.",
+    "en": "The next day is a pupil of the one before.",
+    "tags": [
+     "adj3",
+     "comp",
+     "d2",
+     "d45",
+     "esse",
+     "gen",
+     "nom"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-D.9",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "D.9",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Discordia fit carior concordia.",
+    "en": "Discord becomes dearer than harmony.",
+    "tags": [
+     "ablcomp",
+     "adj12",
+     "comp",
+     "d1",
+     "nom"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-E.2",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "E.2",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Etiam in peccato recte praestatur fides.",
+    "en": "Even in wrongdoing, faith is rightly kept.",
+    "tags": [
+     "adv",
+     "d2",
+     "d45",
+     "nom",
+     "placeWhere",
+     "ppas"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-E.11",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "E.11",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Eripere telum, non dare irato decet.",
+    "en": "It is fitting to snatch a weapon from an angry man, not to give it.",
+    "tags": [
+     "acc",
+     "adj12",
+     "d2",
+     "dat",
+     "inf",
+     "pa2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-F.5",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "F.5",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Frustra rogatur qui misereri non potest.",
+    "en": "He is asked in vain who cannot pity.",
+    "tags": [
+     "adv",
+     "dep",
+     "inf",
+     "ppas",
+     "rel",
+     "sum"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-F.9",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "F.9",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Fatetur facinus is, qui iudicium fugit.",
+    "en": "He who flees judgment confesses the crime.",
+    "tags": [
+     "acc",
+     "d2",
+     "d3",
+     "dep",
+     "nom",
+     "pa3i",
+     "rel"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-G.8",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "G.8",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Grauissimum est imperium consuetudinis.",
+    "en": "The rule of habit is most heavy.",
+    "tags": [
+     "d2",
+     "d3",
+     "esse",
+     "gen",
+     "nom",
+     "sup"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-H.1",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "H.1",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Heu quam difficilis gloriae custodia est.",
+    "en": "Alas, how difficult is the guarding of glory!",
+    "tags": [
+     "adj3",
+     "d1",
+     "d3",
+     "esse",
+     "gen",
+     "genso",
+     "nom"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-H.12",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "H.12",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Habet suum venenum blanda oratio.",
+    "en": "Flattering speech has its own poison.",
+    "tags": [
+     "acc",
+     "adj12",
+     "d2",
+     "d3",
+     "nom",
+     "pa2",
+     "poss"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-H.20",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "H.20",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Heredem ferre utilius est quam quaerere.",
+    "en": "It is more useful to bear an heir than to seek one.",
+    "tags": [
+     "acc",
+     "adj3",
+     "comp",
+     "d3",
+     "esse",
+     "inf",
+     "irr"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-H.28",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "H.28",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Humilis nec alte cadere nec grauiter potest.",
+    "en": "A humble man can neither fall from a height nor heavily.",
+    "tags": [
+     "adj3",
+     "adv",
+     "conj",
+     "inf",
+     "nom",
+     "pa3",
+     "sum"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-I.7",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "I.7",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Inopiae desunt multa,",
+    "en": "Many things are lacking to poverty,",
+    "tags": [
+     "adj12",
+     "d1",
+     "dat",
+     "esse",
+     "nom"
+    ]
+   },
+   {
+    "la": "avaritiae omnia.",
+    "en": "all things to avarice.",
+    "tags": [
+     "adj3",
+     "d1",
+     "dat",
+     "gap",
+     "nom"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "syr-I.28",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "I.28",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Iudex damnatur ubi nocens absoluitur.",
+    "en": "A judge is condemned when the guilty man is acquitted.",
+    "tags": [
+     "adj3",
+     "adv",
+     "d3",
+     "nom",
+     "ppas"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-I.40",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "I.40",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Ingrata sunt beneficia,",
+    "en": "Favors are unwelcome",
+    "tags": [
+     "adj12",
+     "d2",
+     "esse",
+     "nom"
+    ]
+   },
+   {
+    "la": "quibus comes est metus.",
+    "en": "to which fear is a companion.",
+    "tags": [
+     "d3",
+     "d45",
+     "datposs",
+     "esse",
+     "nom",
+     "rel"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "syr-L.5",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "L.5",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Lex uniuersa est, quae iubet nasci et mori.",
+    "en": "It is a universal law that commands us to be born and to die.",
+    "tags": [
+     "adj3",
+     "conj",
+     "d3",
+     "dep",
+     "esse",
+     "inf",
+     "nom",
+     "pa2",
+     "rel"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-M.4",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "M.4",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Mala causa est, quae requirit misericordiam.",
+    "en": "It is a bad case that requires mercy.",
+    "tags": [
+     "acc",
+     "adj12",
+     "d1",
+     "esse",
+     "nom",
+     "pa3",
+     "rel"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-M.16",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "M.16",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Malo in consilio feminae uincunt uiros.",
+    "en": "In bad counsel women overcome men.",
+    "tags": [
+     "acc",
+     "adj12",
+     "d1",
+     "d2",
+     "nom",
+     "pa3",
+     "placeWhere"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-M.20",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "M.20",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Malae naturae numquam doctore indigent.",
+    "en": "Bad natures never need a teacher.",
+    "tags": [
+     "adj12",
+     "adv",
+     "d1",
+     "d3",
+     "nom",
+     "pa2",
+     "sep"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-M.44",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "M.44",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Minimum eripit fortuna,",
+    "en": "Fortune takes least away",
+    "tags": [
+     "acc",
+     "adv",
+     "d1",
+     "nom",
+     "pa3i",
+     "sup"
+    ]
+   },
+   {
+    "la": "cui minimum dedit.",
+    "en": "from him to whom she gave least.",
+    "tags": [
+     "adv",
+     "dat",
+     "perf",
+     "rel",
+     "sup"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "syr-M.64",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "M.64",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Miserrimum est arbitrio alterius vivere.",
+    "en": "It is most wretched to live by another's will.",
+    "tags": [
+     "adj12",
+     "d2",
+     "esse",
+     "gen",
+     "inf",
+     "means",
+     "sup"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-N.4",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "N.4",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Non cito perit ruina, qui rimam timet.",
+    "en": "He who fears a crack does not quickly perish by a collapse.",
+    "tags": [
+     "acc",
+     "adv",
+     "d1",
+     "irr",
+     "means",
+     "pa2",
+     "rel"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-N.17",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "N.17",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Nihil magis amat cupiditas quam quod non licet.",
+    "en": "Desire loves nothing more than what is not permitted.",
+    "tags": [
+     "acc",
+     "adv",
+     "comp",
+     "d3",
+     "nom",
+     "pa1",
+     "rel"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-N.21",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "N.21",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Nocere posse et nolle laus amplissima est.",
+    "en": "To be able to harm and to be unwilling is the greatest praise.",
+    "tags": [
+     "adj3",
+     "conj",
+     "d3",
+     "esse",
+     "inf",
+     "irr",
+     "nom",
+     "sum",
+     "sup"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-N.25",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "N.25",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Nulla hominum maior poena est quam infelicitas.",
+    "en": "No punishment of men is greater than unhappiness.",
+    "tags": [
+     "adj12",
+     "comp",
+     "d1",
+     "d2",
+     "d3",
+     "esse",
+     "gen",
+     "genpart",
+     "nom"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-N.45",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "N.45",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Nocentem qui defendit,",
+    "en": "He who defends a guilty man",
+    "tags": [
+     "acc",
+     "nom",
+     "pa3",
+     "ppart",
+     "rel"
+    ]
+   },
+   {
+    "la": "sibi crimen parit.",
+    "en": "produces a charge against himself.",
+    "tags": [
+     "acc",
+     "d3",
+     "dat",
+     "pa3i"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-N.57",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "N.57",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Nec mortem effugere quisquam nec amorem potest.",
+    "en": "No one can escape either death or love.",
+    "tags": [
+     "acc",
+     "conj",
+     "d3",
+     "inf",
+     "nom",
+     "pa3i",
+     "sum"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-N.61",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "N.61",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Non est beatus, esse se qui non putat.",
+    "en": "He is not happy who does not think himself so.",
+    "tags": [
+     "acc",
+     "adj12",
+     "d2",
+     "esse",
+     "indesse",
+     "nom",
+     "pa1",
+     "pron",
+     "rel"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-O.8",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "O.8",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "O tacitum tormentum animi conscientia!",
+    "en": "O silent torment of the mind, conscience!",
+    "tags": [
+     "adj12",
+     "appos",
+     "d1",
+     "d2",
+     "d3",
+     "gen",
+     "voc"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-P.17",
+  "author": "Publilius Syrus",
+  "work": "Sententiae",
+  "urn": "la.wikisource:Sententiae_Publilius_Syrus",
+  "ref": "P.17",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Parens iratus in se est crudelissimus.",
+    "en": "An angry parent is most cruel toward himself.",
+    "tags": [
+     "adj12",
+     "adj3",
+     "d3",
+     "esse",
+     "nom",
+     "pron",
+     "sup"
+    ]
+   }
+  ]
+ }
+]

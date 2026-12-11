@@ -1,0 +1,883 @@
+[
+ {
+  "id": "cato-brev.1",
+  "author": "Pseudo-Cato",
+  "work": "Disticha Catōnis",
+  "urn": "gh:disticha-catonis",
+  "ref": "brev.1",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Deo supplica.",
+    "en": "Pray to God.",
+    "tags": [
+     "d2",
+     "dat",
+     "imp",
+     "pa1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cato-brev.2",
+  "author": "Pseudo-Cato",
+  "work": "Disticha Catōnis",
+  "urn": "gh:disticha-catonis",
+  "ref": "brev.2",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "parentes ama.",
+    "en": "Love your parents.",
+    "tags": [
+     "acc",
+     "d3",
+     "imp",
+     "pa1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cato-brev.3",
+  "author": "Pseudo-Cato",
+  "work": "Disticha Catōnis",
+  "urn": "gh:disticha-catonis",
+  "ref": "brev.3",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "cognatos cole.",
+    "en": "Look after your relatives.",
+    "tags": [
+     "acc",
+     "d2",
+     "imp",
+     "pa3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cato-brev.4",
+  "author": "Pseudo-Cato",
+  "work": "Disticha Catōnis",
+  "urn": "gh:disticha-catonis",
+  "ref": "brev.4",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "datum serva.",
+    "en": "Keep what has been given.",
+    "tags": [
+     "acc",
+     "d2",
+     "imp",
+     "pa1",
+     "ppart"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cato-brev.5",
+  "author": "Pseudo-Cato",
+  "work": "Disticha Catōnis",
+  "urn": "gh:disticha-catonis",
+  "ref": "brev.5",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "foro pare.",
+    "en": "Obey the court.",
+    "tags": [
+     "d2",
+     "dat",
+     "imp",
+     "pa2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cato-brev.6",
+  "author": "Pseudo-Cato",
+  "work": "Disticha Catōnis",
+  "urn": "gh:disticha-catonis",
+  "ref": "brev.6",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Cum bonis ambula.",
+    "en": "Walk with the good.",
+    "tags": [
+     "accomp",
+     "adj12",
+     "d2",
+     "imp",
+     "pa1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cato-brev.8",
+  "author": "Pseudo-Cato",
+  "work": "Disticha Catōnis",
+  "urn": "gh:disticha-catonis",
+  "ref": "brev.8",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "mundus esto.",
+    "en": "Be clean.",
+    "tags": [
+     "adj12",
+     "d2",
+     "esse",
+     "imp",
+     "nom"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cato-brev.10",
+  "author": "Pseudo-Cato",
+  "work": "Disticha Catōnis",
+  "urn": "gh:disticha-catonis",
+  "ref": "brev.10",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "maiori concede.",
+    "en": "Yield to your elders.",
+    "tags": [
+     "adj3",
+     "comp",
+     "d3",
+     "dat",
+     "imp",
+     "pa3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cato-brev.11",
+  "author": "Pseudo-Cato",
+  "work": "Disticha Catōnis",
+  "urn": "gh:disticha-catonis",
+  "ref": "brev.11",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "magistratum metue.",
+    "en": "Fear the magistrate.",
+    "tags": [
+     "acc",
+     "d45",
+     "imp",
+     "pa2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cato-brev.13",
+  "author": "Pseudo-Cato",
+  "work": "Disticha Catōnis",
+  "urn": "gh:disticha-catonis",
+  "ref": "brev.13",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "rem tuam custodi.",
+    "en": "Guard your property.",
+    "tags": [
+     "acc",
+     "d45",
+     "imp",
+     "pa4",
+     "poss"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cato-brev.15",
+  "author": "Pseudo-Cato",
+  "work": "Disticha Catōnis",
+  "urn": "gh:disticha-catonis",
+  "ref": "brev.15",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "familiam cura.",
+    "en": "Take care of your household.",
+    "tags": [
+     "acc",
+     "d1",
+     "imp",
+     "pa1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cato-brev.16",
+  "author": "Pseudo-Cato",
+  "work": "Disticha Catōnis",
+  "urn": "gh:disticha-catonis",
+  "ref": "brev.16",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "mutuum da.",
+    "en": "Lend.",
+    "tags": [
+     "acc",
+     "d2",
+     "imp",
+     "pa1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cato-brev.20",
+  "author": "Pseudo-Cato",
+  "work": "Disticha Catōnis",
+  "urn": "gh:disticha-catonis",
+  "ref": "brev.20",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "coniugem ama.",
+    "en": "Love your spouse.",
+    "tags": [
+     "acc",
+     "d3",
+     "imp",
+     "pa1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cato-brev.21",
+  "author": "Pseudo-Cato",
+  "work": "Disticha Catōnis",
+  "urn": "gh:disticha-catonis",
+  "ref": "brev.21",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "iusiurandum serva.",
+    "en": "Keep your oath.",
+    "tags": [
+     "acc",
+     "d2",
+     "imp",
+     "pa1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cato-brev.23",
+  "author": "Pseudo-Cato",
+  "work": "Disticha Catōnis",
+  "urn": "gh:disticha-catonis",
+  "ref": "brev.23",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "pugna pro patria.",
+    "en": "Fight for your country.",
+    "tags": [
+     "d1",
+     "imp",
+     "pa3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cato-brev.26",
+  "author": "Pseudo-Cato",
+  "work": "Disticha Catōnis",
+  "urn": "gh:disticha-catonis",
+  "ref": "brev.26",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "libros lege.",
+    "en": "Read books.",
+    "tags": [
+     "acc",
+     "d2",
+     "imp",
+     "pa3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cato-brev.28",
+  "author": "Pseudo-Cato",
+  "work": "Disticha Catōnis",
+  "urn": "gh:disticha-catonis",
+  "ref": "brev.28",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "liberos erudi.",
+    "en": "Educate your children.",
+    "tags": [
+     "acc",
+     "d2",
+     "imp",
+     "pa4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cato-brev.40",
+  "author": "Pseudo-Cato",
+  "work": "Disticha Catōnis",
+  "urn": "gh:disticha-catonis",
+  "ref": "brev.40",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Tu te consule.",
+    "en": "Consult yourself.",
+    "tags": [
+     "acc",
+     "imp",
+     "pa3",
+     "pron"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cato-brev.44",
+  "author": "Pseudo-Cato",
+  "work": "Disticha Catōnis",
+  "urn": "gh:disticha-catonis",
+  "ref": "brev.44",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "nihil mentire.",
+    "en": "Do not lie at all.",
+    "tags": [
+     "acc",
+     "imp",
+     "pa4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cato-brev.45",
+  "author": "Pseudo-Cato",
+  "work": "Disticha Catōnis",
+  "urn": "gh:disticha-catonis",
+  "ref": "brev.45",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "iracundiam rege.",
+    "en": "Rule your anger.",
+    "tags": [
+     "acc",
+     "d1",
+     "imp",
+     "pa3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cato-brev.54",
+  "author": "Pseudo-Cato",
+  "work": "Disticha Catōnis",
+  "urn": "gh:disticha-catonis",
+  "ref": "brev.54",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "alienum noli concupiscere.",
+    "en": "Do not covet what belongs to another.",
+    "tags": [
+     "acc",
+     "adj12",
+     "d3",
+     "dep",
+     "inf",
+     "neg"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cato-brev.52",
+  "author": "Pseudo-Cato",
+  "work": "Disticha Catōnis",
+  "urn": "gh:disticha-catonis",
+  "ref": "brev.52",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "miserum noli inridere.",
+    "en": "Do not mock the wretched.",
+    "tags": [
+     "acc",
+     "adj12",
+     "inf",
+     "neg",
+     "pa2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cato-1.2",
+  "author": "Pseudo-Cato",
+  "work": "Disticha Catōnis",
+  "urn": "gh:disticha-catonis",
+  "ref": "1.2",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Plus vigila semper nec somno deditus esto;",
+    "en": "Keep watch more, always, and do not be given over to sleep;",
+    "tags": [
+     "adv",
+     "conj",
+     "d2",
+     "dat",
+     "imp",
+     "pa1",
+     "ppart"
+    ]
+   },
+   {
+    "la": "nam diuturna quies vitiis alimenta ministrat.",
+    "en": "for long rest supplies nourishment to vices.",
+    "tags": [
+     "acc",
+     "adj3",
+     "d2",
+     "d3",
+     "dat",
+     "d45",
+     "nom",
+     "pa1"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "cato-1.10",
+  "author": "Pseudo-Cato",
+  "work": "Disticha Catōnis",
+  "urn": "gh:disticha-catonis",
+  "ref": "1.10",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Contra verbosos noli contendere verbis:",
+    "en": "Do not contend with words against wordy men:",
+    "tags": [
+     "acc",
+     "adj12",
+     "d2",
+     "inf",
+     "means",
+     "neg",
+     "pa3"
+    ]
+   },
+   {
+    "la": "sermo datur cunctis, animi sapientia paucis.",
+    "en": "speech is given to all, wisdom of the mind to few.",
+    "tags": [
+     "adj3",
+     "d1",
+     "d3",
+     "dat",
+     "gap",
+     "gen",
+     "nom",
+     "ppas"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "cato-1.34",
+  "author": "Pseudo-Cato",
+  "work": "Disticha Catōnis",
+  "urn": "gh:disticha-catonis",
+  "ref": "1.34",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Vincere cum possis, interdum cede sodali,",
+    "en": "Though you are able to win, sometimes yield to a friend,",
+    "tags": [
+     "adv",
+     "cumcl",
+     "d2",
+     "dat",
+     "imp",
+     "inf",
+     "pa3",
+     "sjpres",
+     "sum"
+    ]
+   },
+   {
+    "la": "obsequio quoniam dulces retinentur amici.",
+    "en": "since sweet friends are held by compliance.",
+    "tags": [
+     "adj3",
+     "d1",
+     "d2",
+     "means",
+     "nom",
+     "ppas"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "cato-1.3.2",
+  "author": "Pseudo-Cato",
+  "work": "Disticha Catōnis",
+  "urn": "gh:disticha-catonis",
+  "ref": "1.3.2",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "proximus ille deo est,",
+    "en": "He is closest to God",
+    "tags": [
+     "adj12",
+     "d2",
+     "dat",
+     "demo",
+     "esse",
+     "nom",
+     "sup"
+    ]
+   },
+   {
+    "la": "qui scit ratione tacere.",
+    "en": "who knows how to be silent by reason.",
+    "tags": [
+     "d3",
+     "inf",
+     "means",
+     "nom",
+     "pa4",
+     "rel"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "cato-1.10.2",
+  "author": "Pseudo-Cato",
+  "work": "Disticha Catōnis",
+  "urn": "gh:disticha-catonis",
+  "ref": "1.10.2",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "sermo datur cunctis,",
+    "en": "Speech is given to all,",
+    "tags": [
+     "adj3",
+     "d3",
+     "dat",
+     "nom",
+     "ppas"
+    ]
+   },
+   {
+    "la": "animi sapientia paucis.",
+    "en": "wisdom of the mind to few.",
+    "tags": [
+     "adj3",
+     "d1",
+     "dat",
+     "gap",
+     "gen",
+     "nom"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "cato-1.13.2",
+  "author": "Pseudo-Cato",
+  "work": "Disticha Catōnis",
+  "urn": "gh:disticha-catonis",
+  "ref": "1.13.2",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "rara fides ideo est,",
+    "en": "Trust is rare for this reason,",
+    "tags": [
+     "adj12",
+     "adv",
+     "d45",
+     "esse",
+     "nom"
+    ]
+   },
+   {
+    "la": "quia multi multa locuntur.",
+    "en": "that many say many things.",
+    "tags": [
+     "acc",
+     "adj12",
+     "d2",
+     "dep",
+     "nom"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "cato-1.36.2",
+  "author": "Pseudo-Cato",
+  "work": "Disticha Catōnis",
+  "urn": "gh:disticha-catonis",
+  "ref": "1.36.2",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "ira odium generat,",
+    "en": "Anger breeds hatred,",
+    "tags": [
+     "acc",
+     "d1",
+     "d2",
+     "nom",
+     "pa3"
+    ]
+   },
+   {
+    "la": "concordia nutrit amorem.",
+    "en": "harmony nourishes love.",
+    "tags": [
+     "acc",
+     "d1",
+     "d3",
+     "nom",
+     "pa4"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "cato-2.8.2",
+  "author": "Pseudo-Cato",
+  "work": "Disticha Catōnis",
+  "urn": "gh:disticha-catonis",
+  "ref": "2.8.2",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "temporibus peccata latent et tempore parent.",
+    "en": "In time sins lie hidden and in time they appear.",
+    "tags": [
+     "conj",
+     "d2",
+     "d3",
+     "means",
+     "nom",
+     "pa2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cato-2.9.2",
+  "author": "Pseudo-Cato",
+  "work": "Disticha Catōnis",
+  "urn": "gh:disticha-catonis",
+  "ref": "2.9.2",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "consilo pollet,",
+    "en": "He is strong in counsel",
+    "tags": [
+     "d2",
+     "pa2",
+     "resp"
+    ]
+   },
+   {
+    "la": "cui vim natura negavit.",
+    "en": "to whom nature has denied strength.",
+    "tags": [
+     "acc",
+     "d1",
+     "dat",
+     "perf",
+     "rel"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "cato-2.10.2",
+  "author": "Pseudo-Cato",
+  "work": "Disticha Catōnis",
+  "urn": "gh:disticha-catonis",
+  "ref": "2.10.2",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "victorem a victo superari saepe videmus.",
+    "en": "We often see the victor surpassed by the one who was conquered.",
+    "tags": [
+     "acc",
+     "adv",
+     "agent",
+     "d3",
+     "indst",
+     "pa2",
+     "pinf",
+     "ppart"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cato-2.22.1",
+  "author": "Pseudo-Cato",
+  "work": "Disticha Catōnis",
+  "urn": "gh:disticha-catonis",
+  "ref": "2.22.1",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Consilium arcanum tacito committe sodali",
+    "en": "Entrust a secret plan to a silent companion",
+    "tags": [
+     "acc",
+     "adj12",
+     "d2",
+     "d3",
+     "dat",
+     "imp",
+     "pa2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cato-2.22.2",
+  "author": "Pseudo-Cato",
+  "work": "Disticha Catōnis",
+  "urn": "gh:disticha-catonis",
+  "ref": "2.22.2",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "corporis auxilium medico committe fideli.",
+    "en": "Entrust your body's help to a faithful doctor.",
+    "tags": [
+     "acc",
+     "adj3",
+     "adj12",
+     "d2",
+     "d3",
+     "dat",
+     "gen",
+     "imp",
+     "pa2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cato-2.25.1",
+  "author": "Pseudo-Cato",
+  "work": "Disticha Catōnis",
+  "urn": "gh:disticha-catonis",
+  "ref": "2.25.1",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Rebus in adversis animum submittere noli;",
+    "en": "In adverse circumstances do not let your spirit sink;",
+    "tags": [
+     "acc",
+     "adj12",
+     "d2",
+     "d45",
+     "inf",
+     "neg",
+     "pa3",
+     "placeWhere"
+    ]
+   }
+  ]
+ }
+]

@@ -40,7 +40,7 @@ function extract(xmlPath){
 /* "A. b." -> ["A.","b."]: a split after . ? ! (some editions start sentences in lower case), except after an abbreviation such as Q. or Cn. */
 const splitSentences=t=>t.split(/(?<=[.?!])\s+/).reduce((o,s)=>{if(o.length&&/(^|\s)[A-Z][a-z]{0,2}\.$/.test(o[o.length-1]))o[o.length-1]+=' '+s;else o.push(s);return o},[]).filter(Boolean);
 /* lower case, no macrons, no punctuation, single spaces: how Latin is compared against its source */
-const fold=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z\s]/g,' ').replace(/\s+/g,' ').trim();
+const fold=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/v/g,'u').replace(/j/g,'i').replace(/[^a-z\s]/g,' ').replace(/\s+/g,' ').trim();
 /* Problems found in quote files, as readable strings; [] means all clear.
    sources maps "<urn>:<ref>" to the passage text; topicIds is the set of valid topic ids. */
 function validate(quotes,sources,topicIds){
@@ -87,4 +87,21 @@ function readLicence(xml){const m=/<licence\b[^>]*\btarget="([^"]*)"[^>]*>([\s\S
 const licenceOk=l=>!!l&&(/^https?:\/\/creativecommons\.org\/licenses\/by-sa\/4\.0\/?$/.test(l.target)||/^https?:\/\/creativecommons\.org\/publicdomain\//.test(l.target));
 /* the repository-level statement (README) as a licence: only CC BY-SA 4.0 counts; the NonCommercial variants do not */
 function readRepoLicence(text){return /Unless otherwise indicated[\s\S]{0,120}licensed under a\s+Creative Commons Attribution-ShareAlike 4\.0 International License/i.test(text)?{target:'https://creativecommons.org/licenses/by-sa/4.0/',text:'repository-level statement: CC BY-SA 4.0 unless otherwise indicated'}:null}
-module.exports={readRepoLicence,readLicence,licenceOk,extract,splitSentences,fold,validate,pieces,pieceTags,buildQuote};
+/* Latin Wikisource page text ({{...}} header, ===Heading=== sections, lines inside <poem>) to [{ref:'A.3', la}] */
+function extractWikisource(t){const out=[];let sec='',n=0,inPoem=false;
+  for(const raw of t.split('\n')){const l=raw.trim(),h=/^===(.+?)===$/.exec(l);
+    if(h){sec=h[1].trim();n=0;continue}
+    if(/^<poem>/.test(l)){inPoem=true;continue}if(/^<\/poem>/.test(l)){inPoem=false;continue}
+    if(inPoem&&l&&sec){n++;out.push({ref:sec+'.'+n,la:l})}}
+  return out}
+/* "<id> <text>" lines of the Disticha Catonis file (ids brev.N, ep.N, B.N.K); lines are sometimes glued to the next id.
+   Returns each line, and after each couplet's last line a joined entry under the couplet id (1.5 for 1.5.1 + 1.5.2). Headings (id ending .0) are skipped. */
+function extractDisticha(t){
+  const ms=[...t.matchAll(/(?<![0-9A-Za-z])((?:brev|ep)\.\d+a?|\d+(?:\.[0-9a-z]+){1,2})(?=\s)/g)];
+  const out=[],bits=[];
+  ms.forEach((m,i)=>{const end=i+1<ms.length?ms[i+1].index:t.length+1;bits.push({id:m[1],la:t.slice(m.index+m[1].length,end).replace(/\s+/g,' ').trim()})});
+  const by={};
+  for(const b of bits){if(!b.la||/\.0$/.test(b.id))continue;out.push({ref:b.id,la:b.la});
+    const m=/^(\d+\.[0-9a-z]+)\.(\d+)$/.exec(b.id);if(m){(by[m[1]]=by[m[1]]||[]).push(b.la);if(by[m[1]].length===2)out.push({ref:m[1],la:by[m[1]].join(' ')})}}
+  return out}
+module.exports={extractDisticha,extractWikisource,readRepoLicence,readLicence,licenceOk,extract,splitSentences,fold,validate,pieces,pieceTags,buildQuote};

@@ -4,8 +4,8 @@ Licensed under the Creative Commons Attribution-ShareAlike 4.0 International Lic
 because it adapts texts that are licensed that way. Full legal code:
 https://creativecommons.org/licenses/by-sa/4.0/legalcode  (also in ../LICENSE-CONTENT)
 
-Source: Perseus Digital Library, Tufts University (https://www.perseus.tufts.edu), canonical-latinLit,
-https://github.com/PerseusDL/canonical-latinLit, under CC BY-SA 4.0. See SOURCES.md for each work,
+Sources: Perseus Digital Library, Tufts University (https://www.perseus.tufts.edu), canonical-latinLit,
+https://github.com/PerseusDL/canonical-latinLit, under CC BY-SA 4.0. Also Latin Wikisource and the Disticha Catonis text of the Greek Learner Texts Project (both CC BY-SA 4.0 or public domain; see SOURCES.md). See SOURCES.md for each work,
 its edition, and what was changed (excerpted, cut into pieces, tagged, English added).
 
 The files in this folder are NOT covered by Verba's code license (AGPL-3.0-or-later).

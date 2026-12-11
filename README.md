@@ -92,7 +92,7 @@ Suggestions, bug reports and pull requests are welcome, but **none are guarantee
 
 ## Credits
 
-- Quotations: Latin text from the [Perseus Digital Library](https://www.perseus.tufts.edu) (Tufts University), [`canonical-latinLit`](https://github.com/PerseusDL/canonical-latinLit), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); excerpted, cut into pieces and tagged, with English written for Verba. Sources and changes are listed in [`quotes/SOURCES.md`](quotes/SOURCES.md).
+- Quotations: Latin text from the [Perseus Digital Library](https://www.perseus.tufts.edu) (Tufts University), [`canonical-latinLit`](https://github.com/PerseusDL/canonical-latinLit), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), from [Latin Wikisource](https://la.wikisource.org) (Publilius Syrus), and from the [*Disticha Catonis* text](https://github.com/FergusJPWalsh/disticha-catonis) of the Greek Learner Texts Project (CC BY-SA 4.0); excerpted, cut into pieces and tagged, with English written for Verba. Sources and changes are listed in [`quotes/SOURCES.md`](quotes/SOURCES.md).
 - Icons by Lorc and Delapouite from [game-icons.net](https://game-icons.net), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) (see `img/icons/LICENSE-game-icons.txt`) Each icon's author is listed in `img/icons/CREDITS.md`..
 - Day and night switch after Adam Argyle, "Building a theme switch component" ([web.dev](https://web.dev/articles/building/a-theme-switch-component), Apache 2.0), with a sun from [Feather Icons](https://feathericons.com) (MIT) and easings from [Open Props](https://open-props.style) (MIT).
 - Confetti by [canvas-confetti](https://github.com/catdad/canvas-confetti) (ISC).
@@ -112,7 +112,7 @@ Suggestions, bug reports and pull requests are welcome, but **none are guarantee
 
 These are **not** covered by the licenses above and keep their own terms:
 
-- **Quotations** (`quotes/`) are excerpts of texts from the Perseus Digital Library under CC BY-SA 4.0 and **keep that license** (`quotes/LICENSE`, `quotes/SOURCES.md`); they are not under the AGPL.
+- **Quotations** (`quotes/`) are excerpts of texts from the Perseus Digital Library, Latin Wikisource and the Disticha Catonis project, under CC BY-SA 4.0 or in the public domain and **keep that license** (`quotes/LICENSE`, `quotes/SOURCES.md`); they are not under the AGPL.
 - **Icons** (`img/icons/`) are from [game-icons.net](https://game-icons.net) under CC BY 3.0 and **stay under CC BY 3.0**; they are not relicensed. Authors are listed in `img/icons/CREDITS.md`.
 - **WebLLM** (`js/vendor/webllm.js`) is under the Apache License 2.0 (`js/vendor/LICENSE-webllm.txt`). It is third-party code and keeps that license.
 - **Fonts** (Fraunces, Figtree, Gentium Book Plus) are loaded from Google Fonts at run time under the SIL Open Font License 1.1.

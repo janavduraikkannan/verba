@@ -323,5 +323,758 @@
     ]
    }
   ]
+ },
+ {
+  "id": "verg-aen-2.29-1",
+  "author": "Vergil",
+  "work": "Aenēis",
+  "urn": "phi0690.phi003",
+  "ref": "2.29",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Hic Dolopum manus,",
+    "en": "Here was the band of the Dolopes,",
+    "tags": [
+     "adv",
+     "d1",
+     "d2",
+     "gap",
+     "gen",
+     "nom"
+    ],
+    "omit": true
+   },
+   {
+    "la": "hic saevus tendebat Achilles;",
+    "en": "here cruel Achilles was pitching his tent;",
+    "tags": [
+     "adj12",
+     "adv",
+     "d3",
+     "impf",
+     "nom",
+     "pa3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "verg-aen-2.49-1",
+  "author": "Vergil",
+  "work": "Aenēis",
+  "urn": "phi0690.phi003",
+  "ref": "2.49",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Quicquid id est,",
+    "en": "Whatever it is,",
+    "tags": [
+     "esse",
+     "rel"
+    ],
+    "omit": true
+   },
+   {
+    "la": "timeo Danaos et dona ferentis.",
+    "en": "I fear the Greeks, even when they bring gifts.",
+    "tags": [
+     "acc",
+     "conj",
+     "d2",
+     "pa2",
+     "ppart"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "verg-aen-2.110-111-2",
+  "author": "Vergil",
+  "work": "Aenēis",
+  "urn": "phi0690.phi003",
+  "ref": "2.110-111",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Saepe illos aspera ponti interclusit hiemps,",
+    "en": "Often the harsh storm of the sea has blocked them,",
+    "tags": [
+     "acc",
+     "adj12",
+     "adv",
+     "d3",
+     "demo",
+     "gen",
+     "nom",
+     "perf"
+    ]
+   },
+   {
+    "la": "et terruit Auster euntis.",
+    "en": "and the south wind has frightened them as they set out.",
+    "tags": [
+     "acc",
+     "conj",
+     "d2",
+     "d3",
+     "nom",
+     "pa2",
+     "perf",
+     "ppart"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "verg-aen-2.234-1",
+  "author": "Vergil",
+  "work": "Aenēis",
+  "urn": "phi0690.phi003",
+  "ref": "2.234",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Dividimus muros et moenia pandimus urbis.",
+    "en": "We divide the walls and open up the ramparts of the city.",
+    "tags": [
+     "acc",
+     "conj",
+     "d2",
+     "d3",
+     "gen",
+     "pa3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "verg-aen-2.309-312-1",
+  "author": "Vergil",
+  "work": "Aenēis",
+  "urn": "phi0690.phi003",
+  "ref": "2.309-312",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Tum vero manifesta fides,",
+    "en": "Then indeed the proof is clear,",
+    "tags": [
+     "adj12",
+     "adv",
+     "d45",
+     "gap",
+     "nom"
+    ]
+   },
+   {
+    "la": "Danaumque patescunt insidiae.",
+    "en": "and the treachery of the Greeks lies open.",
+    "tags": [
+     "conj",
+     "d1",
+     "d2",
+     "gen",
+     "nom",
+     "pa3"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "verg-aen-2.483-1",
+  "author": "Vergil",
+  "work": "Aenēis",
+  "urn": "phi0690.phi003",
+  "ref": "2.483",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Adparet domus intus,",
+    "en": "The house appears within,",
+    "tags": [
+     "adv",
+     "d45",
+     "nom",
+     "pa2"
+    ]
+   },
+   {
+    "la": "et atria longa patescunt;",
+    "en": "and the long halls lie open;",
+    "tags": [
+     "adj12",
+     "conj",
+     "d2",
+     "nom",
+     "pa3"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "verg-aen-2.702-1",
+  "author": "Vergil",
+  "work": "Aenēis",
+  "urn": "phi0690.phi003",
+  "ref": "2.702",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Di patrii,",
+    "en": "Gods of our fathers,",
+    "tags": [
+     "adj12",
+     "d2",
+     "voc"
+    ],
+    "omit": true
+   },
+   {
+    "la": "servate domum,",
+    "en": "save the house,",
+    "tags": [
+     "acc",
+     "d45",
+     "imp",
+     "pa1"
+    ]
+   },
+   {
+    "la": "servate nepotem.",
+    "en": "save my grandson.",
+    "tags": [
+     "acc",
+     "d2",
+     "imp",
+     "pa1"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "verg-aen-2.716-1",
+  "author": "Vergil",
+  "work": "Aenēis",
+  "urn": "phi0690.phi003",
+  "ref": "2.716",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Hanc ex diverso sedem veniemus in unam.",
+    "en": "We shall come from different directions to this one resting place.",
+    "tags": [
+     "adj12",
+     "d3",
+     "demo",
+     "fut",
+     "pa4",
+     "placeFrom",
+     "placeTo"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "verg-aen-2.760-1",
+  "author": "Vergil",
+  "work": "Aenēis",
+  "urn": "phi0690.phi003",
+  "ref": "2.760",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Procedo et Priami sedes arcemque reviso.",
+    "en": "I go forward and revisit the dwelling of Priam and the citadel.",
+    "tags": [
+     "acc",
+     "conj",
+     "d2",
+     "d3",
+     "gen",
+     "pa3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "verg-aen-4.54-55-1",
+  "author": "Vergil",
+  "work": "Aenēis",
+  "urn": "phi0690.phi003",
+  "ref": "4.54-55",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "His dictis incensum animum inflammavit amore,",
+    "en": "With these words she inflamed with love her already kindled spirit,",
+    "tags": [
+     "abs",
+     "acc",
+     "adj12",
+     "d2",
+     "demo",
+     "means",
+     "perf",
+     "ppart"
+    ]
+   },
+   {
+    "la": "spemque dedit dubiae menti,",
+    "en": "and gave hope to her wavering mind,",
+    "tags": [
+     "acc",
+     "adj12",
+     "conj",
+     "d1",
+     "d3",
+     "dat",
+     "perf"
+    ],
+    "omit": true
+   },
+   {
+    "la": "solvitque pudorem.",
+    "en": "and loosed her shame.",
+    "tags": [
+     "acc",
+     "conj",
+     "d3",
+     "perf"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "verg-aen-4.195-1",
+  "author": "Vergil",
+  "work": "Aenēis",
+  "urn": "phi0690.phi003",
+  "ref": "4.195",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Haec passim dea foeda virum diffundit in ora.",
+    "en": "This foul goddess spreads these things everywhere into the mouths of men.",
+    "tags": [
+     "acc",
+     "adj12",
+     "adv",
+     "d1",
+     "d2",
+     "d3",
+     "demo",
+     "gen",
+     "nom",
+     "pa3",
+     "placeTo"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "verg-aen-4.375-1",
+  "author": "Vergil",
+  "work": "Aenēis",
+  "urn": "phi0690.phi003",
+  "ref": "4.375",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "amissam classem, socios a morte reduxi.",
+    "en": "I recovered the lost fleet; I brought my comrades back from death.",
+    "tags": [
+     "acc",
+     "d1",
+     "d2",
+     "d3",
+     "perf",
+     "placeFrom",
+     "ppart"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "verg-aen-4.412-1",
+  "author": "Vergil",
+  "work": "Aenēis",
+  "urn": "phi0690.phi003",
+  "ref": "4.412",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Improbe Amor,",
+    "en": "Cruel Love,",
+    "tags": [
+     "adj12",
+     "d3",
+     "voc"
+    ],
+    "omit": true
+   },
+   {
+    "la": "quid non mortalia pectora cogis?",
+    "en": "what do you not compel mortal hearts to do?",
+    "tags": [
+     "acc",
+     "adj3",
+     "d3",
+     "pa3",
+     "ques"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "verg-aen-4.423-1",
+  "author": "Vergil",
+  "work": "Aenēis",
+  "urn": "phi0690.phi003",
+  "ref": "4.423",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "sola viri mollis aditus et tempora noras.",
+    "en": "You alone knew the man's soft approaches and times.",
+    "tags": [
+     "acc",
+     "adj12",
+     "adj3",
+     "conj",
+     "d2",
+     "d3",
+     "d45",
+     "gen",
+     "sync"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "verg-aen-4.449-1",
+  "author": "Vergil",
+  "work": "Aenēis",
+  "urn": "phi0690.phi003",
+  "ref": "4.449",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "mens immota manet;",
+    "en": "her mind stays unmoved;",
+    "tags": [
+     "adj12",
+     "d3",
+     "nom",
+     "pa2",
+     "ppart"
+    ]
+   },
+   {
+    "la": "lacrimae volvuntur inanes.",
+    "en": "empty tears roll.",
+    "tags": [
+     "adj12",
+     "d1",
+     "nom",
+     "ppas"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "verg-aen-6.115-123-4",
+  "author": "Vergil",
+  "work": "Aenēis",
+  "urn": "phi0690.phi003",
+  "ref": "6.115-123",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Et mi genus ab Iove summo.",
+    "en": "And my race is from highest Jove.",
+    "tags": [
+     "adj12",
+     "conj",
+     "d3",
+     "datposs",
+     "gap",
+     "nom",
+     "placeFrom"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "verg-aen-6.127-1",
+  "author": "Vergil",
+  "work": "Aenēis",
+  "urn": "phi0690.phi003",
+  "ref": "6.127",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "noctes atque dies patet atri ianua Ditis;",
+    "en": "Night and day the door of dark Dis lies open;",
+    "tags": [
+     "acc",
+     "adj12",
+     "conj",
+     "d1",
+     "d3",
+     "d45",
+     "gen",
+     "nom",
+     "pa2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "verg-aen-6.236-1",
+  "author": "Vergil",
+  "work": "Aenēis",
+  "urn": "phi0690.phi003",
+  "ref": "6.236",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "His actis,",
+    "en": "These things done,",
+    "tags": [
+     "abs",
+     "demo",
+     "ppart"
+    ],
+    "omit": true
+   },
+   {
+    "la": "propere exsequitur praecepta Sibyllae.",
+    "en": "he swiftly carries out the Sibyl's instructions.",
+    "tags": [
+     "acc",
+     "adv",
+     "d1",
+     "d2",
+     "dep",
+     "gen"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "verg-aen-6.329-1",
+  "author": "Vergil",
+  "work": "Aenēis",
+  "urn": "phi0690.phi003",
+  "ref": "6.329",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Centum errant annos volitantque haec litora circum;",
+    "en": "For a hundred years they wander and flit about these shores;",
+    "tags": [
+     "acc",
+     "adj3",
+     "conj",
+     "d2",
+     "d3",
+     "demo",
+     "pa1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "verg-aen-6.384-1",
+  "author": "Vergil",
+  "work": "Aenēis",
+  "urn": "phi0690.phi003",
+  "ref": "6.384",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Ergo iter inceptum peragunt fluvioque propinquant.",
+    "en": "So they complete the journey begun and draw near the river.",
+    "tags": [
+     "acc",
+     "adv",
+     "conj",
+     "d2",
+     "d3",
+     "dat",
+     "pa1",
+     "pa3",
+     "ppart"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "verg-aen-6.390-1",
+  "author": "Vergil",
+  "work": "Aenēis",
+  "urn": "phi0690.phi003",
+  "ref": "6.390",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Umbrarum hic locus est,",
+    "en": "Here is the place of shadows,",
+    "tags": [
+     "adv",
+     "d1",
+     "d2",
+     "esse",
+     "gen",
+     "nom"
+    ]
+   },
+   {
+    "la": "somni noctisque soporae;",
+    "en": "of sleep and drowsy night;",
+    "tags": [
+     "adj12",
+     "conj",
+     "d2",
+     "d3",
+     "gap",
+     "gen"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "verg-aen-6.424-425-1",
+  "author": "Vergil",
+  "work": "Aenēis",
+  "urn": "phi0690.phi003",
+  "ref": "6.424-425",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Occupat Aeneas aditum custode sepulto,",
+    "en": "Aeneas seizes the entrance, the guard having been buried in sleep,",
+    "tags": [
+     "abs",
+     "acc",
+     "d1",
+     "d2",
+     "d3",
+     "d45",
+     "nom",
+     "pa1",
+     "ppart"
+    ]
+   },
+   {
+    "la": "evaditque celer ripam inremeabilis undae.",
+    "en": "and swiftly crosses to the bank of the wave from which none return.",
+    "tags": [
+     "acc",
+     "adj12",
+     "adj3",
+     "conj",
+     "d1",
+     "d3",
+     "gen",
+     "pa3"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "verg-aen-6.788-790-1",
+  "author": "Vergil",
+  "work": "Aenēis",
+  "urn": "phi0690.phi003",
+  "ref": "6.788-790",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Huc geminas nunc flecte acies,",
+    "en": "Turn your twin gaze here now,",
+    "tags": [
+     "acc",
+     "adj12",
+     "adv",
+     "d45",
+     "imp",
+     "pa3"
+    ]
+   },
+   {
+    "la": "hanc aspice gentem Romanosque tuos.",
+    "en": "look upon this nation and your Romans.",
+    "tags": [
+     "acc",
+     "conj",
+     "d2",
+     "d3",
+     "demo",
+     "imp",
+     "pa3i",
+     "poss"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "verg-aen-6.866-1",
+  "author": "Vergil",
+  "work": "Aenēis",
+  "urn": "phi0690.phi003",
+  "ref": "6.866",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Sed nox atra caput tristi circumvolat umbra.",
+    "en": "But black night flits around his head with a sad shadow.",
+    "tags": [
+     "acc",
+     "adj12",
+     "adj3",
+     "d1",
+     "d3",
+     "means",
+     "nom",
+     "pa1"
+    ]
+   }
+  ]
  }
 ]

@@ -12,6 +12,8 @@ const urns=new Set();
 for(const f of fs.readdirSync(dir).filter(f=>f.endsWith('.json')&&f!=='index.json'))for(const q of JSON.parse(fs.readFileSync(path.join(dir,f),'utf8')))urns.add(q.urn);
 let bad=0;const readme=fs.existsSync(path.join(perseus,'README.md'))?fs.readFileSync(path.join(perseus,'README.md'),'utf8'):'';
 for(const urn of [...urns].sort()){
+  if(urn==='gh:disticha-catonis'){console.log(`${urn}  quotes/sources/disticha-catonis.txt  CC BY-SA 4.0 stated by the text's repository (FergusJPWalsh/disticha-catonis); the work is public domain  ok`);continue}
+  if(/^la\.wikisource:/.test(urn)){console.log(`${urn}  (Latin Wikisource, ${urn.split(':')[1]})  owner-confirmed: public-domain work, hosted under Wikisource policy (public domain or CC BY-SA 4.0); see quotes/SOURCES.md  ok`);continue}
   const [a,w]=urn.split('.'),folder=path.join(perseus,'data',a||'',w||''),f=fs.existsSync(folder)&&fs.readdirSync(folder).find(x=>/-lat\d*\.xml$/.test(x));
   const xml=f?fs.readFileSync(path.join(folder,f),'utf8'):'',l=f?(readLicence(xml)||(/<availability\b/.test(xml)?null:readRepoLicence(readme))):null,ok=licenceOk(l);
   console.log(`${urn}  ${f||'(no file)'}  ${l?l.target:'(no licence)'}  "${l?l.text:''}"  ${ok?'ok':'NOT ALLOWED'}`);
