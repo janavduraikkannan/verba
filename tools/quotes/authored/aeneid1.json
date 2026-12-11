@@ -1,23 +1,483 @@
 {
-"1.462#1":{"en":["There are tears for things, and mortal things touch the heart."],
- "tags":[["acc","adj3","conj","d1","d3","d45","esse","genso","nom","pa3"]]},
-"1.380#1":{"en":["I seek Italy, my homeland, and a race from highest Jove."],
- "tags":[["acc","adj12","appos","conj","d1","d3","pa3","placeFrom"]]},
-"1.338#1":{"en":["You see Punic kingdoms,","Tyrians and the city of Agenor;"],
- "tags":[["acc","adj12","d2","pa2"],["acc","adj12","conj","d2","d3","gen"]],"omit":[false,true]},
-"1.656#1":{"en":["Hurrying these things, Achates thus was making his way to the ships."],
- "tags":[["acc","adv","d1","d3","demo","impf","nom","pa3","placeTo","ppart"]]},
-"1.646#1":{"en":["All the concern of the dear father rests on Ascanius."],
- "tags":[["adj12","adj3","d1","d2","d3","gen","nom","pa1","placeWhere"]]},
-"1.567-568#1":{"en":["We Phoenicians do not bear hearts so dull,","nor does the Sun yoke his horses so far from the Tyrian city."],
- "tags":[["acc","adj12","adv","d2","d3","nom","pa1"],["acc","adj12","adv","conj","d1","d2","d3","nom","pa3","placeFrom","ppart"]],"omit":[false,true]},
-"1.483-484#1":{"pieces":["Ter circum Iliacos raptaverat Hectora muros, exanimumque auro corpus vendebat Achilles."],
- "en":["Three times around the walls of Troy he had dragged Hector, and Achilles was selling the lifeless body for gold."],
- "tags":[["acc","adj12","adj3","adv","conj","d2","d3","impf","means","nom","plup"]]},
-"1.88-89#1":{"en":["Suddenly clouds snatch sky and day away from the eyes of the Trojans;","black night rests on the sea."],
- "tags":[["acc","adv","conj","d1","d2","d3","d45","gen","nom","pa3i","placeFrom"],["adj12","d2","d3","dat","nom","pa1"]],"omit":[false,true]},
-"1.340-342#2":{"en":["Long is the wrong,","long the tangle of the tale;","but I shall pursue the main points of the matter."],
- "tags":[["adj12","d1","esse","nom"],["adj12","d3","gap","nom"],["acc","adj12","d2","d45","dep","fut","gen"]],"omit":[false,true,false]},
-"1.579-582#1":{"en":["Roused in spirit by these words, both brave Achates and father Aeneas had long been eager to burst out of the cloud."],
- "tags":[["acc","adj3","adv","conj","d2","d3","demo","impf","inf","means","nom","pa2","ppart"]]}
+ "1.462#1": {
+  "en": [
+   "There are tears for things, and mortal things touch the heart."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj3",
+    "conj",
+    "d1",
+    "d3",
+    "d45",
+    "esse",
+    "genso",
+    "nom",
+    "pa3"
+   ]
+  ]
+ },
+ "1.380#1": {
+  "en": [
+   "I seek Italy, my homeland, and a race from highest Jove."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj12",
+    "appos",
+    "conj",
+    "d1",
+    "d3",
+    "pa3",
+    "placeFrom"
+   ]
+  ]
+ },
+ "1.338#1": {
+  "en": [
+   "You see Punic kingdoms,",
+   "Tyrians and the city of Agenor;"
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj12",
+    "d2",
+    "pa2"
+   ],
+   [
+    "acc",
+    "adj12",
+    "conj",
+    "d2",
+    "d3",
+    "gen"
+   ]
+  ],
+  "omit": [
+   false,
+   true
+  ]
+ },
+ "1.656#1": {
+  "en": [
+   "Hurrying these things, Achates thus was making his way to the ships."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adv",
+    "d1",
+    "d3",
+    "demo",
+    "impf",
+    "nom",
+    "pa3",
+    "placeTo",
+    "ppart"
+   ]
+  ]
+ },
+ "1.646#1": {
+  "en": [
+   "All the concern of the dear father rests on Ascanius."
+  ],
+  "tags": [
+   [
+    "adj12",
+    "adj3",
+    "d1",
+    "d2",
+    "d3",
+    "gen",
+    "nom",
+    "pa1",
+    "placeWhere"
+   ]
+  ]
+ },
+ "1.567-568#1": {
+  "en": [
+   "We Phoenicians do not bear hearts so dull,",
+   "nor does the Sun yoke his horses so far from the Tyrian city."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj12",
+    "adv",
+    "d2",
+    "d3",
+    "nom",
+    "pa1"
+   ],
+   [
+    "acc",
+    "adj12",
+    "adv",
+    "conj",
+    "d1",
+    "d2",
+    "d3",
+    "nom",
+    "pa3",
+    "placeFrom",
+    "ppart"
+   ]
+  ],
+  "omit": [
+   false,
+   true
+  ]
+ },
+ "1.483-484#1": {
+  "pieces": [
+   "Ter circum Iliacos raptaverat Hectora muros, exanimumque auro corpus vendebat Achilles."
+  ],
+  "en": [
+   "Three times around the walls of Troy he had dragged Hector, and Achilles was selling the lifeless body for gold."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj12",
+    "adj3",
+    "adv",
+    "conj",
+    "d2",
+    "d3",
+    "impf",
+    "means",
+    "nom",
+    "plup"
+   ]
+  ]
+ },
+ "1.88-89#1": {
+  "en": [
+   "Suddenly clouds snatch sky and day away from the eyes of the Trojans;",
+   "black night rests on the sea."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adv",
+    "conj",
+    "d1",
+    "d2",
+    "d3",
+    "d45",
+    "gen",
+    "nom",
+    "pa3i",
+    "placeFrom"
+   ],
+   [
+    "adj12",
+    "d2",
+    "d3",
+    "dat",
+    "nom",
+    "pa1"
+   ]
+  ],
+  "omit": [
+   false,
+   true
+  ]
+ },
+ "1.340-342#2": {
+  "en": [
+   "Long is the wrong,",
+   "long the tangle of the tale;",
+   "but I shall pursue the main points of the matter."
+  ],
+  "tags": [
+   [
+    "adj12",
+    "d1",
+    "esse",
+    "nom"
+   ],
+   [
+    "adj12",
+    "d3",
+    "gap",
+    "nom"
+   ],
+   [
+    "acc",
+    "adj12",
+    "d2",
+    "d45",
+    "dep",
+    "fut",
+    "gen"
+   ]
+  ],
+  "omit": [
+   false,
+   true,
+   false
+  ]
+ },
+ "1.579-582#1": {
+  "en": [
+   "Roused in spirit by these words, both brave Achates and father Aeneas had long been eager to burst out of the cloud."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj3",
+    "adv",
+    "conj",
+    "d2",
+    "d3",
+    "demo",
+    "impf",
+    "inf",
+    "means",
+    "nom",
+    "pa2",
+    "ppart"
+   ]
+  ]
+ },
+ "1.194#1": {
+  "en": [
+   "From here he seeks the harbor,",
+   "and divides his companions among all."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adv",
+    "d3",
+    "pa3"
+   ],
+   [
+    "acc",
+    "adj3",
+    "conj",
+    "d2",
+    "dep",
+    "placeTo"
+   ]
+  ],
+  "omit": [
+   false,
+   true
+  ]
+ },
+ "1.212#1": {
+  "en": [
+   "Some cut the flesh into pieces and fix the quivering parts on spits;"
+  ],
+  "tags": [
+   [
+    "acc",
+    "conj",
+    "d2",
+    "d3",
+    "means",
+    "nom",
+    "pa1",
+    "pa3",
+    "placeTo",
+    "ppart"
+   ]
+  ]
+ },
+ "1.278#1": {
+  "en": [
+   "For these I set neither bounds of events nor times;"
+  ],
+  "tags": [
+   [
+    "acc",
+    "conj",
+    "d1",
+    "d3",
+    "d45",
+    "datref",
+    "demo",
+    "genso",
+    "pa3",
+    "pron"
+   ]
+  ]
+ },
+ "1.438#1": {
+  "en": [
+   "Aeneas speaks,",
+   "and looks up at the heights of the city."
+  ],
+  "tags": [
+   [
+    "d1",
+    "nom"
+   ],
+   [
+    "acc",
+    "conj",
+    "d2",
+    "d3",
+    "gen",
+    "pa3i"
+   ]
+  ],
+  "omit": [
+   true,
+   false
+  ]
+ },
+ "1.539-540#2": {
+  "en": [
+   "What land so barbarous permits this custom?"
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj12",
+    "adv",
+    "d1",
+    "d3",
+    "demo",
+    "nom",
+    "pa3",
+    "ques"
+   ]
+  ]
+ },
+ "1.579-582#2": {
+  "en": [
+   "Achates first addresses Aeneas:",
+   "Son of a goddess,",
+   "what thought now rises in your mind?"
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj3",
+    "comp",
+    "d1",
+    "nom",
+    "pa1"
+   ],
+   [
+    "d1",
+    "d2",
+    "sep",
+    "voc"
+   ],
+   [
+    "adv",
+    "d1",
+    "d2",
+    "nom",
+    "pa3",
+    "placeWhere",
+    "ques"
+   ]
+  ],
+  "omit": [
+   false,
+   true,
+   false
+  ]
+ },
+ "1.603-606#2": {
+  "en": [
+   "What happy age bore you?"
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj3",
+    "adv",
+    "d2",
+    "irr",
+    "nom",
+    "perf",
+    "pron",
+    "ques"
+   ]
+  ]
+ },
+ "1.661#1": {
+  "en": [
+   "for she fears the doubtful house and the double-tongued Tyrians;"
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj12",
+    "adj3",
+    "conj",
+    "d2",
+    "d45",
+    "pa2"
+   ]
+  ]
+ },
+ "1.676#1": {
+  "en": [
+   "By what means you may do this,",
+   "now learn my plan."
+  ],
+  "tags": [
+   [
+    "acc",
+    "demo",
+    "inf",
+    "rel",
+    "sjpres",
+    "sum"
+   ],
+   [
+    "acc",
+    "adj12",
+    "adv",
+    "d3",
+    "imp",
+    "pa3i",
+    "poss"
+   ]
+  ],
+  "omit": [
+   true,
+   false
+  ]
+ },
+ "1.736-741#2": {
+  "en": [
+   "Long-haired Iopas sings to the gilded lyre,",
+   "whom mighty Atlas taught."
+  ],
+  "tags": [
+   [
+    "adj12",
+    "d1",
+    "d2",
+    "means",
+    "nom",
+    "pa1"
+   ],
+   [
+    "acc",
+    "adj12",
+    "d2",
+    "nom",
+    "perf",
+    "rel",
+    "sup"
+   ]
+  ],
+  "omit": [
+   false,
+   true
+  ]
+ }
 }

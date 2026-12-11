@@ -56,6 +56,87 @@
   ]
  },
  {
+  "id": "cic-phi013-1.4-3",
+  "author": "Cicero",
+  "work": "In Catilīnam",
+  "urn": "phi0474.phi013",
+  "ref": "1.4",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "at vero nos vicesimum iam diem patimur hebescere aciem horum auctoritatis.",
+    "en": "But we have now been allowing the edge of these men's authority to grow dull for twenty days.",
+    "tags": [
+     "acc",
+     "adj12",
+     "adv",
+     "d1",
+     "d2",
+     "d45",
+     "demo",
+     "dep",
+     "gen",
+     "inf",
+     "pron"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi013-1.8-9",
+  "author": "Cicero",
+  "work": "In Catilīnam",
+  "urn": "phi0474.phi013",
+  "ref": "1.8",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "video enim esse hic in senatu quosdam qui tecum una fuerunt.",
+    "en": "For I see that there are here in the senate certain men who were with you.",
+    "tags": [
+     "accomp",
+     "acc",
+     "adv",
+     "d3",
+     "indesse",
+     "pa2",
+     "perf",
+     "placeWhere",
+     "pron",
+     "rel"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi013-1.10-2",
+  "author": "Cicero",
+  "work": "In Catilīnam",
+  "urn": "phi0474.phi013",
+  "ref": "1.10",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "nimium diu te imperatorem tua illa Manliana castra desiderant.",
+    "en": "Too long now that Manlian camp of yours has been longing for you as its general.",
+    "tags": [
+     "acc",
+     "adj12",
+     "adv",
+     "appos",
+     "d2",
+     "demo",
+     "nom",
+     "pa1",
+     "poss"
+    ]
+   }
+  ]
+ },
+ {
   "id": "cic-phi013-1.13-2",
   "author": "Cicero",
   "work": "In Catilīnam",
@@ -127,6 +208,103 @@
      "placeWhere",
      "ques"
     ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi013-1.16-6",
+  "author": "Cicero",
+  "work": "In Catilīnam",
+  "urn": "phi0474.phi013",
+  "ref": "1.16",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "quis te ex hac tanta frequentia, tot ex tuis amicis ac necessariis salutavit?",
+    "en": "Who from this great crowd, from so many of your friends and relatives, greeted you?",
+    "tags": [
+     "acc",
+     "adj12",
+     "conj",
+     "d2",
+     "d3",
+     "demo",
+     "perf",
+     "placeFrom",
+     "poss",
+     "pron",
+     "ques"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi013-1.20-5",
+  "author": "Cicero",
+  "work": "In Catilīnam",
+  "urn": "phi0474.phi013",
+  "ref": "1.20",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "ecquid attendis,",
+    "en": "Do you notice at all,",
+    "tags": [
+     "pa3",
+     "ques"
+    ],
+    "omit": true
+   },
+   {
+    "la": "ecquid animadvertis horum silentium?",
+    "en": "do you perceive at all the silence of these men?",
+    "tags": [
+     "acc",
+     "d2",
+     "demo",
+     "gen",
+     "pa3",
+     "ques"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi013-1.20-7",
+  "author": "Cicero",
+  "work": "In Catilīnam",
+  "urn": "phi0474.phi013",
+  "ref": "1.20",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "quid exspectas auctoritatem loquentium,",
+    "en": "Why do you wait for the authority of those who speak,",
+    "tags": [
+     "acc",
+     "d3",
+     "gen",
+     "pa1",
+     "ppart",
+     "ques"
+    ]
+   },
+   {
+    "la": "quorum voluntatem tacitorum perspicis?",
+    "en": "you who see the will of the silent?",
+    "tags": [
+     "acc",
+     "d1",
+     "d3",
+     "gen",
+     "pa3i",
+     "ppart",
+     "rel"
+    ],
+    "omit": true
    }
   ]
  },
@@ -256,6 +434,168 @@
   ]
  },
  {
+  "id": "cic-phi013-2.23-1",
+  "author": "Cicero",
+  "work": "In Catilīnam",
+  "urn": "phi0474.phi013",
+  "ref": "2.23",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "in his gregibus omnes aleatores,",
+    "en": "Among these flocks all gamblers,",
+    "tags": [
+     "adj3",
+     "d2",
+     "d3",
+     "demo",
+     "nom",
+     "placeWhere"
+    ]
+   },
+   {
+    "la": "omnes adulteri,",
+    "en": "all adulterers,",
+    "tags": [
+     "adj3",
+     "d2",
+     "gap",
+     "nom"
+    ],
+    "omit": true
+   },
+   {
+    "la": "omnes impuri impudicique versantur.",
+    "en": "all the impure and shameless are found.",
+    "tags": [
+     "adj3",
+     "adj12",
+     "conj",
+     "dep",
+     "nom"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi013-2.24-2",
+  "author": "Cicero",
+  "work": "In Catilīnam",
+  "urn": "phi0474.phi013",
+  "ref": "2.24",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "instruite nunc,",
+    "en": "Now draw up,",
+    "tags": [
+     "adv",
+     "imp",
+     "pa3"
+    ]
+   },
+   {
+    "la": "Quirites,",
+    "en": "citizens,",
+    "tags": [
+     "d3",
+     "voc"
+    ],
+    "omit": true
+   },
+   {
+    "la": "contra has tam praeclaras Catilinae copias vestra praesidia vestrosque exercitus.",
+    "en": "against these splendid forces of Catiline your garrisons and your armies.",
+    "tags": [
+     "acc",
+     "adj12",
+     "adv",
+     "conj",
+     "d1",
+     "d2",
+     "d3",
+     "demo",
+     "gen",
+     "poss"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi013-3.12-2",
+  "author": "Cicero",
+  "work": "In Catilīnam",
+  "urn": "phi0474.phi013",
+  "ref": "3.12",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "atque ibi vehementissime perturbatus Lentulus tamen et signum et manum suam cognovit.",
+    "en": "And there Lentulus, though extremely disturbed, nevertheless recognized both his seal and his handwriting.",
+    "tags": [
+     "acc",
+     "adj12",
+     "adv",
+     "conj",
+     "d2",
+     "d45",
+     "nom",
+     "perf",
+     "poss",
+     "ppart",
+     "sup"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi013-3.12-6",
+  "author": "Cicero",
+  "work": "In Catilīnam",
+  "urn": "phi0474.phi013",
+  "ref": "3.12",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Gabinius deinde introductus,",
+    "en": "Then Gabinius, having been brought in,",
+    "tags": [
+     "adv",
+     "d2",
+     "nom",
+     "ppart"
+    ]
+   },
+   {
+    "la": "cum primo impudenter respondere coepisset,",
+    "en": "though at first he had begun to answer shamelessly,",
+    "tags": [
+     "adv",
+     "cumcl",
+     "inf",
+     "sjperf"
+    ],
+    "omit": true
+   },
+   {
+    "la": "ad extremum nihil ex eis quae Galli insimulabant negavit.",
+    "en": "in the end denied nothing of what the Gauls charged.",
+    "tags": [
+     "acc",
+     "demo",
+     "impf",
+     "nom",
+     "perf",
+     "rel"
+    ]
+   }
+  ]
+ },
+ {
   "id": "cic-phi013-4.7-5",
   "author": "Cicero",
   "work": "In Catilīnam",
@@ -275,6 +615,31 @@
      "nom",
      "perf",
      "pron"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi013-4.9-3",
+  "author": "Cicero",
+  "work": "In Catilīnam",
+  "urn": "phi0474.phi013",
+  "ref": "4.9",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "sed tamen meorum periculorum rationes utilitas rei publicae vincat.",
+    "en": "But still let the advantage of the republic overcome the considerations of my own dangers.",
+    "tags": [
+     "acc",
+     "d1",
+     "d3",
+     "d45",
+     "gen",
+     "hort",
+     "nom",
+     "poss"
     ]
    }
   ]
@@ -321,6 +686,35 @@
      "pron",
      "ques",
      "sjpres"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi013-4.18-2",
+  "author": "Cicero",
+  "work": "In Catilīnam",
+  "urn": "phi0474.phi013",
+  "ref": "4.18",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "habetis consulem ex plurimis periculis et insidiis atque ex media morte non ad vitam suam sed ad salutem vestram reservatum.",
+    "en": "You have a consul preserved from very many dangers and plots and from the midst of death, not for his own life but for your safety.",
+    "tags": [
+     "acc",
+     "adj12",
+     "conj",
+     "d1",
+     "d3",
+     "medsum",
+     "pa2",
+     "placeFrom",
+     "placeTo",
+     "poss",
+     "ppart",
+     "sup"
     ]
    }
   ]
@@ -416,6 +810,43 @@
   ]
  },
  {
+  "id": "cic-phi016-20-3",
+  "author": "Cicero",
+  "work": "Prō Archiā",
+  "urn": "phi0474.phi016",
+  "ref": "20",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "itaque ille Marius item eximie L. Plotium dilexit,",
+    "en": "And so that famous Marius likewise loved Lucius Plotius exceedingly,",
+    "tags": [
+     "acc",
+     "adv",
+     "d2",
+     "demo",
+     "nom",
+     "perf"
+    ]
+   },
+   {
+    "la": "cuius ingenio putabat ea quae gesserat posse celebrari.",
+    "en": "by whose talent he thought that what he had done could be celebrated.",
+    "tags": [
+     "acc",
+     "d2",
+     "impf",
+     "indst2",
+     "pinf",
+     "plup",
+     "rel"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
   "id": "cic-phi051-4-6",
   "author": "Cicero",
   "work": "Dē Senectūte",
@@ -460,6 +891,42 @@
      "pa3",
      "ques"
     ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi051-35-2",
+  "author": "Cicero",
+  "work": "Dē Senectūte",
+  "urn": "phi0474.phi051",
+  "ref": "35",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "At id quidem non proprium senectutis vitium est,",
+    "en": "But this is not a fault peculiar to old age,",
+    "tags": [
+     "adj12",
+     "adv",
+     "d2",
+     "d3",
+     "esse",
+     "gen",
+     "nom"
+    ]
+   },
+   {
+    "la": "sed commune valetudinis.",
+    "en": "but common to ill health.",
+    "tags": [
+     "adj3",
+     "d1",
+     "gap",
+     "gen",
+     "nom"
+    ],
+    "omit": true
    }
   ]
  },
@@ -515,6 +982,72 @@
   ]
  },
  {
+  "id": "cic-phi051-56-3",
+  "author": "Cicero",
+  "work": "Dē Senectūte",
+  "urn": "phi0474.phi051",
+  "ref": "56",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "A villa in senatum arcessebatur et Curius et ceteri senes,",
+    "en": "Both Curius and the other old men were summoned from the farm to the senate,",
+    "tags": [
+     "adj12",
+     "conj",
+     "d1",
+     "d2",
+     "d3",
+     "ipas",
+     "nom",
+     "placeFrom",
+     "placeTo"
+    ]
+   },
+   {
+    "la": "ex quo qui eos arcessebant viatores nominati sunt.",
+    "en": "from which those who summoned them were called messengers.",
+    "tags": [
+     "acc",
+     "conj",
+     "d3",
+     "impf",
+     "nom",
+     "perfpas",
+     "pron",
+     "rel"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "cic-phi051-61-8",
+  "author": "Cicero",
+  "work": "Dē Senectūte",
+  "urn": "phi0474.phi051",
+  "ref": "61",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "quorum non in sententia solum, sed etiam in nutu residebat auctoritas.",
+    "en": "Their authority resided not only in their opinion but even in their nod.",
+    "tags": [
+     "adv",
+     "d1",
+     "d45",
+     "impf",
+     "nom",
+     "pa2",
+     "placeWhere",
+     "rel"
+    ]
+   }
+  ]
+ },
+ {
   "id": "cic-phi051-68-2",
   "author": "Cicero",
   "work": "Dē Senectūte",
@@ -547,6 +1080,144 @@
      "sum"
     ],
     "omit": true
+   }
+  ]
+ },
+ {
+  "id": "cic-phi051-72-5",
+  "author": "Cicero",
+  "work": "Dē Senectūte",
+  "urn": "phi0474.phi051",
+  "ref": "72",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "iam omnis conglutinatio recens aegre,",
+    "en": "Now every fastening, when fresh, with difficulty,",
+    "tags": [
+     "adj3",
+     "adv",
+     "d3",
+     "nom"
+    ]
+   },
+   {
+    "la": "inveterata facile divellitur.",
+    "en": "when grown old, easily is torn apart.",
+    "tags": [
+     "adj12",
+     "adv",
+     "gap",
+     "nom",
+     "ppas"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi052-1-5",
+  "author": "Cicero",
+  "work": "Dē Amīcitiā",
+  "urn": "phi0474.phi052",
+  "ref": "1",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "sed de hoc alias,",
+    "en": "But about this at another time;",
+    "tags": [
+     "adv",
+     "demo",
+     "placeFrom"
+    ],
+    "omit": true
+   },
+   {
+    "la": "nunc redeo ad augurem.",
+    "en": "now I return to the augur.",
+    "tags": [
+     "adv",
+     "d3",
+     "irr",
+     "placeTo"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi052-11-6",
+  "author": "Cicero",
+  "work": "Dē Amīcitiā",
+  "urn": "phi0474.phi052",
+  "ref": "11",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "quid igitur hunc paucorum annorum accessio iuvare potuisset?",
+    "en": "What then could the addition of a few years have helped him?",
+    "tags": [
+     "acc",
+     "adj12",
+     "d2",
+     "d3",
+     "demo",
+     "gen",
+     "inf",
+     "ques",
+     "sjperf"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi052-16-3",
+  "author": "Cicero",
+  "work": "Dē Amīcitiā",
+  "urn": "phi0474.phi052",
+  "ref": "16",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "quam ob rem utrique nostrum gratum admodum feceris.",
+    "en": "For this reason you will do something very welcome to both of us.",
+    "tags": [
+     "acc",
+     "adj12",
+     "adv",
+     "d45",
+     "dat",
+     "genpart",
+     "plup",
+     "rel"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi052-17-3",
+  "author": "Cicero",
+  "work": "Dē Amīcitiā",
+  "urn": "phi0474.phi052",
+  "ref": "17",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "sed quis ego sum aut quae est in me facultas?",
+    "en": "But who am I, or what ability is there in me?",
+    "tags": [
+     "conj",
+     "d3",
+     "esse",
+     "nom",
+     "placeWhere",
+     "pron",
+     "ques"
+    ]
    }
   ]
  },
@@ -598,6 +1269,40 @@
      "perf",
      "placeFrom"
     ]
+   }
+  ]
+ },
+ {
+  "id": "cic-phi052-41-1",
+  "author": "Cicero",
+  "work": "Dē Amīcitiā",
+  "urn": "phi0474.phi052",
+  "ref": "41",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Tib. Gracchus regnum occupare conatus est,",
+    "en": "Tiberius Gracchus tried to seize the kingship,",
+    "tags": [
+     "acc",
+     "d2",
+     "dep",
+     "inf",
+     "nom"
+    ]
+   },
+   {
+    "la": "vel regnavit is quidem paucos menses.",
+    "en": "or rather, he reigned for a few months.",
+    "tags": [
+     "acc",
+     "adj12",
+     "d2",
+     "demo",
+     "perf"
+    ],
+    "omit": true
    }
   ]
  },

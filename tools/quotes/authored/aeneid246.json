@@ -1,51 +1,1092 @@
 {
-"2.49#1":{"en":["Whatever it is,","I fear the Greeks, even when they bring gifts."],
- "tags":[["esse","rel"],["acc","conj","d2","pa2","ppart"]],"omit":[true,false]},
-"2.234#1":{"en":["We divide the walls and open up the ramparts of the city."],
- "tags":[["acc","conj","d2","d3","gen","pa3"]]},
-"2.309-312#1":{"en":["Then indeed the proof is clear,","and the treachery of the Greeks lies open."],
- "tags":[["adj12","adv","d45","gap","nom"],["conj","d1","d2","gen","nom","pa3"]],"omit":[false,true]},
-"2.483#1":{"en":["The house appears within,","and the long halls lie open;"],
- "tags":[["adv","d45","nom","pa2"],["adj12","conj","d2","nom","pa3"]],"omit":[false,true]},
-"2.702#1":{"en":["Gods of our fathers,","save the house,","save my grandson."],
- "tags":[["adj12","d2","voc"],["acc","d45","imp","pa1"],["acc","d2","imp","pa1"]],"omit":[true,false,true]},
-"2.716#1":{"en":["We shall come from different directions to this one resting place."],
- "tags":[["adj12","d3","demo","fut","pa4","placeFrom","placeTo"]]},
-"2.760#1":{"en":["I go forward and revisit the dwelling of Priam and the citadel."],
- "tags":[["acc","conj","d2","d3","gen","pa3"]]},
-"2.29#1":{"en":["Here was the band of the Dolopes,","here cruel Achilles was pitching his tent;"],
- "tags":[["adv","d1","d2","gap","gen","nom"],["adj12","adv","d3","impf","nom","pa3"]],"omit":[true,false]},
-"2.110-111#2":{"en":["Often the harsh storm of the sea has blocked them,","and the south wind has frightened them as they set out."],
- "tags":[["acc","adj12","adv","d3","demo","gen","nom","perf"],["acc","conj","d2","d3","nom","pa2","perf","ppart"]],"omit":[false,true]},
-"4.54-55#1":{"en":["With these words she inflamed with love her already kindled spirit,","and gave hope to her wavering mind,","and loosed her shame."],
- "tags":[["abs","acc","adj12","d2","demo","means","perf","ppart"],["acc","adj12","conj","d1","d3","dat","perf"],["acc","conj","d3","perf"]],"omit":[false,true,true]},
-"4.195#1":{"en":["This foul goddess spreads these things everywhere into the mouths of men."],
- "tags":[["acc","adj12","adv","d1","d2","d3","demo","gen","nom","pa3","placeTo"]]},
-"4.412#1":{"en":["Cruel Love,","what do you not compel mortal hearts to do?"],
- "tags":[["adj12","d3","voc"],["acc","adj3","d3","pa3","ques"]],"omit":[true,false]},
-"4.423#1":{"en":["You alone knew the man's soft approaches and times."],
- "tags":[["acc","adj12","adj3","conj","d2","d3","d45","gen","sync"]]},
-"4.449#1":{"en":["her mind stays unmoved;","empty tears roll."],
- "tags":[["adj12","d3","nom","pa2","ppart"],["adj12","d1","nom","ppas"]],"omit":[false,true]},
-"4.375#1":{"pieces":["amissam classem, socios a morte reduxi."],
- "en":["I recovered the lost fleet; I brought my comrades back from death."],
- "tags":[["acc","d1","d2","d3","perf","placeFrom","ppart"]]},
-"6.115-123#4":{"en":["And my race is from highest Jove."],
- "tags":[["adj12","conj","d3","datposs","gap","nom","placeFrom"]]},
-"6.127#1":{"en":["Night and day the door of dark Dis lies open;"],
- "tags":[["acc","adj12","conj","d1","d3","d45","gen","nom","pa2"]]},
-"6.236#1":{"en":["These things done,","he swiftly carries out the Sibyl's instructions."],
- "tags":[["abs","demo","ppart"],["acc","adv","d1","d2","dep","gen"]],"omit":[true,false]},
-"6.329#1":{"en":["For a hundred years they wander and flit about these shores;"],
- "tags":[["acc","adj3","conj","d2","d3","demo","pa1"]]},
-"6.384#1":{"en":["So they complete the journey begun and draw near the river."],
- "tags":[["acc","adv","conj","d2","d3","dat","pa1","pa3","ppart"]]},
-"6.390#1":{"en":["Here is the place of shadows,","of sleep and drowsy night;"],
- "tags":[["adv","d1","d2","esse","gen","nom"],["adj12","conj","d2","d3","gap","gen"]],"omit":[false,true]},
-"6.424-425#1":{"en":["Aeneas seizes the entrance, the guard having been buried in sleep,","and swiftly crosses to the bank of the wave from which none return."],
- "tags":[["abs","acc","d1","d2","d3","d45","nom","pa1","ppart"],["acc","adj12","adj3","conj","d1","d3","gen","pa3"]],"omit":[false,true]},
-"6.788-790#1":{"en":["Turn your twin gaze here now,","look upon this nation and your Romans."],
- "tags":[["acc","adj12","adv","d45","imp","pa3"],["acc","conj","d2","d3","demo","imp","pa3i","poss"]],"omit":[false,true]},
-"6.866#1":{"en":["But black night flits around his head with a sad shadow."],
- "tags":[["acc","adj12","adj3","d1","d3","means","nom","pa1"]]}
+ "2.49#1": {
+  "en": [
+   "Whatever it is,",
+   "I fear the Greeks, even when they bring gifts."
+  ],
+  "tags": [
+   [
+    "esse",
+    "rel"
+   ],
+   [
+    "acc",
+    "conj",
+    "d2",
+    "pa2",
+    "ppart"
+   ]
+  ],
+  "omit": [
+   true,
+   false
+  ]
+ },
+ "2.234#1": {
+  "en": [
+   "We divide the walls and open up the ramparts of the city."
+  ],
+  "tags": [
+   [
+    "acc",
+    "conj",
+    "d2",
+    "d3",
+    "gen",
+    "pa3"
+   ]
+  ]
+ },
+ "2.309-312#1": {
+  "en": [
+   "Then indeed the proof is clear,",
+   "and the treachery of the Greeks lies open."
+  ],
+  "tags": [
+   [
+    "adj12",
+    "adv",
+    "d45",
+    "gap",
+    "nom"
+   ],
+   [
+    "conj",
+    "d1",
+    "d2",
+    "gen",
+    "nom",
+    "pa3"
+   ]
+  ],
+  "omit": [
+   false,
+   true
+  ]
+ },
+ "2.483#1": {
+  "en": [
+   "The house appears within,",
+   "and the long halls lie open;"
+  ],
+  "tags": [
+   [
+    "adv",
+    "d45",
+    "nom",
+    "pa2"
+   ],
+   [
+    "adj12",
+    "conj",
+    "d2",
+    "nom",
+    "pa3"
+   ]
+  ],
+  "omit": [
+   false,
+   true
+  ]
+ },
+ "2.702#1": {
+  "en": [
+   "Gods of our fathers,",
+   "save the house,",
+   "save my grandson."
+  ],
+  "tags": [
+   [
+    "adj12",
+    "d2",
+    "voc"
+   ],
+   [
+    "acc",
+    "d45",
+    "imp",
+    "pa1"
+   ],
+   [
+    "acc",
+    "d2",
+    "imp",
+    "pa1"
+   ]
+  ],
+  "omit": [
+   true,
+   false,
+   true
+  ]
+ },
+ "2.716#1": {
+  "en": [
+   "We shall come from different directions to this one resting place."
+  ],
+  "tags": [
+   [
+    "adj12",
+    "d3",
+    "demo",
+    "fut",
+    "pa4",
+    "placeFrom",
+    "placeTo"
+   ]
+  ]
+ },
+ "2.760#1": {
+  "en": [
+   "I go forward and revisit the dwelling of Priam and the citadel."
+  ],
+  "tags": [
+   [
+    "acc",
+    "conj",
+    "d2",
+    "d3",
+    "gen",
+    "pa3"
+   ]
+  ]
+ },
+ "2.29#1": {
+  "en": [
+   "Here was the band of the Dolopes,",
+   "here cruel Achilles was pitching his tent;"
+  ],
+  "tags": [
+   [
+    "adv",
+    "d1",
+    "d2",
+    "gap",
+    "gen",
+    "nom"
+   ],
+   [
+    "adj12",
+    "adv",
+    "d3",
+    "impf",
+    "nom",
+    "pa3"
+   ]
+  ],
+  "omit": [
+   true,
+   false
+  ]
+ },
+ "2.110-111#2": {
+  "en": [
+   "Often the harsh storm of the sea has blocked them,",
+   "and the south wind has frightened them as they set out."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj12",
+    "adv",
+    "d3",
+    "demo",
+    "gen",
+    "nom",
+    "perf"
+   ],
+   [
+    "acc",
+    "conj",
+    "d2",
+    "d3",
+    "nom",
+    "pa2",
+    "perf",
+    "ppart"
+   ]
+  ],
+  "omit": [
+   false,
+   true
+  ]
+ },
+ "4.54-55#1": {
+  "en": [
+   "With these words she inflamed with love her already kindled spirit,",
+   "and gave hope to her wavering mind,",
+   "and loosed her shame."
+  ],
+  "tags": [
+   [
+    "abs",
+    "acc",
+    "adj12",
+    "d2",
+    "demo",
+    "means",
+    "perf",
+    "ppart"
+   ],
+   [
+    "acc",
+    "adj12",
+    "conj",
+    "d1",
+    "d3",
+    "dat",
+    "perf"
+   ],
+   [
+    "acc",
+    "conj",
+    "d3",
+    "perf"
+   ]
+  ],
+  "omit": [
+   false,
+   true,
+   true
+  ]
+ },
+ "4.195#1": {
+  "en": [
+   "This foul goddess spreads these things everywhere into the mouths of men."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj12",
+    "adv",
+    "d1",
+    "d2",
+    "d3",
+    "demo",
+    "gen",
+    "nom",
+    "pa3",
+    "placeTo"
+   ]
+  ]
+ },
+ "4.412#1": {
+  "en": [
+   "Cruel Love,",
+   "what do you not compel mortal hearts to do?"
+  ],
+  "tags": [
+   [
+    "adj12",
+    "d3",
+    "voc"
+   ],
+   [
+    "acc",
+    "adj3",
+    "d3",
+    "pa3",
+    "ques"
+   ]
+  ],
+  "omit": [
+   true,
+   false
+  ]
+ },
+ "4.423#1": {
+  "en": [
+   "You alone knew the man's soft approaches and times."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj12",
+    "adj3",
+    "conj",
+    "d2",
+    "d3",
+    "d45",
+    "gen",
+    "sync"
+   ]
+  ]
+ },
+ "4.449#1": {
+  "en": [
+   "her mind stays unmoved;",
+   "empty tears roll."
+  ],
+  "tags": [
+   [
+    "adj12",
+    "d3",
+    "nom",
+    "pa2",
+    "ppart"
+   ],
+   [
+    "adj12",
+    "d1",
+    "nom",
+    "ppas"
+   ]
+  ],
+  "omit": [
+   false,
+   true
+  ]
+ },
+ "4.375#1": {
+  "pieces": [
+   "amissam classem, socios a morte reduxi."
+  ],
+  "en": [
+   "I recovered the lost fleet; I brought my comrades back from death."
+  ],
+  "tags": [
+   [
+    "acc",
+    "d1",
+    "d2",
+    "d3",
+    "perf",
+    "placeFrom",
+    "ppart"
+   ]
+  ]
+ },
+ "6.115-123#4": {
+  "en": [
+   "And my race is from highest Jove."
+  ],
+  "tags": [
+   [
+    "adj12",
+    "conj",
+    "d3",
+    "datposs",
+    "gap",
+    "nom",
+    "placeFrom"
+   ]
+  ]
+ },
+ "6.127#1": {
+  "en": [
+   "Night and day the door of dark Dis lies open;"
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj12",
+    "conj",
+    "d1",
+    "d3",
+    "d45",
+    "gen",
+    "nom",
+    "pa2"
+   ]
+  ]
+ },
+ "6.236#1": {
+  "en": [
+   "These things done,",
+   "he swiftly carries out the Sibyl's instructions."
+  ],
+  "tags": [
+   [
+    "abs",
+    "demo",
+    "ppart"
+   ],
+   [
+    "acc",
+    "adv",
+    "d1",
+    "d2",
+    "dep",
+    "gen"
+   ]
+  ],
+  "omit": [
+   true,
+   false
+  ]
+ },
+ "6.329#1": {
+  "en": [
+   "For a hundred years they wander and flit about these shores;"
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj3",
+    "conj",
+    "d2",
+    "d3",
+    "demo",
+    "pa1"
+   ]
+  ]
+ },
+ "6.384#1": {
+  "en": [
+   "So they complete the journey begun and draw near the river."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adv",
+    "conj",
+    "d2",
+    "d3",
+    "dat",
+    "pa1",
+    "pa3",
+    "ppart"
+   ]
+  ]
+ },
+ "6.390#1": {
+  "en": [
+   "Here is the place of shadows,",
+   "of sleep and drowsy night;"
+  ],
+  "tags": [
+   [
+    "adv",
+    "d1",
+    "d2",
+    "esse",
+    "gen",
+    "nom"
+   ],
+   [
+    "adj12",
+    "conj",
+    "d2",
+    "d3",
+    "gap",
+    "gen"
+   ]
+  ],
+  "omit": [
+   false,
+   true
+  ]
+ },
+ "6.424-425#1": {
+  "en": [
+   "Aeneas seizes the entrance, the guard having been buried in sleep,",
+   "and swiftly crosses to the bank of the wave from which none return."
+  ],
+  "tags": [
+   [
+    "abs",
+    "acc",
+    "d1",
+    "d2",
+    "d3",
+    "d45",
+    "nom",
+    "pa1",
+    "ppart"
+   ],
+   [
+    "acc",
+    "adj12",
+    "adj3",
+    "conj",
+    "d1",
+    "d3",
+    "gen",
+    "pa3"
+   ]
+  ],
+  "omit": [
+   false,
+   true
+  ]
+ },
+ "6.788-790#1": {
+  "en": [
+   "Turn your twin gaze here now,",
+   "look upon this nation and your Romans."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj12",
+    "adv",
+    "d45",
+    "imp",
+    "pa3"
+   ],
+   [
+    "acc",
+    "conj",
+    "d2",
+    "d3",
+    "demo",
+    "imp",
+    "pa3i",
+    "poss"
+   ]
+  ],
+  "omit": [
+   false,
+   true
+  ]
+ },
+ "6.866#1": {
+  "en": [
+   "But black night flits around his head with a sad shadow."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj12",
+    "adj3",
+    "d1",
+    "d3",
+    "means",
+    "nom",
+    "pa1"
+   ]
+  ]
+ },
+ "2.39#1": {
+  "en": [
+   "The wavering crowd is split into opposite factions."
+  ],
+  "tags": [
+   [
+    "adj12",
+    "d2",
+    "nom",
+    "placeTo",
+    "ppas"
+   ]
+  ]
+ },
+ "2.151#2": {
+  "en": [
+   "What offering is this,",
+   "or what contrivance of war?"
+  ],
+  "tags": [
+   [
+    "d3",
+    "nom",
+    "ques"
+   ],
+   [
+    "conj",
+    "d1",
+    "gen",
+    "nom",
+    "ques"
+   ]
+  ],
+  "omit": [
+   false,
+   true
+  ]
+ },
+ "2.274-286#5": {
+  "en": [
+   "What unworthy cause has disfigured your serene face?"
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj12",
+    "adj3",
+    "d1",
+    "d2",
+    "nom",
+    "perf",
+    "ques"
+   ]
+  ]
+ },
+ "2.490#1": {
+  "en": [
+   "and embracing, they hold the doorposts and press kisses."
+  ],
+  "tags": [
+   [
+    "acc",
+    "conj",
+    "d2",
+    "d3",
+    "dep",
+    "pa2",
+    "pa3",
+    "ppart"
+   ]
+  ]
+ },
+ "2.622-623#1": {
+  "en": [
+   "Dreadful faces appear, and the great powers of the gods hostile to Troy."
+  ],
+  "tags": [
+   [
+    "adj12",
+    "adj3",
+    "conj",
+    "d1",
+    "d2",
+    "d3",
+    "dat",
+    "gen",
+    "nom",
+    "pa2"
+   ]
+  ]
+ },
+ "2.705-706#1": {
+  "en": [
+   "He had spoken;",
+   "and now through the walls the fire is heard more clearly,",
+   "and the flames roll their heat nearer."
+  ],
+  "tags": [
+   [
+    "demo",
+    "nom",
+    "plup"
+   ],
+   [
+    "acc",
+    "adv",
+    "comp",
+    "conj",
+    "d2",
+    "d3",
+    "nom",
+    "ppas"
+   ],
+   [
+    "acc",
+    "adv",
+    "comp",
+    "conj",
+    "d3",
+    "d45",
+    "nom",
+    "pa3"
+   ]
+  ],
+  "omit": [
+   true,
+   false,
+   true
+  ]
+ },
+ "4.281-282#1": {
+  "en": [
+   "He burns to flee and to leave the sweet lands,",
+   "stunned by so great a warning and command of the gods."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj3",
+    "conj",
+    "d1",
+    "inf",
+    "pa2"
+   ],
+   [
+    "adj12",
+    "cause",
+    "conj",
+    "d2",
+    "d45",
+    "gen",
+    "ppart"
+   ]
+  ],
+  "omit": [
+   false,
+   true
+  ]
+ },
+ "4.397-398#1": {
+  "en": [
+   "Then indeed the Trojans bend to their work,",
+   "and from the whole shore they launch the lofty ships;",
+   "the greased keel floats."
+  ],
+  "tags": [
+   [
+    "adv",
+    "d2",
+    "nom",
+    "pa3"
+   ],
+   [
+    "acc",
+    "adj12",
+    "conj",
+    "d3",
+    "pa3",
+    "placeFrom"
+   ],
+   [
+    "adj12",
+    "d1",
+    "nom",
+    "pa1",
+    "ppart"
+   ]
+  ],
+  "omit": [
+   false,
+   true,
+   true
+  ]
+ },
+ "4.440#1": {
+  "en": [
+   "the fates stand in the way,",
+   "and a god stops the calm ears of the hero."
+  ],
+  "tags": [
+   [
+    "d2",
+    "nom",
+    "pa1"
+   ],
+   [
+    "acc",
+    "adj12",
+    "conj",
+    "d2",
+    "d3",
+    "gen",
+    "nom",
+    "pa3"
+   ]
+  ],
+  "omit": [
+   false,
+   true
+  ]
+ },
+ "4.596#1": {
+  "en": [
+   "Unhappy Dido,",
+   "now your impious deeds touch you."
+  ],
+  "tags": [
+   [
+    "adj3",
+    "d3",
+    "voc"
+   ],
+   [
+    "acc",
+    "adj12",
+    "adv",
+    "d2",
+    "nom",
+    "pa3",
+    "pron"
+   ]
+  ],
+  "omit": [
+   true,
+   false
+  ]
+ },
+ "4.656#1": {
+  "en": [
+   "Having avenged my husband,",
+   "I exacted punishment from a hostile brother;"
+  ],
+  "tags": [
+   [
+    "acc",
+    "d2",
+    "dep",
+    "ppart"
+   ],
+   [
+    "acc",
+    "adj12",
+    "d2",
+    "d3",
+    "pa3i",
+    "perf",
+    "placeFrom"
+   ]
+  ],
+  "omit": [
+   true,
+   false
+  ]
+ },
+ "6.44#1": {
+  "en": [
+   "whence just as many voices rush,",
+   "the replies of the Sibyl."
+  ],
+  "tags": [
+   [
+    "adj3",
+    "d3",
+    "nom",
+    "pa3"
+   ],
+   [
+    "appos",
+    "d1",
+    "d2",
+    "gen"
+   ]
+  ],
+  "omit": [
+   false,
+   true
+  ]
+ },
+ "6.248-251#1": {
+  "en": [
+   "Others place knives beneath,",
+   "and catch the warm blood in bowls."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj12",
+    "d2",
+    "nom",
+    "pa3"
+   ],
+   [
+    "acc",
+    "adj12",
+    "conj",
+    "d1",
+    "d3",
+    "means",
+    "pa3i"
+   ]
+  ],
+  "omit": [
+   false,
+   true
+  ]
+ },
+ "6.325#1": {
+  "en": [
+   "All this,",
+   "whom you see,",
+   "is a poor and unburied crowd;"
+  ],
+  "tags": [
+   [
+    "adj3",
+    "demo",
+    "nom"
+   ],
+   [
+    "acc",
+    "pa3",
+    "rel"
+   ],
+   [
+    "adj3",
+    "adj12",
+    "conj",
+    "d1",
+    "esse",
+    "nom"
+   ]
+  ],
+  "omit": [
+   false,
+   true,
+   false
+  ]
+ },
+ "6.362#1": {
+  "en": [
+   "Now the wave holds me,",
+   "and the winds toss me on the shore."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adv",
+    "d2",
+    "nom",
+    "pa2",
+    "pron"
+   ],
+   [
+    "conj",
+    "d2",
+    "d3",
+    "nom",
+    "pa1",
+    "placeWhere"
+   ]
+  ],
+  "omit": [
+   false,
+   true
+  ]
+ },
+ "6.391#1": {
+  "en": [
+   "it is forbidden to carry living bodies in the Stygian boat."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj12",
+    "d1",
+    "d3",
+    "gap",
+    "inf",
+    "means",
+    "nom"
+   ]
+  ]
+ },
+ "6.411-414#2": {
+  "en": [
+   "The sewn boat groaned under the weight,",
+   "and, leaky, took in much marsh water."
+  ],
+  "tags": [
+   [
+    "adj3",
+    "d1",
+    "d3",
+    "nom",
+    "perf"
+   ],
+   [
+    "acc",
+    "adj12",
+    "conj",
+    "d1",
+    "perf"
+   ]
+  ],
+  "omit": [
+   false,
+   true
+  ]
+ },
+ "6.635-636#1": {
+  "en": [
+   "Aeneas seizes the entrance,",
+   "and sprinkles his body with fresh water,",
+   "and fixes the branch on the facing threshold."
+  ],
+  "tags": [
+   [
+    "acc",
+    "d1",
+    "d45",
+    "nom",
+    "pa1"
+   ],
+   [
+    "acc",
+    "adj3",
+    "conj",
+    "d1",
+    "d3",
+    "means",
+    "pa3"
+   ],
+   [
+    "acc",
+    "adj12",
+    "conj",
+    "d2",
+    "d3",
+    "pa3",
+    "placeWhere"
+   ]
+  ],
+  "omit": [
+   false,
+   true,
+   true
+  ]
+ },
+ "6.642-643#1": {
+  "en": [
+   "Some exercise their limbs on the grassy wrestling-grounds,",
+   "they contend in sport and wrestle on the tawny sand;"
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj12",
+    "d2",
+    "d3",
+    "pa2",
+    "placeWhere"
+   ],
+   [
+    "adj12",
+    "conj",
+    "d1",
+    "d2",
+    "dep",
+    "means",
+    "pa3"
+   ]
+  ],
+  "omit": [
+   false,
+   true
+  ]
+ },
+ "6.651#1": {
+  "en": [
+   "He marvels at the arms and the empty chariots of men from afar."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj12",
+    "adv",
+    "conj",
+    "d2",
+    "d45",
+    "dep",
+    "gen"
+   ]
+  ]
+ },
+ "6.706#1": {
+  "en": [
+   "Around him countless nations and peoples were flying;"
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj3",
+    "conj",
+    "d2",
+    "d3",
+    "demo",
+    "impf",
+    "nom",
+    "pa1"
+   ]
+  ]
+ }
 }
