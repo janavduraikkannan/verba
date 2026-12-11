@@ -1,6 +1,6 @@
 # Quotes mode: design
 
-Status: draft for approval. Date: 2026-12-11.
+Status: approved by the user, with quotes paying 1.25x XP. Date: 2026-12-11.
 
 ## Intent and why
 
@@ -58,7 +58,7 @@ Let S = selected topics plus the baseline (`nom`, `acc`, `d12`, which are always
 ### Quote question
 
 - Shows the Latin, then under it the credit (author, work, reference) and glosses for uncommon words; the practice charts are not shown.
-- Graded by exact match against our English first, then by the AI or local model against our English as the reference (quotes need an AI available, as hard sentences already do). XP is the same as an ordinary Latin to English question.
+- Graded by exact match against our English first, then by the AI or local model against our English as the reference (quotes need an AI available, as hard sentences already do). XP is **1.25x** an ordinary Latin to English question (the user's call), rounded to a whole number by the same rule the XP code already uses.
 - Mixing: with Allow on, about 1 in 4 questions is a quote when eligible quotes exist. With Only on and no eligible quote, the count line says so and Start is disabled.
 
 ### Sources and licensing
@@ -81,6 +81,6 @@ Authors and works per level (suggested: Caesar, Cicero, Vergil, Ovid, Catullus, 
 ## My calls (please check)
 
 - "Three vertical menu lines" is read as a hamburger icon (three stacked lines).
-- 1 in 4 mixing rate; same XP as normal; the quote database size target is "as many as can be validated", aiming for about 1,500 in the first release rather than a promised figure.
+- 1 in 4 mixing rate; the quote database size target is "as many as can be validated", aiming for about 1,500 in the first release rather than a promised figure.
 - Credit is shown under the Latin before answering.
 - Glosses are shown for uncommon words, since real quotes use vocabulary the lessons haven't.
