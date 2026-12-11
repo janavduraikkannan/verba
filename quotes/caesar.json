@@ -702,5 +702,876 @@
     ]
    }
   ]
+ },
+ {
+  "id": "caes-bg-4.25.4-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "4.25.4",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Hoc cum voce magna dixisset,",
+    "en": "When he had said this in a loud voice,",
+    "tags": [
+     "acc",
+     "adj12",
+     "cumcl",
+     "d1",
+     "demo",
+     "means",
+     "sjperf"
+    ],
+    "omit": true
+   },
+   {
+    "la": "se ex navi proiecit atque in hostes aquilam ferre coepit.",
+    "en": "he threw himself from the ship and began to carry the eagle against the enemy.",
+    "tags": [
+     "acc",
+     "conj",
+     "d1",
+     "d2",
+     "d3",
+     "inf",
+     "irr",
+     "perf",
+     "placeFrom",
+     "placeTo",
+     "pron"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-4.31.2-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "4.31.2",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Itaque ad omnes casus subsidia comparabat.",
+    "en": "And so he was preparing reinforcements for every eventuality.",
+    "tags": [
+     "acc",
+     "adj3",
+     "adv",
+     "d2",
+     "d45",
+     "impf"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-4.33.1-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "4.33.1",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Genus hoc est ex essedis pugnae.",
+    "en": "This is the kind of fighting from chariots.",
+    "tags": [
+     "d1",
+     "d2",
+     "d3",
+     "demo",
+     "esse",
+     "gen",
+     "nom",
+     "placeFrom"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-4.37.2-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "4.37.2",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Cum illi orbe facto sese defenderent,",
+    "en": "When those men, having formed a circle, were defending themselves,",
+    "tags": [
+     "abs",
+     "cumcl",
+     "d2",
+     "d3",
+     "demo",
+     "ppart",
+     "pron",
+     "sjimpf"
+    ],
+    "omit": true
+   },
+   {
+    "la": "celeriter ad clamorem hominum circiter milia VI convenerunt.",
+    "en": "about 6,000 men quickly assembled at the shouting of the men.",
+    "tags": [
+     "acc",
+     "adv",
+     "d1",
+     "d2",
+     "d3",
+     "gen",
+     "perf",
+     "placeTo"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-4.37.2-2",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "4.37.2",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Qua re nuntiata,",
+    "en": "When this had been reported,",
+    "tags": [
+     "abs",
+     "d45",
+     "ppart",
+     "rel"
+    ],
+    "omit": true
+   },
+   {
+    "la": "Caesar omnem ex castris equitatum suis auxilio misit.",
+    "en": "Caesar sent all the cavalry out of camp to help his men.",
+    "tags": [
+     "acc",
+     "adj3",
+     "d2",
+     "d3",
+     "d45",
+     "nom",
+     "perf",
+     "placeFrom",
+     "poss"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-5.2.1-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "5.2.1",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "His confectis rebus conventibusque peractis,",
+    "en": "When these matters had been finished and the assemblies completed,",
+    "tags": [
+     "abs",
+     "conj",
+     "d2",
+     "d45",
+     "demo",
+     "ppart"
+    ],
+    "omit": true
+   },
+   {
+    "la": "in citeriorem Galliam revertitur atque inde ad exercitum proficiscitur.",
+    "en": "he returns to Hither Gaul and from there sets out to the army.",
+    "tags": [
+     "acc",
+     "adv",
+     "comp",
+     "conj",
+     "d1",
+     "d2",
+     "dep",
+     "placeTo"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-5.6.6-2",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "5.6.6",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Haec a compluribus ad Caesarem deferebantur.",
+    "en": "These things were reported to Caesar by many.",
+    "tags": [
+     "adj3",
+     "agent",
+     "d2",
+     "demo",
+     "ipas",
+     "irr",
+     "nom",
+     "placeTo"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-5.13.1-3",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "5.13.1",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Hoc pertinet circiter millia passuum quingenta.",
+    "en": "This extends for about five hundred miles.",
+    "tags": [
+     "acc",
+     "adv",
+     "d2",
+     "d45",
+     "demo",
+     "genpart",
+     "nom",
+     "pa2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-5.13.7-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "5.13.7",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Ita omnis insula est in circuitu vicies centum milium passuum.",
+    "en": "Thus the whole island is two thousand miles in circumference.",
+    "tags": [
+     "adj3",
+     "adv",
+     "d1",
+     "d2",
+     "d45",
+     "esse",
+     "gen",
+     "nom",
+     "placeWhere"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-5.21.5-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "5.21.5",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Hostes paulisper morati militum nostrorum impetum non tulerunt seseque alia ex parte oppidi eiecerunt.",
+    "en": "The enemy, having delayed briefly, did not withstand the attack of our soldiers and threw themselves out of the town on the other side.",
+    "tags": [
+     "acc",
+     "adj12",
+     "adv",
+     "conj",
+     "d2",
+     "d3",
+     "d45",
+     "dep",
+     "gen",
+     "irr",
+     "perf",
+     "placeFrom",
+     "poss",
+     "ppart",
+     "pron"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-5.23.1-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "5.23.1",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Obsidibus acceptis exercitum reducit ad mare,",
+    "en": "When hostages had been received, he leads the army back to the sea,",
+    "tags": [
+     "abs",
+     "acc",
+     "d2",
+     "d3",
+     "d45",
+     "pa3",
+     "placeTo",
+     "ppart"
+    ]
+   },
+   {
+    "la": "naves invenit refectas.",
+    "en": "he finds the ships repaired.",
+    "tags": [
+     "acc",
+     "d3",
+     "pa4",
+     "ppart"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-5.31.3-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "5.31.3",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Tandem dat Cotta permotus manus:",
+    "en": "At last, moved, Cotta gives way;",
+    "tags": [
+     "acc",
+     "adv",
+     "d1",
+     "d45",
+     "nom",
+     "pa1",
+     "ppart"
+    ]
+   },
+   {
+    "la": "superat sententia Sabini.",
+    "en": "the view of Sabinus prevails.",
+    "tags": [
+     "d1",
+     "d2",
+     "gen",
+     "nom",
+     "pa1"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-5.39.3-2",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "5.39.3",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Nostri celeriter ad arma concurrunt,",
+    "en": "Our men quickly run together to arms,",
+    "tags": [
+     "acc",
+     "adv",
+     "d2",
+     "nom",
+     "pa3",
+     "poss"
+    ]
+   },
+   {
+    "la": "vallum conscendunt.",
+    "en": "they climb the rampart.",
+    "tags": [
+     "acc",
+     "d2",
+     "pa3"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-5.40.3-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "5.40.3",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Hostes postero die multo maioribus coactis copiis castra oppugnant,",
+    "en": "The enemy, on the next day, having gathered much larger forces, attack the camp,",
+    "tags": [
+     "abs",
+     "acc",
+     "adj12",
+     "adv",
+     "comp",
+     "d1",
+     "d2",
+     "d3",
+     "d45",
+     "nom",
+     "pa1",
+     "ppart"
+    ]
+   },
+   {
+    "la": "fossam complent.",
+    "en": "they fill the ditch.",
+    "tags": [
+     "acc",
+     "d1",
+     "pa2"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-6.2.1-2",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "6.2.1",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Illi finitimos Germanos sollicitare et pecuniam polliceri non desistunt.",
+    "en": "They do not cease to stir up the neighboring Germans and to promise money.",
+    "tags": [
+     "acc",
+     "adj12",
+     "conj",
+     "d1",
+     "d2",
+     "dep",
+     "inf",
+     "nom",
+     "pa3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-6.3.3-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "6.3.3",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Eo celeriter confecto negotio rursus in hiberna legiones reduxit.",
+    "en": "That business having been quickly completed, he led the legions back again into winter quarters.",
+    "tags": [
+     "abs",
+     "acc",
+     "adv",
+     "d2",
+     "d3",
+     "perf",
+     "placeTo",
+     "ppart"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-6.8.6-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "6.8.6",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Celeriter nostri clamore sublato pila in hostes immittunt.",
+    "en": "Our men, raising a shout, quickly hurl javelins at the enemy.",
+    "tags": [
+     "abs",
+     "acc",
+     "adv",
+     "d2",
+     "d3",
+     "nom",
+     "pa3",
+     "placeTo",
+     "poss",
+     "ppart"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-6.13.6-2",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "6.13.6",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Haec poena apud eos est gravissima.",
+    "en": "This punishment among them is the most severe.",
+    "tags": [
+     "acc",
+     "adj3",
+     "d1",
+     "demo",
+     "esse",
+     "nom",
+     "sup"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-6.30.2-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "6.30.2",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Multum cum in omnibus rebus tum in re militari potest fortuna.",
+    "en": "Fortune has great power both in all matters and especially in military affairs.",
+    "tags": [
+     "adj12",
+     "adj3",
+     "d1",
+     "d45",
+     "nom",
+     "placeWhere",
+     "sum"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-7.3.2-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "7.3.2",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Celeriter ad omnes Galliae civitates fama perfertur.",
+    "en": "The report is quickly carried to all the states of Gaul.",
+    "tags": [
+     "adj3",
+     "adv",
+     "d1",
+     "d3",
+     "gen",
+     "irr",
+     "nom",
+     "placeTo",
+     "ppas"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-7.19.1-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "7.19.1",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Collis erat leniter ab infimo acclivis.",
+    "en": "There was a hill gently rising from the bottom.",
+    "tags": [
+     "adj12",
+     "adj3",
+     "adv",
+     "d3",
+     "esse",
+     "nom",
+     "placeFrom"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-7.27.3-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "7.27.3",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Illi subito ex omnibus partibus evolaverunt murumque celeriter compleverunt.",
+    "en": "They suddenly flew out from all sides and quickly filled the wall.",
+    "tags": [
+     "acc",
+     "adj3",
+     "adv",
+     "conj",
+     "d2",
+     "d3",
+     "nom",
+     "perf",
+     "placeFrom"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-7.51.4-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "7.51.4",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Vercingetorix ab radicibus collis suos intra munitiones reduxit.",
+    "en": "Vercingetorix led his men back from the foot of the hill inside the fortifications.",
+    "tags": [
+     "acc",
+     "d1",
+     "d2",
+     "d3",
+     "gen",
+     "nom",
+     "perf",
+     "placeFrom",
+     "poss"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-7.69.3-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "7.69.3",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Ante id oppidum planities circiter milia passuum tria in longitudinem patebat:",
+    "en": "In front of that town a plain about three miles in length extended:",
+    "tags": [
+     "acc",
+     "adv",
+     "d2",
+     "d45",
+     "genpart",
+     "impf",
+     "nom",
+     "pa2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-7.70.4-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "7.70.4",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Germani acrius usque ad munitiones secuntur.",
+    "en": "The Germans pursue more keenly right up to the fortifications.",
+    "tags": [
+     "acc",
+     "adv",
+     "comp",
+     "d2",
+     "d3",
+     "dep",
+     "nom",
+     "placeTo"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-7.72.4-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "7.72.4",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Post eas aggerem ac vallum duodecim pedum exstruxit.",
+    "en": "Behind these he built a mound and a rampart twelve feet high.",
+    "tags": [
+     "acc",
+     "conj",
+     "d2",
+     "d3",
+     "gen",
+     "perf"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-7.80.9-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "7.80.9",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "At ei qui ab Alesia processerant maesti prope victoria desperata se in oppidum receperunt.",
+    "en": "But those who had come out from Alesia, sad, their hope of victory almost lost, withdrew into the town.",
+    "tags": [
+     "abs",
+     "adj3",
+     "adv",
+     "d1",
+     "d2",
+     "nom",
+     "perf",
+     "placeFrom",
+     "placeTo",
+     "plup",
+     "ppart",
+     "pron",
+     "rel"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-7.88.2-2",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "7.88.2",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Nostri omissis pilis gladiis rem gerunt.",
+    "en": "Our men, having dropped their javelins, carry on the fight with swords.",
+    "tags": [
+     "abs",
+     "acc",
+     "d2",
+     "d45",
+     "means",
+     "nom",
+     "pa3",
+     "poss",
+     "ppart"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-7.88.3-1",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "7.88.3",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Repente post tergum equitatus cernitur;",
+    "en": "Suddenly a body of cavalry is seen behind their backs;",
+    "tags": [
+     "acc",
+     "adv",
+     "d2",
+     "d45",
+     "nom",
+     "ppas"
+    ]
+   },
+   {
+    "la": "cohortes aliae appropinquant.",
+    "en": "other cohorts approach.",
+    "tags": [
+     "adj12",
+     "d3",
+     "nom",
+     "pa1"
+    ],
+    "omit": true
+   }
+  ]
+ },
+ {
+  "id": "caes-bg-7.89.2-2",
+  "author": "Caesar",
+  "work": "Dē Bellō Gallicō",
+  "urn": "phi0448.phi001",
+  "ref": "7.89.2",
+  "verified": true,
+  "gloss": [],
+  "segments": [
+   {
+    "la": "Mittuntur de his rebus ad Caesarem legati.",
+    "en": "Envoys are sent to Caesar about these matters.",
+    "tags": [
+     "d2",
+     "d45",
+     "demo",
+     "nom",
+     "placeTo",
+     "ppas"
+    ]
+   }
+  ]
  }
 ]

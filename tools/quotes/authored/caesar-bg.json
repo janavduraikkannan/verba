@@ -1,0 +1,1153 @@
+{
+ "1.1.1#1": {
+  "pieces": [
+   "Gallia est omnis divisa in partes tres,",
+   "quarum unam incolunt Belgae, aliam Aquitani, tertiam qui ipsorum lingua Celtae, nostra Galli appellantur."
+  ],
+  "en": [
+   "Gaul as a whole is divided into three parts,",
+   "of which the Belgae inhabit one, the Aquitani another, and those who in their own language are called Celts, in ours Gauls, the third."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj3",
+    "d1",
+    "d3",
+    "nom",
+    "perfpas"
+   ],
+   [
+    "acc",
+    "adj12",
+    "d1",
+    "d2",
+    "gap",
+    "gen",
+    "genpart",
+    "nom",
+    "pa3",
+    "poss",
+    "ppas",
+    "rel"
+   ]
+  ],
+  "omit": [
+   false,
+   true
+  ],
+  "gloss": [
+   [
+    "incolunt",
+    "inhabit"
+   ],
+   [
+    "divisa",
+    "divided"
+   ]
+  ]
+ },
+ "1.1.4#1": {
+  "en": [
+   "and they are nearest to the Germans,",
+   "who live across the Rhine,",
+   "with whom they continually wage war."
+  ],
+  "tags": [
+   [
+    "adj12",
+    "conj",
+    "d2",
+    "dat",
+    "esse",
+    "sup"
+   ],
+   [
+    "acc",
+    "d2",
+    "pa3",
+    "rel"
+   ],
+   [
+    "accomp",
+    "acc",
+    "adv",
+    "d2",
+    "pa3",
+    "rel"
+   ]
+  ],
+  "omit": [
+   false,
+   true,
+   true
+  ]
+ },
+ "1.2.1#1": {
+  "en": [
+   "Among the Helvetii, by far the most noble and the wealthiest was Orgetorix."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj12",
+    "adv",
+    "conj",
+    "d2",
+    "esse",
+    "nom",
+    "perf",
+    "sup"
+   ]
+  ]
+ },
+ "1.10.4#3": {
+  "en": [
+   "These are the first beyond the province, across the Rhone."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj12",
+    "d1",
+    "d2",
+    "demo",
+    "esse",
+    "nom"
+   ]
+  ]
+ },
+ "1.11.1#1": {
+  "en": [
+   "The Helvetii had already led their forces through the narrow pass and the territory of the Sequani, had reached the territory of the Haedui, and were ravaging their fields."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adv",
+    "conj",
+    "d1",
+    "d2",
+    "d3",
+    "dep",
+    "gen",
+    "impf",
+    "placeTo",
+    "plup",
+    "poss"
+   ]
+  ]
+ },
+ "1.12.5#2": {
+  "en": [
+   "He had killed the consul Cassius and had sent his army under the yoke."
+  ],
+  "tags": [
+   [
+    "acc",
+    "appos",
+    "conj",
+    "d2",
+    "d3",
+    "gen",
+    "plup"
+   ]
+  ]
+ },
+ "1.18.2#1": {
+  "en": [
+   "He asks him, alone, about the things that he had said in the assembly."
+  ],
+  "tags": [
+   [
+    "acc",
+    "d2",
+    "d45",
+    "pa3",
+    "placeWhere",
+    "plup",
+    "rel",
+    "sep"
+   ]
+  ]
+ },
+ "1.30.1#1": {
+  "en": [
+   "When the war of the Helvetii had been finished, envoys from almost all of Gaul,",
+   "the leading men of the states,",
+   "came to Caesar to congratulate him:"
+  ],
+  "tags": [
+   [
+    "abs",
+    "adj12",
+    "adv",
+    "d1",
+    "d2",
+    "gen",
+    "nom",
+    "ppart"
+   ],
+   [
+    "appos",
+    "d3",
+    "gen",
+    "nom"
+   ],
+   [
+    "d2",
+    "perf",
+    "placeTo",
+    "supine"
+   ]
+  ],
+  "omit": [
+   false,
+   true,
+   false
+  ]
+ },
+ "1.43.1#1": {
+  "en": [
+   "There was a large plain, and on it a fairly big earth mound."
+  ],
+  "tags": [
+   [
+    "adj12",
+    "adj3",
+    "adv",
+    "conj",
+    "d2",
+    "d45",
+    "esse",
+    "nom",
+    "placeWhere"
+   ]
+  ]
+ },
+ "1.47.5#3": {
+  "en": [
+   "He stopped them as they tried to speak and threw them into chains."
+  ],
+  "tags": [
+   [
+    "conj",
+    "d1",
+    "dep",
+    "inf",
+    "perf",
+    "placeTo",
+    "ppart"
+   ]
+  ]
+ },
+ "1.49.4#2": {
+  "en": [
+   "When the camp had been fortified, he left two legions there and part of the auxiliaries,",
+   "the other four legions he led back into the larger camp."
+  ],
+  "tags": [
+   [
+    "abs",
+    "acc",
+    "adv",
+    "conj",
+    "d2",
+    "d3",
+    "genpart",
+    "perf",
+    "ppart"
+   ],
+   [
+    "acc",
+    "adj3",
+    "comp",
+    "d2",
+    "d3",
+    "perf",
+    "placeTo"
+   ]
+  ],
+  "omit": [
+   false,
+   true
+  ]
+ },
+ "1.50.2#1": {
+  "en": [
+   "When he understood that not even then did they come forward,",
+   "about noon he led the army back into the camp."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adv",
+    "indst",
+    "perf",
+    "pron"
+   ],
+   [
+    "acc",
+    "adv",
+    "d2",
+    "d45",
+    "perf",
+    "placeTo"
+   ]
+  ],
+  "omit": [
+   true,
+   false
+  ]
+ },
+ "2.5.4#1": {
+  "en": [
+   "With these instructions, he sends him away from himself."
+  ],
+  "tags": [
+   [
+    "abs",
+    "demo",
+    "pa3",
+    "placeFrom",
+    "pron"
+   ]
+  ]
+ },
+ "2.8.5#2": {
+  "en": [
+   "The enemy likewise drew up their forces, led out from camp."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adv",
+    "d1",
+    "d3",
+    "nom",
+    "perf",
+    "placeFrom",
+    "poss",
+    "ppart"
+   ]
+  ]
+ },
+ "2.9.1#1": {
+  "en": [
+   "There was a marsh, not large, between our army and the enemy's."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj12",
+    "adv",
+    "conj",
+    "d3",
+    "d45",
+    "esse",
+    "gen",
+    "nom",
+    "poss"
+   ]
+  ]
+ },
+ "2.10.2#1": {
+  "en": [
+   "Our men attacked the enemy, who were hampered in the river, and killed a great number of them;"
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj12",
+    "d2",
+    "d3",
+    "dep",
+    "gen",
+    "nom",
+    "perf",
+    "placeWhere",
+    "ppart"
+   ]
+  ]
+ },
+ "2.18.3#1": {
+  "en": [
+   "Within those woods the enemy kept themselves in hiding;",
+   "in open ground along the river a few cavalry posts could be seen."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj12",
+    "d1",
+    "d3",
+    "impf",
+    "placeWhere",
+    "pron"
+   ],
+   [
+    "acc",
+    "adj12",
+    "d1",
+    "d2",
+    "d3",
+    "gen",
+    "ipas",
+    "nom",
+    "placeWhere"
+   ]
+  ],
+  "omit": [
+   false,
+   true
+  ]
+ },
+ "2.20.2#1": {
+  "en": [
+   "Of these things, the shortness of time and the attack of the enemy hindered a great part."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj12",
+    "conj",
+    "d3",
+    "d45",
+    "gen",
+    "genpart",
+    "impf",
+    "nom",
+    "rel"
+   ]
+  ]
+ },
+ "2.29.2#1": {
+  "en": [
+   "Having abandoned all their towns and forts, they carried all their possessions into one town, excellently fortified by nature."
+  ],
+  "tags": [
+   [
+    "abs",
+    "adj12",
+    "adv",
+    "conj",
+    "d1",
+    "d2",
+    "irr",
+    "means",
+    "perf",
+    "placeTo",
+    "poss",
+    "ppart"
+   ]
+  ]
+ },
+ "3.6.3#1": {
+  "en": [
+   "Thus, when all the enemy's forces had been routed and stripped of their arms, they withdraw inside their fortifications."
+  ],
+  "tags": [
+   [
+    "abs",
+    "acc",
+    "adj3",
+    "adv",
+    "conj",
+    "d1",
+    "d2",
+    "d3",
+    "gen",
+    "pa3i",
+    "poss",
+    "ppart",
+    "pron"
+   ]
+  ]
+ },
+ "3.21.2#2": {
+  "en": [
+   "While these resisted bravely, he advanced mantlets and towers."
+  ],
+  "tags": [
+   [
+    "abs",
+    "acc",
+    "adv",
+    "conj",
+    "d1",
+    "d3",
+    "perf",
+    "ppart",
+    "rel"
+   ]
+  ]
+ },
+ "4.1.3#1": {
+  "en": [
+   "The tribe of the Suebi is by far the largest and most warlike of all the Germans."
+  ],
+  "tags": [
+   [
+    "adj12",
+    "adj3",
+    "adv",
+    "conj",
+    "d2",
+    "d3",
+    "esse",
+    "gen",
+    "genpart",
+    "nom",
+    "sup"
+   ]
+  ]
+ },
+ "4.1.6#1": {
+  "en": [
+   "Thus neither farming nor the system and practice of war is interrupted."
+  ],
+  "tags": [
+   [
+    "adv",
+    "conj",
+    "d1",
+    "d2",
+    "d3",
+    "gen",
+    "nom",
+    "ppas"
+   ]
+  ]
+ },
+ "4.25.4#1": {
+  "en": [
+   "When he had said this in a loud voice,",
+   "he threw himself from the ship and began to carry the eagle against the enemy."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj12",
+    "cumcl",
+    "d1",
+    "demo",
+    "means",
+    "sjperf"
+   ],
+   [
+    "acc",
+    "conj",
+    "d1",
+    "d2",
+    "d3",
+    "inf",
+    "irr",
+    "perf",
+    "placeFrom",
+    "placeTo",
+    "pron"
+   ]
+  ],
+  "omit": [
+   true,
+   false
+  ]
+ },
+ "4.31.2#1": {
+  "en": [
+   "And so he was preparing reinforcements for every eventuality."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj3",
+    "adv",
+    "d2",
+    "d45",
+    "impf"
+   ]
+  ]
+ },
+ "4.33.1#1": {
+  "en": [
+   "This is the kind of fighting from chariots."
+  ],
+  "tags": [
+   [
+    "d1",
+    "d2",
+    "d3",
+    "demo",
+    "esse",
+    "gen",
+    "nom",
+    "placeFrom"
+   ]
+  ]
+ },
+ "4.37.2#1": {
+  "en": [
+   "When those men, having formed a circle, were defending themselves,",
+   "about 6,000 men quickly assembled at the shouting of the men."
+  ],
+  "tags": [
+   [
+    "abs",
+    "cumcl",
+    "d2",
+    "d3",
+    "demo",
+    "ppart",
+    "pron",
+    "sjimpf"
+   ],
+   [
+    "acc",
+    "adv",
+    "d1",
+    "d2",
+    "d3",
+    "gen",
+    "perf",
+    "placeTo"
+   ]
+  ],
+  "omit": [
+   true,
+   false
+  ]
+ },
+ "4.37.2#2": {
+  "en": [
+   "When this had been reported,",
+   "Caesar sent all the cavalry out of camp to help his men."
+  ],
+  "tags": [
+   [
+    "abs",
+    "d45",
+    "ppart",
+    "rel"
+   ],
+   [
+    "acc",
+    "adj3",
+    "d2",
+    "d3",
+    "d45",
+    "nom",
+    "perf",
+    "placeFrom",
+    "poss"
+   ]
+  ],
+  "omit": [
+   true,
+   false
+  ]
+ },
+ "5.2.1#1": {
+  "en": [
+   "When these matters had been finished and the assemblies completed,",
+   "he returns to Hither Gaul and from there sets out to the army."
+  ],
+  "tags": [
+   [
+    "abs",
+    "conj",
+    "d2",
+    "d45",
+    "demo",
+    "ppart"
+   ],
+   [
+    "acc",
+    "adv",
+    "comp",
+    "conj",
+    "d1",
+    "d2",
+    "dep",
+    "placeTo"
+   ]
+  ],
+  "omit": [
+   true,
+   false
+  ]
+ },
+ "5.6.6#2": {
+  "en": [
+   "These things were reported to Caesar by many."
+  ],
+  "tags": [
+   [
+    "adj3",
+    "agent",
+    "d2",
+    "demo",
+    "ipas",
+    "irr",
+    "nom",
+    "placeTo"
+   ]
+  ]
+ },
+ "5.13.1#3": {
+  "en": [
+   "This extends for about five hundred miles."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adv",
+    "d2",
+    "d45",
+    "demo",
+    "genpart",
+    "nom",
+    "pa2"
+   ]
+  ]
+ },
+ "5.13.7#1": {
+  "en": [
+   "Thus the whole island is two thousand miles in circumference."
+  ],
+  "tags": [
+   [
+    "adj3",
+    "adv",
+    "d1",
+    "d2",
+    "d45",
+    "esse",
+    "gen",
+    "nom",
+    "placeWhere"
+   ]
+  ]
+ },
+ "5.21.5#1": {
+  "en": [
+   "The enemy, having delayed briefly, did not withstand the attack of our soldiers and threw themselves out of the town on the other side."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj12",
+    "adv",
+    "conj",
+    "d2",
+    "d3",
+    "d45",
+    "dep",
+    "gen",
+    "irr",
+    "perf",
+    "placeFrom",
+    "poss",
+    "ppart",
+    "pron"
+   ]
+  ]
+ },
+ "5.23.1#1": {
+  "en": [
+   "When hostages had been received, he leads the army back to the sea,",
+   "he finds the ships repaired."
+  ],
+  "tags": [
+   [
+    "abs",
+    "acc",
+    "d2",
+    "d3",
+    "d45",
+    "pa3",
+    "placeTo",
+    "ppart"
+   ],
+   [
+    "acc",
+    "d3",
+    "pa4",
+    "ppart"
+   ]
+  ],
+  "omit": [
+   false,
+   true
+  ]
+ },
+ "5.31.3#1": {
+  "en": [
+   "At last, moved, Cotta gives way;",
+   "the view of Sabinus prevails."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adv",
+    "d1",
+    "d45",
+    "nom",
+    "pa1",
+    "ppart"
+   ],
+   [
+    "d1",
+    "d2",
+    "gen",
+    "nom",
+    "pa1"
+   ]
+  ],
+  "omit": [
+   false,
+   true
+  ]
+ },
+ "5.39.3#2": {
+  "en": [
+   "Our men quickly run together to arms,",
+   "they climb the rampart."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adv",
+    "d2",
+    "nom",
+    "pa3",
+    "poss"
+   ],
+   [
+    "acc",
+    "d2",
+    "pa3"
+   ]
+  ],
+  "omit": [
+   false,
+   true
+  ]
+ },
+ "5.40.3#1": {
+  "en": [
+   "The enemy, on the next day, having gathered much larger forces, attack the camp,",
+   "they fill the ditch."
+  ],
+  "tags": [
+   [
+    "abs",
+    "acc",
+    "adj12",
+    "adv",
+    "comp",
+    "d1",
+    "d2",
+    "d3",
+    "d45",
+    "nom",
+    "pa1",
+    "ppart"
+   ],
+   [
+    "acc",
+    "d1",
+    "pa2"
+   ]
+  ],
+  "omit": [
+   false,
+   true
+  ]
+ },
+ "6.2.1#2": {
+  "en": [
+   "They do not cease to stir up the neighboring Germans and to promise money."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj12",
+    "conj",
+    "d1",
+    "d2",
+    "dep",
+    "inf",
+    "nom",
+    "pa3"
+   ]
+  ]
+ },
+ "6.3.3#1": {
+  "en": [
+   "That business having been quickly completed, he led the legions back again into winter quarters."
+  ],
+  "tags": [
+   [
+    "abs",
+    "acc",
+    "adv",
+    "d2",
+    "d3",
+    "perf",
+    "placeTo",
+    "ppart"
+   ]
+  ]
+ },
+ "6.8.6#1": {
+  "en": [
+   "Our men, raising a shout, quickly hurl javelins at the enemy."
+  ],
+  "tags": [
+   [
+    "abs",
+    "acc",
+    "adv",
+    "d2",
+    "d3",
+    "nom",
+    "pa3",
+    "placeTo",
+    "poss",
+    "ppart"
+   ]
+  ]
+ },
+ "6.13.6#2": {
+  "en": [
+   "This punishment among them is the most severe."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj3",
+    "d1",
+    "demo",
+    "esse",
+    "nom",
+    "sup"
+   ]
+  ]
+ },
+ "6.30.2#1": {
+  "en": [
+   "Fortune has great power both in all matters and especially in military affairs."
+  ],
+  "tags": [
+   [
+    "adj12",
+    "adj3",
+    "d1",
+    "d45",
+    "nom",
+    "placeWhere",
+    "sum"
+   ]
+  ]
+ },
+ "7.3.2#1": {
+  "en": [
+   "The report is quickly carried to all the states of Gaul."
+  ],
+  "tags": [
+   [
+    "adj3",
+    "adv",
+    "d1",
+    "d3",
+    "gen",
+    "irr",
+    "nom",
+    "placeTo",
+    "ppas"
+   ]
+  ]
+ },
+ "7.19.1#1": {
+  "en": [
+   "There was a hill gently rising from the bottom."
+  ],
+  "tags": [
+   [
+    "adj12",
+    "adj3",
+    "adv",
+    "d3",
+    "esse",
+    "nom",
+    "placeFrom"
+   ]
+  ]
+ },
+ "7.27.3#1": {
+  "en": [
+   "They suddenly flew out from all sides and quickly filled the wall."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adj3",
+    "adv",
+    "conj",
+    "d2",
+    "d3",
+    "nom",
+    "perf",
+    "placeFrom"
+   ]
+  ]
+ },
+ "7.51.4#1": {
+  "en": [
+   "Vercingetorix led his men back from the foot of the hill inside the fortifications."
+  ],
+  "tags": [
+   [
+    "acc",
+    "d1",
+    "d2",
+    "d3",
+    "gen",
+    "nom",
+    "perf",
+    "placeFrom",
+    "poss"
+   ]
+  ]
+ },
+ "7.69.3#1": {
+  "en": [
+   "In front of that town a plain about three miles in length extended:"
+  ],
+  "tags": [
+   [
+    "acc",
+    "adv",
+    "d2",
+    "d45",
+    "genpart",
+    "impf",
+    "nom",
+    "pa2"
+   ]
+  ]
+ },
+ "7.70.4#1": {
+  "en": [
+   "The Germans pursue more keenly right up to the fortifications."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adv",
+    "comp",
+    "d2",
+    "d3",
+    "dep",
+    "nom",
+    "placeTo"
+   ]
+  ]
+ },
+ "7.72.4#1": {
+  "en": [
+   "Behind these he built a mound and a rampart twelve feet high."
+  ],
+  "tags": [
+   [
+    "acc",
+    "conj",
+    "d2",
+    "d3",
+    "gen",
+    "perf"
+   ]
+  ]
+ },
+ "7.80.9#1": {
+  "en": [
+   "But those who had come out from Alesia, sad, their hope of victory almost lost, withdrew into the town."
+  ],
+  "tags": [
+   [
+    "abs",
+    "adj3",
+    "adv",
+    "d1",
+    "d2",
+    "nom",
+    "perf",
+    "placeFrom",
+    "placeTo",
+    "plup",
+    "ppart",
+    "pron",
+    "rel"
+   ]
+  ]
+ },
+ "7.88.2#2": {
+  "en": [
+   "Our men, having dropped their javelins, carry on the fight with swords."
+  ],
+  "tags": [
+   [
+    "abs",
+    "acc",
+    "d2",
+    "d45",
+    "means",
+    "nom",
+    "pa3",
+    "poss",
+    "ppart"
+   ]
+  ]
+ },
+ "7.88.3#1": {
+  "en": [
+   "Suddenly a body of cavalry is seen behind their backs;",
+   "other cohorts approach."
+  ],
+  "tags": [
+   [
+    "acc",
+    "adv",
+    "d2",
+    "d45",
+    "nom",
+    "ppas"
+   ],
+   [
+    "adj12",
+    "d3",
+    "nom",
+    "pa1"
+   ]
+  ],
+  "omit": [
+   false,
+   true
+  ]
+ },
+ "7.89.2#2": {
+  "en": [
+   "Envoys are sent to Caesar about these matters."
+  ],
+  "tags": [
+   [
+    "d2",
+    "d45",
+    "demo",
+    "nom",
+    "placeTo",
+    "ppas"
+   ]
+  ]
+ }
+}
