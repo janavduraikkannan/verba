@@ -91,5 +91,30 @@ if(typeof document!=='undefined'){
     return pickQuote(QUOTES,selected,tFocus)?'':'No quotes match these topics yet';
   }
   document.addEventListener('change',e=>{if(e.target&&e.target.name==='mode'&&typeof sync==='function')sync()});
+  /* the three-line button on the mode squircle and its menu (two switches) */
+  function initQuoteMenu(){
+    const sq=document.querySelector('.modesq');if(!sq||document.getElementById('qmenubtn'))return;
+    const wrap=document.createElement('span');wrap.className='qbtnw';
+    wrap.innerHTML='<button type="button" class="qmenubtn" id="qmenubtn" aria-haspopup="true" aria-expanded="false" aria-controls="qmenu" aria-label="Quotes options" title="Quotes options"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M2 3.5h12M2 8h12M2 12.5h12" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg></button>';
+    sq.appendChild(wrap);
+    const menu=document.createElement('div');menu.id='qmenu';menu.className='qmenu';menu.setAttribute('role','menu');menu.hidden=true;
+    menu.innerHTML=[['qAllow','Allow Quotes'],['qOnly','Only Quotes']].map(([id,t])=>`<button type="button" role="menuitemcheckbox" id="${id}" aria-checked="false"><span class="qsw" aria-hidden="true"></span>${t}</button>`).join('');
+    document.body.appendChild(menu);
+    const btn=document.getElementById('qmenubtn');
+    const paint=()=>{const st=quoteState();document.getElementById('qAllow').setAttribute('aria-checked',st.allow);document.getElementById('qOnly').setAttribute('aria-checked',st.only)};
+    const close=(refocus)=>{if(menu.hidden)return;menu.hidden=true;btn.setAttribute('aria-expanded','false');if(refocus)btn.focus()};
+    const open=()=>{paint();menu.hidden=false;btn.setAttribute('aria-expanded','true');
+      const r=btn.getBoundingClientRect(),w=menu.offsetWidth;menu.style.left=Math.max(8,Math.min(r.right-w,innerWidth-w-8))+'px';menu.style.bottom=(innerHeight-r.top+8)+'px';
+      document.getElementById('qAllow').focus()};
+    btn.addEventListener('click',()=>menu.hidden?open():close(true));
+    menu.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+      const key=b.id==='qOnly'?'only':'allow',s=applyToggle(quoteState(),key,b.getAttribute('aria-checked')!=='true');
+      store.set('quotesAllow',s.allow);store.set('quotesOnly',s.only);paint();if(s.allow)loadQuotes();if(typeof sync==='function')sync()});
+    menu.addEventListener('keydown',e=>{if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();const a=document.getElementById('qAllow'),o=document.getElementById('qOnly');(document.activeElement===a?o:a).focus()}});
+    document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!menu.hidden){e.stopPropagation();close(true)}},true);
+    document.addEventListener('click',e=>{if(!menu.hidden&&!menu.contains(e.target)&&!btn.contains(e.target))close(false)});
+    document.addEventListener('change',e=>{if(e.target&&e.target.name==='mode'&&e.target.value!=='l2e')close(false)});
+  }
+  if(quoteOn())initQuoteMenu();
 }
 if(typeof module!=='undefined')module.exports={QUOTE_BASE,QUOTE_RATE,QUOTE_XP_MULT,applyToggle,shownSegments,eligibleQuotes,pickQuote,shouldUseQuote,quoteQuestion,quoteState};
