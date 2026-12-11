@@ -43,4 +43,25 @@ function shouldUseQuote(state,haveEligible,rand=Math.random){
   if(!haveEligible||!state.allow)return false;
   return state.only?true:rand()<QUOTE_RATE;
 }
-if(typeof module!=='undefined')module.exports={QUOTE_BASE,QUOTE_RATE,QUOTE_XP_MULT,applyToggle,shownSegments,eligibleQuotes,pickQuote,shouldUseQuote};
+/* A pick as the drill's question (Latin to English). "…" stands for each omitted run of pieces. */
+const quoteFold=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^A-Za-z]/g,'').toLowerCase();
+function quoteLevel(tags){
+  let T=[];try{T=typeof TOPICS!=='undefined'?TOPICS:require('../site/engine.js').TOPICS}catch(e){}
+  const order=['I','II','III','AP'];let lv=0;
+  tags.forEach(id=>{const t=T.find(x=>x.id===id);if(t&&order.indexOf(t.level)>lv)lv=order.indexOf(t.level)});
+  return order[lv];
+}
+function quoteQuestion({quote,segments}){
+  const shown=new Set(segments),la=[],en=[];let cut=false;
+  quote.segments.forEach(s=>{
+    if(shown.has(s)){la.push(s.la);en.push(s.en);cut=false}
+    else if(!cut){la.push('…');en.push('…');cut=true}
+  });
+  const gloss=new Map((quote.gloss||[]).map(([l,e])=>[quoteFold(l),l+' : '+e]));
+  const display=la.join(' ');
+  const tokens=display.split(/\s+/).filter(w=>w&&w!=='…').map(w=>{const t={la:w,post:''},g=gloss.get(quoteFold(w));if(g)t.vocab=g;return t});
+  return{quote:true,display,en:en.join(' '),enAlt:[],alts:[],end:'',tokens,
+    cite:quote.author+', '+quote.work+' '+quote.ref,
+    topic:{id:'quote',name:'Quote: '+quote.author+' '+quote.ref,level:quoteLevel(segments.flatMap(s=>s.tags))}};
+}
+if(typeof module!=='undefined')module.exports={QUOTE_BASE,QUOTE_RATE,QUOTE_XP_MULT,applyToggle,shownSegments,eligibleQuotes,pickQuote,shouldUseQuote,quoteQuestion};
